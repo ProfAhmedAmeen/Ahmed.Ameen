@@ -1,25 +1,25 @@
 {
- "generatedAt": "2026-12-02T18:35:28+00:00",
+ "generatedAt": "2026-12-02T19:20:56+00:00",
  "sources": {
   "orcid": {
    "status": "live",
-   "at": "2026-12-02T18:35:28+00:00"
+   "at": "2026-12-02T19:20:56+00:00"
   },
   "openalex": {
    "status": "live",
-   "at": "2026-12-02T18:35:28+00:00"
+   "at": "2026-12-02T19:20:56+00:00"
   },
   "crossref": {
    "status": "live",
-   "at": "2026-12-02T18:35:28+00:00"
+   "at": "2026-12-02T19:20:56+00:00"
   },
   "scholar": {
-   "status": "live",
+   "status": "stale",
    "at": "2026-12-02T18:35:28+00:00"
   },
   "youtube": {
    "status": "live",
-   "at": "2026-12-02T18:35:28+00:00"
+   "at": "2026-12-02T19:20:56+00:00"
   },
   "scopus": {
    "status": "not-configured"
@@ -317,7 +317,9 @@
    "thumb": "https://i.ytimg.com/vi/_ce4eK00gRM/hqdefault.jpg"
   }
  ],
- "errors": {},
+ "errors": {
+  "scholar": "https://scholar.google.com/citations -> HTTP Error 403: Forbidden"
+ },
  "_raw": {
   "orcid": {
    "works": [
