@@ -42,7 +42,9 @@
     "asOf": "2026-10",
     "scopus": {
       "documents": 18,
-      "citations": 36
+      "citations": 36,
+      "hIndex": 4,
+      "hIndexAsOf": "2026-12"
     },
     "googleScholar": {
       "citations": 82

@@ -144,7 +144,9 @@
   function renderProfiles() {
     const Lk = C.links, M = L.metrics || {}, man = C.manualMetrics || {};
     const rows = [
-      ["scopus", Lk.scopus, M.scopus ? `${fmtN(M.scopus.documents)} ${t("m_docs")} · ${fmtN(M.scopus.citations)} ${t("m_citations")}` : "Author ID " + C.ids.scopusAuthorId],
+      ["scopus", Lk.scopus, (() => { const s = M.scopus || C.fallbackMetrics?.scopus; return s
+        ? `${fmtN(s.documents)} ${t("m_docs")} · ${fmtN(s.citations)} ${t("m_citations")}${s.hIndex != null ? ` · ${t("m_hindex")} ${s.hIndex}` : ""}`
+        : "Author ID " + C.ids.scopusAuthorId; })()],
       ["wos", Lk.webOfScience, M.wos ? `${fmtN(M.wos.documents)} ${t("m_docs")} · ${fmtN(M.wos.citations)} ${t("m_citations")}` : "ResearcherID " + C.ids.wosResearcherId],
       ["scholar", Lk.googleScholar, M.scholar ? `${fmtN(M.scholar.citations)} ${t("m_citations")} · ${t("m_hindex")} ${M.scholar.hIndex}` : ""],
       ["orcid", Lk.orcid, C.ids.orcid],
@@ -184,8 +186,10 @@
         ${status}${href ? `<a href="${esc(href)}" target="_blank" rel="noopener" aria-label="${esc(P.name)} — ${esc(t("open_profile"))}"></a>` : ""}</article>`);
     };
     const sc = M.scopus || fb.scopus;
-    card("scopus", Lk.scopus, [[sc?.documents, "m_docs"], [sc?.citations, "m_citations"], ...(M.scopus ? [[M.scopus.hIndex, "m_hindex"]] : [])],
-      statusLine("scopus", M.scopus ? null : fb.scopus ? "fallback" : null));
+    card("scopus", Lk.scopus, [[sc?.documents, "m_docs"], [sc?.citations, "m_citations"], ...(sc?.hIndex != null ? [[sc.hIndex, "m_hindex"]] : [])],
+      M.scopus ? statusLine("scopus") : fb.scopus
+        ? `<span class="status status--fallback">${esc(t("src_fallback"))} · ${esc(fb.asOf || "")}${fb.scopus.hIndexAsOf ? ` (${esc(t("m_hindex"))}: ${esc(fb.scopus.hIndexAsOf)})` : ""}</span>`
+        : statusLine("scopus"));
     const gs = M.scholar || fb.googleScholar;
     card("scholar", Lk.googleScholar, [[gs?.citations, "m_citations"], ...(M.scholar ? [[M.scholar.hIndex, "m_hindex"], [M.scholar.i10, "m_i10"]] : [])],
       statusLine("scholar", M.scholar ? null : "fallback"));
