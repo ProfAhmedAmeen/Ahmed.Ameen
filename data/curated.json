@@ -46,6 +46,14 @@
       "hIndex": 4,
       "hIndexAsOf": "2026-12"
     },
+    "webOfScience": {
+      "asOf": "2026-12",
+      "documents": 4,
+      "citations": 3,
+      "hIndex": 1,
+      "citingArticles": 3,
+      "citationsNoSelf": 1
+    },
     "googleScholar": {
       "citations": 82
     }

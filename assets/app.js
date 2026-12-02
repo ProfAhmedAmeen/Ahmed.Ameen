@@ -147,7 +147,9 @@
       ["scopus", Lk.scopus, (() => { const s = M.scopus || C.fallbackMetrics?.scopus; return s
         ? `${fmtN(s.documents)} ${t("m_docs")} · ${fmtN(s.citations)} ${t("m_citations")}${s.hIndex != null ? ` · ${t("m_hindex")} ${s.hIndex}` : ""}`
         : "Author ID " + C.ids.scopusAuthorId; })()],
-      ["wos", Lk.webOfScience, M.wos ? `${fmtN(M.wos.documents)} ${t("m_docs")} · ${fmtN(M.wos.citations)} ${t("m_citations")}` : "ResearcherID " + C.ids.wosResearcherId],
+      ["wos", Lk.webOfScience, (() => { const s = M.wos || C.fallbackMetrics?.webOfScience; return s
+        ? `${fmtN(s.documents)} ${t("m_docs")} · ${fmtN(s.citations)} ${t("m_citations")}${s.hIndex != null ? ` · ${t("m_hindex")} ${s.hIndex}` : ""}`
+        : "ResearcherID " + C.ids.wosResearcherId; })()],
       ["scholar", Lk.googleScholar, M.scholar ? `${fmtN(M.scholar.citations)} ${t("m_citations")} · ${t("m_hindex")} ${M.scholar.hIndex}` : ""],
       ["orcid", Lk.orcid, C.ids.orcid],
       ["researchGate", Lk.researchGate, man.researchGate?.reads ? `${fmtN(man.researchGate.reads)} ${t("m_reads")}` : ""],
@@ -193,7 +195,11 @@
     const gs = M.scholar || fb.googleScholar;
     card("scholar", Lk.googleScholar, [[gs?.citations, "m_citations"], ...(M.scholar ? [[M.scholar.hIndex, "m_hindex"], [M.scholar.i10, "m_i10"]] : [])],
       statusLine("scholar", M.scholar ? null : "fallback"));
-    card("wos", Lk.webOfScience, [[M.wos?.documents, "m_docs"], [M.wos?.citations, "m_citations"], [M.wos?.hIndex, "m_hindex"]], statusLine("wos"));
+    const ws = M.wos || fb.webOfScience;
+    card("wos", Lk.webOfScience, [[ws?.documents, "m_docs"], [ws?.citations, "m_citations"], [ws?.hIndex, "m_hindex"]],
+      M.wos ? statusLine("wos") : fb.webOfScience
+        ? `<span class="status status--fallback">${esc(t("src_fallback"))} · ${esc(fb.webOfScience.asOf || fb.asOf || "")}</span>`
+        : statusLine("wos"));
     card("openalex", L.sources?.openalex && L._raw?.openalex?.authorId ? `https://openalex.org/authors/${L._raw.openalex.authorId}` : null,
       [[M.openalex?.works, "m_works"], [M.openalex?.citations, "m_citations"], [M.openalex?.hIndex, "m_hindex"]], statusLine("openalex"));
     card("orcid", Lk.orcid, [[M.orcid?.works, "m_works"]], statusLine("orcid"));
