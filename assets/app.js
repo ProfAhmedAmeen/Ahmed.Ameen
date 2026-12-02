@@ -24,7 +24,7 @@
       hero_cites: "Citations", hero_src: "Google Scholar", works_listed: "works listed", idx_new: "New",
       why_only: "With “Why cite” note", views: "views", any: "All",
       all_themes: "All themes", all_regions: "All regions", all_evidence: "All evidence types", all_types: "All document types",
-      not_listed: "not linked yet", updated: "updated", sources_label: "Sources", m_recent: "Recent videos"
+      not_listed: "not linked yet", updated: "updated", sources_label: "Sources", m_recent: "Recent videos", m_citing: "Citing articles"
     },
     ar: {
       chart_cites: "الاستشهادات سنويًا", chart_pubs: "المنشورات سنويًا", chart_src_cites: "المصدر: OpenAlex",
@@ -32,7 +32,7 @@
       hero_cites: "استشهادًا", hero_src: "Google Scholar", works_listed: "عملًا منشورًا", idx_new: "جديد",
       why_only: "مع ملاحظة «لماذا يُستشهد به»", views: "مشاهدة", any: "الكل",
       all_themes: "كل المحاور", all_regions: "كل المناطق", all_evidence: "كل أنواع الأدلة", all_types: "كل أنواع الوثائق",
-      not_listed: "غير مرتبط بعد", updated: "حُدِّث", sources_label: "المصادر", m_recent: "فيديوهات حديثة"
+      not_listed: "غير مرتبط بعد", updated: "حُدِّث", sources_label: "المصادر", m_recent: "فيديوهات حديثة", m_citing: "المقالات المستشهِدة"
     },
     el: {
       chart_cites: "Αναφορές ανά έτος", chart_pubs: "Δημοσιεύσεις ανά έτος", chart_src_cites: "Πηγή: OpenAlex",
@@ -40,7 +40,7 @@
       hero_cites: "Αναφορές", hero_src: "Google Scholar", works_listed: "καταγεγραμμένες εργασίες", idx_new: "Νέες",
       why_only: "Με σημείωση «Γιατί να την παραθέσετε»", views: "προβολές", any: "Όλα",
       all_themes: "Όλα τα πεδία", all_regions: "Όλες οι περιοχές", all_evidence: "Όλα τα είδη τεκμηρίων", all_types: "Όλα τα είδη δημοσιεύσεων",
-      not_listed: "δεν έχει συνδεθεί ακόμη", updated: "ενημερώθηκε", sources_label: "Πηγές", m_recent: "Πρόσφατα βίντεο"
+      not_listed: "δεν έχει συνδεθεί ακόμη", updated: "ενημερώθηκε", sources_label: "Πηγές", m_recent: "Πρόσφατα βίντεο", m_citing: "Άρθρα που παραθέτουν"
     }
   };
   const LABELS_EL = {
@@ -196,7 +196,8 @@
     card("scholar", Lk.googleScholar, [[gs?.citations, "m_citations"], ...(M.scholar ? [[M.scholar.hIndex, "m_hindex"], [M.scholar.i10, "m_i10"]] : [])],
       statusLine("scholar", M.scholar ? null : "fallback"));
     const ws = M.wos || fb.webOfScience;
-    card("wos", Lk.webOfScience, [[ws?.documents, "m_docs"], [ws?.citations, "m_citations"], [ws?.hIndex, "m_hindex"]],
+    card("wos", Lk.webOfScience, [[ws?.documents, "m_docs"], [ws?.citations, "m_citations"], [ws?.hIndex, "m_hindex"],
+      ...(ws?.citingArticles != null ? [[ws.citingArticles, "m_citing"]] : [])],
       M.wos ? statusLine("wos") : fb.webOfScience
         ? `<span class="status status--fallback">${esc(t("src_fallback"))} · ${esc(fb.webOfScience.asOf || fb.asOf || "")}</span>`
         : statusLine("wos"));
