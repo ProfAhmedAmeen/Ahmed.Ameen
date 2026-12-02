@@ -33,7 +33,29 @@
       why_only: "مع ملاحظة «لماذا يُستشهد به»", views: "مشاهدة", any: "الكل",
       all_themes: "كل المحاور", all_regions: "كل المناطق", all_evidence: "كل أنواع الأدلة", all_types: "كل أنواع الوثائق",
       not_listed: "غير مرتبط بعد", updated: "حُدِّث", sources_label: "المصادر", m_recent: "فيديوهات حديثة"
+    },
+    el: {
+      chart_cites: "Αναφορές ανά έτος", chart_pubs: "Δημοσιεύσεις ανά έτος", chart_src_cites: "Πηγή: OpenAlex",
+      chart_src_pubs: "Πηγή: η παρακάτω λίστα", src_profile: "ανοίξτε το προφίλ για τα τρέχοντα στοιχεία",
+      hero_cites: "Αναφορές", hero_src: "Google Scholar", works_listed: "καταγεγραμμένες εργασίες", idx_new: "Νέες",
+      why_only: "Με σημείωση «Γιατί να την παραθέσετε»", views: "προβολές", any: "Όλα",
+      all_themes: "Όλα τα πεδία", all_regions: "Όλες οι περιοχές", all_evidence: "Όλα τα είδη τεκμηρίων", all_types: "Όλα τα είδη δημοσιεύσεων",
+      not_listed: "δεν έχει συνδεθεί ακόμη", updated: "ενημερώθηκε", sources_label: "Πηγές", m_recent: "Πρόσφατα βίντεο"
     }
+  };
+  const LABELS_EL = {
+    "Architecture": "Αρχιτεκτονική", "Epigraphy": "Επιγραφική", "Waqf": "Βακούφια & μεντρεσέδες", "Heritage Science": "Επιστήμη πολιτιστικής κληρονομιάς",
+    "History & Sources": "Ιστορία & πηγές", "Other": "Άλλο",
+    "Greece/Balkans": "Ελλάδα & Βαλκάνια", "Egypt": "Αίγυπτος", "UAE/Gulf": "ΗΑΕ & Κόλπος", "China": "Κίνα",
+    "Iran/Central Asia": "Ιράν & Κεντρική Ασία", "Islamic world": "Ισλαμικός κόσμος", "Middle East": "Μέση Ανατολή",
+    "Africa/Europe": "Αφρική & Ευρώπη", "Global": "Παγκόσμια", "Libya": "Λιβύη", "Syria/Levant": "Συρία & Λεβάντε",
+    "Article": "Άρθρο", "Book": "Βιβλίο", "Book chapter": "Κεφάλαιο βιβλίου", "Conference paper": "Ανακοίνωση συνεδρίου",
+    "Magazine article": "Άρθρο σε περιοδικό ευρείας κυκλοφορίας", "Other publication": "Άλλη δημοσίευση", "Report": "Έκθεση",
+    "Translation": "Μετάφραση", "Thesis": "Διατριβή",
+    "Architectural survey": "Αρχιτεκτονική αποτύπωση", "Archival/waqf": "Αρχεία & βακουφνάμες", "Case study": "Μελέτη περίπτωσης",
+    "Excavation": "Ανασκαφή", "Inscriptions": "Επιγραφές", "Language teaching": "Διδασκαλία γλώσσας", "Manuscripts": "Χειρόγραφα",
+    "Material analysis": "Ανάλυση υλικών", "Numismatics": "Νομισματική", "Policy/legal": "Πολιτική & δίκαιο", "Quantitative": "Ποσοτική μελέτη",
+    "Technology": "Τεχνολογία", "Textual sources": "Γραπτές πηγές", "Travellers' accounts": "Περιηγητικές μαρτυρίες"
   };
   const LABELS_AR = {
     "Architecture": "العمارة", "Epigraphy": "النقوش", "Waqf": "الوقف والمدارس", "Heritage Science": "علوم التراث",
@@ -66,10 +88,12 @@
   let C, L, PUBS = [];
   const S = { lang: document.documentElement.lang || "en", q: "", index: "all", theme: "", region: "", evidence: "", type: "", sort: "year", whyOnly: false };
   const t = (k) => (C?.i18n?.[S.lang]?.[k]) ?? DEFAULTS[S.lang]?.[k] ?? C?.i18n?.en?.[k] ?? DEFAULTS.en[k] ?? k;
-  const label = (v) => (S.lang === "ar" && LABELS_AR[v]) || v;
+  const LANGS = ["en", "ar", "el"];
+  const LOCALES = { en: "en-GB", ar: "ar-u-nu-latn", el: "el-GR" };
+  const label = (v) => ({ ar: LABELS_AR, el: LABELS_EL }[S.lang]?.[v]) || v;
   const dateFmt = (iso, opts = { year: "numeric", month: "short", day: "numeric" }) => {
     if (!iso) return "";
-    try { return new Intl.DateTimeFormat(S.lang === "ar" ? "ar-u-nu-latn" : "en-GB", opts).format(new Date(iso)); } catch { return iso.slice(0, 10); }
+    try { return new Intl.DateTimeFormat(LOCALES[S.lang] || "en-GB", opts).format(new Date(iso)); } catch { return iso.slice(0, 10); }
   };
 
   // ---------------------------------------------------------------- data
@@ -95,8 +119,7 @@
     html.lang = S.lang; html.dir = S.lang === "ar" ? "rtl" : "ltr";
     $$("[data-i18n]").forEach((el) => { const v = t(el.dataset.i18n); if (v) el.textContent = v; });
     $("#q").placeholder = t("search_ph");
-    $("#langBtn").textContent = S.lang === "ar" ? "EN" : "ع";
-    $("#langBtn").setAttribute("aria-label", S.lang === "ar" ? "English" : "العربية");
+    $$("#langSwitch [data-lang]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === S.lang)));
     document.title = `${t("name")} — ${t("nav_pubs")}`;
   }
 
@@ -414,7 +437,9 @@
   }
 
   function wire() {
-    $("#langBtn").addEventListener("click", () => { S.lang = S.lang === "ar" ? "en" : "ar"; localStorage.setItem("lang", S.lang); renderAll(); });
+    $$("#langSwitch [data-lang]").forEach((b) => b.addEventListener("click", () => {
+      S.lang = LANGS.includes(b.dataset.lang) ? b.dataset.lang : "en"; localStorage.setItem("lang", S.lang); renderAll();
+    }));
     $("#themeBtn").addEventListener("click", () => {
       const dark = document.documentElement.dataset.theme ? document.documentElement.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
       document.documentElement.dataset.theme = dark ? "light" : "dark"; localStorage.setItem("theme", document.documentElement.dataset.theme);

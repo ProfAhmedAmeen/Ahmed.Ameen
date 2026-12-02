@@ -15,7 +15,7 @@
   <meta property="og:url" content="https://ahmed.ameen.qalampk.nl/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=EB+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/style.css" />
   <script type="application/ld+json">
   {
@@ -45,7 +45,9 @@
   <script>
     // set language/theme before first paint (no flash)
     (function () {
-      var l = localStorage.getItem("lang") || ((navigator.language || "").startsWith("ar") ? "ar" : "en");
+      var nl = (navigator.language || "").slice(0, 2);
+      var l = localStorage.getItem("lang") || (nl === "ar" || nl === "el" ? nl : "en");
+      if (["en", "ar", "el"].indexOf(l) < 0) l = "en";
       document.documentElement.lang = l; document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
       var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t;
     })();
@@ -69,7 +71,11 @@
         <a href="#videos" data-i18n="nav_videos">Videos</a>
       </div>
       <div class="nav__tools">
-        <button class="iconbtn" id="langBtn" type="button" aria-label="Switch language">ع</button>
+        <div class="langswitch" id="langSwitch" role="group" aria-label="Language">
+          <button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
+          <button type="button" data-lang="ar" lang="ar" aria-label="العربية">ع</button>
+          <button type="button" data-lang="el" lang="el" aria-label="Ελληνικά">ΕΛ</button>
+        </div>
         <button class="iconbtn" id="themeBtn" type="button" aria-label="Toggle dark mode">
           <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.39 5.39 0 0 1-4.4 2.26 5.4 5.4 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1Z"/></svg>
         </button>

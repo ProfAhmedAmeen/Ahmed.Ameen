@@ -201,8 +201,17 @@ def src_crossref(dois):
 
 def src_scholar(ids):
     user = ids["googleScholarUser"]
-    serp = os.environ.get("SERPAPI_KEY")
+    serp = (os.environ.get("SERPAPI_KEY") or "").strip().strip('"').strip("'")
     if serp:  # reliable route when Google blocks datacenter IPs (e.g. GitHub runners)
+        try:
+            return _scholar_serpapi(user, serp)
+        except Exception as e:  # noqa: BLE001
+            print(f"  scholar   SerpAPI failed ({e}); trying the profile page", file=sys.stderr)
+    return _scholar_page(user)
+
+
+def _scholar_serpapi(user, serp):
+    if True:
         d = jget(f"https://serpapi.com/search.json?engine=google_scholar_author&author_id={user}"
                  f"&num=100&sort=pubdate&api_key={serp}")
         tbl = {k: v for row in d.get("cited_by", {}).get("table", []) for k, v in row.items()}
@@ -214,6 +223,8 @@ def src_scholar(ids):
                             "i10": tbl.get("i10_index", {}).get("all")},
                 "works": arts, "via": "serpapi"}
 
+
+def _scholar_page(user):
     page = http(f"https://scholar.google.com/citations?user={user}&hl=en&cstart=0&pagesize=100&sortby=pubdate",
                 browser=True)
     nums = re.findall(r'class="gsc_rsb_std">(\d+)<', page)
