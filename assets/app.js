@@ -24,7 +24,7 @@
       hero_cites: "Citations", hero_src: "Google Scholar", works_listed: "works listed", idx_new: "New",
       why_only: "With “Why cite” note", views: "views", any: "All",
       all_themes: "All themes", all_regions: "All regions", all_evidence: "All evidence types", all_types: "All document types",
-      not_listed: "not linked yet", updated: "updated", sources_label: "Sources", m_recent: "Recent videos", m_citing: "Citing articles"
+      not_listed: "not linked yet", updated: "updated", sources_label: "Sources", m_recent: "Recent videos", m_citing: "Citing articles", m_citing_docs: "Citing documents"
     },
     ar: {
       chart_cites: "الاستشهادات سنويًا", chart_pubs: "المنشورات سنويًا", chart_src_cites: "المصدر: OpenAlex",
@@ -32,7 +32,7 @@
       hero_cites: "استشهادًا", hero_src: "Google Scholar", works_listed: "عملًا منشورًا", idx_new: "جديد",
       why_only: "مع ملاحظة «لماذا يُستشهد به»", views: "مشاهدة", any: "الكل",
       all_themes: "كل المحاور", all_regions: "كل المناطق", all_evidence: "كل أنواع الأدلة", all_types: "كل أنواع الوثائق",
-      not_listed: "غير مرتبط بعد", updated: "حُدِّث", sources_label: "المصادر", m_recent: "فيديوهات حديثة", m_citing: "المقالات المستشهِدة"
+      not_listed: "غير مرتبط بعد", updated: "حُدِّث", sources_label: "المصادر", m_recent: "فيديوهات حديثة", m_citing: "المقالات المستشهِدة", m_citing_docs: "الوثائق المستشهِدة"
     },
     el: {
       chart_cites: "Αναφορές ανά έτος", chart_pubs: "Δημοσιεύσεις ανά έτος", chart_src_cites: "Πηγή: OpenAlex",
@@ -40,7 +40,7 @@
       hero_cites: "Αναφορές", hero_src: "Google Scholar", works_listed: "καταγεγραμμένες εργασίες", idx_new: "Νέες",
       why_only: "Με σημείωση «Γιατί να την παραθέσετε»", views: "προβολές", any: "Όλα",
       all_themes: "Όλα τα πεδία", all_regions: "Όλες οι περιοχές", all_evidence: "Όλα τα είδη τεκμηρίων", all_types: "Όλα τα είδη δημοσιεύσεων",
-      not_listed: "δεν έχει συνδεθεί ακόμη", updated: "ενημερώθηκε", sources_label: "Πηγές", m_recent: "Πρόσφατα βίντεο", m_citing: "Άρθρα που παραθέτουν"
+      not_listed: "δεν έχει συνδεθεί ακόμη", updated: "ενημερώθηκε", sources_label: "Πηγές", m_recent: "Πρόσφατα βίντεο", m_citing: "Άρθρα που παραθέτουν", m_citing_docs: "Τεκμήρια που παραθέτουν"
     }
   };
   const LABELS_EL = {
@@ -188,7 +188,8 @@
         ${status}${href ? `<a href="${esc(href)}" target="_blank" rel="noopener" aria-label="${esc(P.name)} — ${esc(t("open_profile"))}"></a>` : ""}</article>`);
     };
     const sc = M.scopus || fb.scopus;
-    card("scopus", Lk.scopus, [[sc?.documents, "m_docs"], [sc?.citations, "m_citations"], ...(sc?.hIndex != null ? [[sc.hIndex, "m_hindex"]] : [])],
+    card("scopus", Lk.scopus, [[sc?.documents, "m_docs"], [sc?.citations, "m_citations"], ...(sc?.hIndex != null ? [[sc.hIndex, "m_hindex"]] : []),
+      ...((sc?.citedByDocuments ?? sc?.citedBy) != null ? [[sc.citedByDocuments ?? sc.citedBy, "m_citing_docs"]] : [])],
       M.scopus ? statusLine("scopus") : fb.scopus
         ? `<span class="status status--fallback">${esc(t("src_fallback"))} · ${esc(fb.scopus.asOf || fb.asOf || "")}</span>`
         : statusLine("scopus"));
