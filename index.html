@@ -3,2092 +3,268 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#fffaf3" />
-  <title>Ahmed Ameen — Research & Publications</title>
-  <meta name="description" content="Research landing page: Islamic/Ottoman architecture, epigraphy, waqf & madrasas, and heritage science (manuscript conservation)." />
-  <style>
-    :root{--bg:#fffaf3;--card:#ffffff;--muted:#53607d;--text:#1d2744;--accent:#0a8f8c;--accent2:#7c5cff;--coral:#ff6b6b;--sun:#ffb020;--line:rgba(29,39,68,.12);--shadow:0 10px 30px rgba(70,90,160,.12)}
-    *{box-sizing:border-box}
-
-    body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial; color:var(--text);
-      background:radial-gradient(900px 520px at 8% -5%, rgba(255,208,102,.45), transparent 60%),
-                 radial-gradient(900px 520px at 95% 0%, rgba(125,200,255,.45), transparent 60%),
-                 radial-gradient(900px 600px at 60% 105%, rgba(255,170,210,.35), transparent 60%),
-                 linear-gradient(180deg,#fffaf3 0%,#f3f9ff 55%,#fff5fb 100%); background-attachment:fixed}
-    html[dir="rtl"] body{font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif}
-
-    a{color:var(--accent); text-decoration:none} a:hover{text-decoration:underline}
-
-    .wrap{max-width:1080px;margin:0 auto;padding:28px 18px 56px}
-    .topbar{display:flex;justify-content:flex-end}
-
-    header{display:flex;gap:18px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;margin-top:10px;padding:24px;border-radius:26px;
-      background:linear-gradient(135deg,rgba(255,255,255,.92),rgba(255,255,255,.7)); border:1px solid var(--line); box-shadow:var(--shadow); position:relative; overflow:hidden}
-    header::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:linear-gradient(90deg,var(--sun),var(--coral),var(--accent2),var(--accent))}
-    .title{min-width:280px}
-    h1{margin:6px 0 8px;font-size:38px;letter-spacing:.2px;background:linear-gradient(90deg,#0a8f8c,#7c5cff 55%,#ff6b6b);-webkit-background-clip:text;background-clip:text;color:transparent}
-    .subtitle{margin:0;color:var(--muted);line-height:1.6}
-
-    .pillrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-    .pill{border:1px solid var(--line); background:#fff; padding:7px 12px;border-radius:999px; font-size:13px; color:var(--muted)}
-    .pillrow .pill:nth-child(1){background:#e3f6f5;color:#06716f;border-color:#bfe9e7}
-    .pillrow .pill:nth-child(2){background:#fff1d6;color:#9a5b00;border-color:#ffe0a3}
-    .pillrow .pill:nth-child(3){background:#ffe6e6;color:#b23a3a;border-color:#ffc9c9}
-    .pillrow .pill:nth-child(4){background:#ece7ff;color:#5a3fd0;border-color:#d6ccff}
-    .pillrow .pill:nth-child(5){background:#e1f0ff;color:#1c62b3;border-color:#bcdcff}
-    .pubMeta .pill,.pill.sm{padding:3px 9px;font-size:12px}
-    .pill.tagSc{background:#dff7e8;color:#12703a;border-color:#b5e8c8;font-weight:600}
-    .pill.tagNon{background:#fff1d6;color:#9a5b00;border-color:#ffe0a3;font-weight:600}
-
-    .actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:flex-end}
-    .btn{appearance:none;border:1px solid var(--line); background:#fff; color:var(--text); padding:10px 14px;border-radius:12px; font-size:14px; cursor:pointer; transition:transform .12s, box-shadow .12s, border-color .12s}
-    .btn:hover{border-color:var(--accent2); transform:translateY(-1px); box-shadow:0 6px 16px rgba(124,92,255,.18); text-decoration:none}
-    .btn.primary{background:linear-gradient(135deg,#0a8f8c,#7c5cff); border-color:transparent; color:#fff}
-
-    .toggle{display:flex;align-items:center;gap:6px;border:1px solid var(--line); background:#fff; padding:5px; border-radius:999px; flex-wrap:wrap}
-    .seg{padding:7px 12px;border-radius:999px;border:1px solid transparent; cursor:pointer; font-size:13px; color:var(--muted); background:transparent}
-    .seg:hover{background:#f1ecff}
-    .seg.active{color:#fff; background:linear-gradient(135deg,#7c5cff,#0a8f8c); box-shadow:0 4px 12px rgba(124,92,255,.3)}
-
-    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;margin-top:18px}
-    .card{grid-column:span 12; border:1px solid var(--line); background:rgba(255,255,255,.88); backdrop-filter:blur(8px); border-radius:22px; padding:20px; box-shadow:var(--shadow)}
-    .card h2{margin:0 0 12px;font-size:21px;display:inline-block;padding-bottom:4px;border-bottom:4px solid var(--sun);border-radius:2px}
-    #whycite .card h2{border-color:var(--coral)} #themes .card h2{border-color:var(--accent2)} #publications h2{border-color:var(--accent)}
-    .card p{margin:0;color:var(--muted);line-height:1.65}
-
-    .aboutGrid{display:grid;grid-template-columns:1.2fr .8fr; gap:14px}
-    .box{border:1px solid var(--line); background:linear-gradient(180deg,#ffffff,#f8fbff); border-radius:18px; padding:16px}
-    .box h3{margin:0 0 8px;font-size:16px;color:var(--accent2)}
-
-    .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
-    .chip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line); background:#fff; padding:8px 12px;border-radius:999px; font-size:13px; color:var(--text); transition:all .12s}
-    .chip:hover{background:linear-gradient(135deg,#e3f6f5,#ece7ff); text-decoration:none; transform:translateY(-1px)}
-
-    .themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px}
-    .theme{border:1px solid var(--line); background:#fff; border-radius:18px;padding:16px}
-    .theme:nth-child(1){background:#e9f8f7;border-color:#bfe9e7} .theme:nth-child(2){background:#fff4dd;border-color:#ffe0a3}
-    .theme:nth-child(3){background:#ffeaea;border-color:#ffc9c9} .theme:nth-child(4){background:#eee9ff;border-color:#d6ccff}
-    .theme h3{margin:0 0 6px;font-size:16px}
-    .theme ul{margin:8px 0 0; padding-left:18px; color:var(--muted); line-height:1.65}
-    html[dir="rtl"] .theme ul{padding-left:0; padding-right:18px}
-
-    .pubsHeader{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-    .search{display:flex;gap:8px;align-items:center}
-    input[type="search"]{width:min(420px,85vw); padding:10px 14px;border-radius:12px; border:1px solid var(--line); background:#fff; color:var(--text); outline:none}
-    input[type="search"]:focus{border-color:var(--accent2);box-shadow:0 0 0 3px rgba(124,92,255,.18)}
-    input[type="search"]::placeholder{color:#8c97b3}
-
-    .pub{border:1px solid var(--line); border-left:6px solid #b7c0da; background:#fff; border-radius:16px; padding:14px 16px; margin-top:12px; box-shadow:0 4px 14px rgba(70,90,160,.07); transition:transform .12s, box-shadow .12s}
-    .pub:hover{transform:translateY(-2px); box-shadow:0 10px 24px rgba(70,90,160,.15)}
-    .pub[data-theme="Architecture"]{border-left-color:#0a8f8c}
-    .pub[data-theme="Epigraphy"]{border-left-color:#ff6b6b}
-    .pub[data-theme="Waqf"]{border-left-color:#7c5cff}
-    .pub[data-theme="Heritage Science"]{border-left-color:#2f8cff}
-    .pub[data-theme="History & Sources"]{border-left-color:#ffb020}
-    .pubTop{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}
-    .pubTitle{margin:0;font-size:15px;line-height:1.4}
-    .pubMeta{margin:6px 0 0;color:var(--muted);font-size:13px;line-height:1.6}
-    .pubActions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-    .mini{padding:7px 10px;border-radius:12px;font-size:13px}
-
-    footer{margin-top:18px;color:#6b7694;font-size:12px;line-height:1.6}
-    .toast{position:fixed; left:50%; bottom:18px; transform:translateX(-50%); background:#1d2744; color:#fff; border:1px solid var(--line); padding:10px 14px;border-radius:14px; display:none; max-width:min(720px,92vw); box-shadow:var(--shadow)}
-    .toast strong{color:#ffd47a}
-
-    .stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-    .stat{border:1px solid var(--line);background:#fff;border-radius:16px;padding:10px 14px;font-size:13px;color:var(--muted);min-width:120px}
-    .stat b{display:block;font-size:26px;line-height:1.1}
-    .stat.c1{background:#e9f8f7;border-color:#bfe9e7} .stat.c1 b{color:#0a8f8c}
-    .stat.c2{background:#fff4dd;border-color:#ffe0a3} .stat.c2 b{color:#d98200}
-    .stat.c3{background:#eee9ff;border-color:#d6ccff} .stat.c3 b{color:#6a49e8}
-    .stat.c4{background:#ffeaea;border-color:#ffc9c9} .stat.c4 b{color:#e04848}
-    .stat.note{flex-basis:100%;border:none;background:none;padding:0;font-size:12px;min-width:0}
-    .whyList{margin:12px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-    .whyList li{border:1px solid var(--line);background:#fff;border-radius:16px;padding:14px;color:var(--muted);line-height:1.6;font-size:14px;border-top:4px solid var(--sun)}
-    .whyList li:nth-child(4n+2){border-top-color:var(--coral)} .whyList li:nth-child(4n+3){border-top-color:var(--accent2)} .whyList li:nth-child(4n+4){border-top-color:var(--accent)}
-    .whyList li b{color:var(--text)}
-    details.why{margin-top:10px;border-top:1px dashed var(--line);padding-top:8px}
-    details.why summary{cursor:pointer;color:var(--accent2);font-size:13px;font-weight:600}
-    details.why p{margin:6px 0 0;color:var(--muted);font-size:13px;line-height:1.6}
-    details.why p b{color:var(--text)}
-    .facets select{background:#fff;color:var(--text);border:1px solid var(--line);border-radius:12px;padding:8px 12px;font-size:13px}
-    .facets select option{color:#111}
-    @media (max-width:860px){
-      .whyList{grid-template-columns:1fr}
-      .themes{grid-template-columns:1fr}
-      .aboutGrid{grid-template-columns:1fr}
-      h1{font-size:30px}
-    }
-  </style>
+  <title>Prof. Ahmed Ameen — Islamic Archaeology · Research & Publications</title>
+  <meta name="description" content="Prof. Ahmed Ameen — Islamic/Ottoman architecture, epigraphy, waqf & madrasas, and heritage science. Publications with DOI, citations and ready-to-paste references, updated automatically from Scopus, Web of Science, Google Scholar, ORCID and YouTube." />
+  <meta name="theme-color" content="#f6f1e7" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0e1726" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://ahmed.ameen.qalampk.nl/" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Prof. Ahmed Ameen — Islamic Archaeology" />
+  <meta property="og:description" content="Ottoman architecture & epigraphy in Greece and the Balkans, Ayyubid madrasas, heritage science." />
+  <meta property="og:url" content="https://ahmed.ameen.qalampk.nl/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ahmed Ameen",
+    "alternateName": "أحمد أمين",
+    "jobTitle": "Professor of Islamic Archaeology",
+    "affiliation": [
+      {"@type": "CollegeOrUniversity", "name": "Fayoum University"},
+      {"@type": "CollegeOrUniversity", "name": "University of Sharjah"}
+    ],
+    "url": "https://ahmed.ameen.qalampk.nl/",
+    "identifier": "https://orcid.org/0000-0002-1898-2781",
+    "sameAs": [
+      "https://orcid.org/0000-0002-1898-2781",
+      "https://www.scopus.com/authid/detail.uri?authorId=57217019960",
+      "https://www.webofscience.com/wos/author/record/IVH-3451-2023",
+      "https://scholar.google.com/citations?user=X2QH7VoAAAAJ",
+      "https://www.researchgate.net/profile/Ahmed-Ameen-3",
+      "https://www.linkedin.com/in/ahmed-ameen-a0366345/",
+      "https://www.youtube.com/@AhmadAmeenDr"
+    ],
+    "knowsAbout": ["Islamic architecture", "Ottoman architecture", "Islamic epigraphy", "Waqf", "Heritage science"]
+  }
+  </script>
+  <script>
+    // set language/theme before first paint (no flash)
+    (function () {
+      var l = localStorage.getItem("lang") || ((navigator.language || "").startsWith("ar") ? "ar" : "en");
+      document.documentElement.lang = l; document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+      var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t;
+    })();
+  </script>
 </head>
 <body>
-  <div class="wrap">
-    <div class="topbar" aria-label="Top controls">
-      <div class="toggle" role="group" aria-label="Language toggle">
-        <button class="seg active" id="langEN" type="button">EN</button>
-        <button class="seg" id="langAR" type="button">AR</button>
+  <a class="skip" href="#publications" data-i18n="nav_pubs">Publications</a>
+
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <svg class="brand__star" viewBox="0 0 40 40" aria-hidden="true"><use href="#khatam"/></svg>
+        <span class="brand__name" data-i18n="name">Ahmed Ameen</span>
+      </a>
+      <div class="nav__links" id="navLinks">
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#impact" data-i18n="nav_metrics">Impact</a>
+        <a href="#themes" data-i18n="nav_themes">Research Themes</a>
+        <a href="#why" data-i18n="nav_why">Why Cite</a>
+        <a href="#publications" data-i18n="nav_pubs">Publications</a>
+        <a href="#videos" data-i18n="nav_videos">Videos</a>
+      </div>
+      <div class="nav__tools">
+        <button class="iconbtn" id="langBtn" type="button" aria-label="Switch language">ع</button>
+        <button class="iconbtn" id="themeBtn" type="button" aria-label="Toggle dark mode">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.39 5.39 0 0 1-4.4 2.26 5.4 5.4 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1Z"/></svg>
+        </button>
+        <button class="iconbtn nav__menu" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+        </button>
       </div>
     </div>
+  </nav>
 
-    <header>
-      <div class="title">
-        <h1>Ahmed Ameen</h1>
-        <p class="subtitle" data-i18n="subtitle">
-          Research profile focused on Islamic/Ottoman architecture, epigraphy (inscriptions), waqf & educational institutions, and heritage science (manuscript conservation).
-        </p>
-        <div class="pillrow" aria-label="Keywords">
-          <span class="pill" data-i18n="pill_arch">Islamic Architecture</span>
-          <span class="pill" data-i18n="pill_ottoman">Ottoman Studies</span>
-          <span class="pill" data-i18n="pill_epi">Epigraphy & Calligraphy</span>
-          <span class="pill" data-i18n="pill_waqf">Waqf & Madrasas</span>
-          <span class="pill" data-i18n="pill_hs">Heritage Science</span>
+  <header class="hero" id="top">
+    <div class="hero__pattern" aria-hidden="true"></div>
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <p class="kicker" data-i18n="hero_kicker">Professor of Islamic Archaeology</p>
+        <h1 data-i18n="name">Ahmed Ameen</h1>
+        <p class="hero__role" data-i18n="role">Professor, Islamic Archaeology, Fayoum University (Egypt); History and Islamic Civilization, University of Sharjah (UAE)</p>
+        <p class="hero__lead" data-i18n="subtitle">Research profile focused on Islamic/Ottoman architecture, epigraphy (inscriptions), waqf &amp; educational institutions, and heritage science (manuscript conservation).</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#publications" data-i18n="nav_pubs">Publications</a>
+          <a class="btn" href="#why" data-i18n="nav_why">Why Cite</a>
         </div>
+        <div class="hero__ids" id="heroIds"></div>
       </div>
-
-      <div class="actions">
-        <a class="btn" href="#about" data-i18n="nav_about">About</a>
-        <a class="btn" href="#whycite" data-i18n="nav_why">Why Cite</a>
-        <a class="btn" href="#themes" data-i18n="nav_themes">Research Themes</a>
-        <a class="btn" href="#publications" data-i18n="nav_pubs">Publications</a>
-        <button class="btn primary" id="downloadBib" type="button" data-i18n="btn_bib_all">Download BibTeX (.bib)</button>
-        <button class="btn" id="downloadRIS" type="button" data-i18n="btn_ris_all">Download RIS (.ris)</button>
+      <div class="hero__art" aria-hidden="true">
+        <svg viewBox="0 0 400 400" class="rosette">
+          <defs>
+            <symbol id="khatam" viewBox="0 0 40 40">
+              <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
+                <rect x="8" y="8" width="24" height="24"/>
+                <rect x="8" y="8" width="24" height="24" transform="rotate(45 20 20)"/>
+                <circle cx="20" cy="20" r="4.5"/>
+              </g>
+            </symbol>
+          </defs>
+          <g class="rosette__g" fill="none" stroke="currentColor" stroke-linejoin="round">
+            <g id="ring1" stroke-width="1.4">
+              <rect x="80" y="80" width="240" height="240"/>
+              <rect x="80" y="80" width="240" height="240" transform="rotate(45 200 200)"/>
+            </g>
+            <g stroke-width="1.1" opacity=".75">
+              <rect x="120" y="120" width="160" height="160" transform="rotate(22.5 200 200)"/>
+              <rect x="120" y="120" width="160" height="160" transform="rotate(67.5 200 200)"/>
+            </g>
+            <g stroke-width="1" opacity=".55">
+              <circle cx="200" cy="200" r="182"/>
+              <circle cx="200" cy="200" r="58"/>
+              <circle cx="200" cy="200" r="34"/>
+            </g>
+            <g stroke-width="1" opacity=".45">
+              <path d="M200 18v364M18 200h364M71 71l258 258M329 71 71 329"/>
+            </g>
+          </g>
+          <circle class="rosette__disc" cx="200" cy="200" r="100"/>
+          <circle cx="200" cy="200" r="100" fill="none" stroke="currentColor" stroke-width="1.4"/>
+          <circle cx="200" cy="200" r="92" fill="none" stroke="currentColor" stroke-width=".8" opacity=".6"/>
+        </svg>
+        <div class="hero__stats" id="heroStats"></div>
       </div>
-    </header>
+    </div>
+  </header>
 
-    <section class="grid" id="about">
-      <div class="card">
-        <h2 data-i18n="about_title">About</h2>
-        <div class="aboutGrid">
-          <div class="box">
-            <h3 data-i18n="about_sub">Short bio</h3>
-            <p data-i18n="about_text">
-              I work at the intersection of Islamic/Ottoman architectural history, epigraphy, and evidence-based heritage studies. My recent work also engages heritage science through multi-analytical study of manuscript materials.
-            </p>
-            <p style="margin-top:10px"><b data-i18n="role">Professor, History and Islamic Civilization, University of Sharjah (UAE)</b></p>
-            <p style="margin-top:10px" data-i18n="about_text2">
-              My research documents and interprets Ottoman monuments and their inscriptions in Greece and the Balkans, and extends to Ayyubid madrasas in Cairo, Qur’anic epigraphy in Quanzhou, the UAE’s Islamic heritage, and the material analysis of Islamic–African manuscripts. I hold a PhD in Islamic Archaeology (University of Athens, 2010) and have served as Editor-in-Chief of <em>SHEDET</em>, a Scopus-indexed journal. My book <em>Islamic Architecture in Greece: Mosques</em> (Bibliotheca Alexandrina, 2017) catalogues the mosque heritage of a country with roughly 300 Islamic antiquities.
-            </p>
-            <div class="stats" id="stats"></div>
-          </div>
-          <div class="box">
-            <h3 data-i18n="about_links">Profiles</h3>
-            <div class="links" id="profileLinks"></div>
-            <p class="pubMeta" style="margin-top:10px" data-i18n="about_hint">
-              Tip: keep your author identifiers consistent (name + affiliation + ORCID) to reduce citation splitting.
-            </p>
-          </div>
+  <main>
+    <section class="section" id="about">
+      <div class="wrap about">
+        <div>
+          <h2 class="h2" data-i18n="about_title">About</h2>
+          <p class="lead" data-i18n="about_text"></p>
+          <p data-i18n="about_text2"></p>
+          <div class="pillrow" id="pills"></div>
         </div>
+        <aside class="card profiles" aria-labelledby="profilesTitle">
+          <h3 id="profilesTitle" data-i18n="profiles_title">Find me on</h3>
+          <p class="muted small" data-i18n="profiles_sub"></p>
+          <ul class="profiles__list" id="profiles"></ul>
+        </aside>
       </div>
     </section>
 
-    <section class="grid" id="whycite">
-      <div class="card">
-        <h2 data-i18n="why_title">Why cite this work?</h2>
-        <p data-i18n="why_intro">If your own research touches any of the situations below, one of these papers offers a ready evidence base, method or open question you can build on. Publications with a “Why cite this?” note are marked below.</p>
-        <ul class="whyList">
-          <li data-i18n="q1">Are you describing Ottoman mosques, markets or madrasas in Greece or the Balkans? Start from the documented corpus, typologies and patronage studies here.</li>
-          <li data-i18n="q2">Are you reading a foundation or dedicatory inscription? See how inscriptions were used to re-date, re-attribute and reinterpret monuments.</li>
-          <li data-i18n="q3">Does colour affect how an inscription is seen and read? The Didymóteichon study offers a case and a framework for visual impact.</li>
-          <li data-i18n="q4">Are you mapping waqf institutions or madrasas in Ayyubid Cairo? Use the site-based analytical approach and the documentary evidence.</li>
-          <li data-i18n="q5">Are you studying amulets, talismans or paper manuscripts? See a multi-technique workflow (imaging, FTIR, Raman, LIBS, LIF) applied to Islamic–African collections.</li>
-          <li data-i18n="q8">Are you working with Islamic coins, chronicles or manuscript certificates as historical sources? See the source-critical approaches applied to them.</li>
-          <li data-i18n="q6">Do you need a precedent for linking text, patron and architecture? Several papers show how epigraphy, waqf and building evidence reinforce one another.</li>
-        </ul>
+    <section class="section section--tint" id="impact">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 class="h2" data-i18n="metrics_title">Research impact</h2>
+          <p class="muted" data-i18n="metrics_sub"></p>
+        </div>
+        <div class="metrics" id="metrics"></div>
+        <div class="impact__row">
+          <figure class="card chart" id="chartCard">
+            <figcaption><strong id="chartTitle"></strong><span class="muted small" id="chartSrc"></span></figcaption>
+            <div class="bars" id="chart"></div>
+          </figure>
+          <figure class="card chart">
+            <figcaption><strong id="chart2Title"></strong><span class="muted small" id="chart2Src"></span></figcaption>
+            <div class="bars bars--alt" id="chart2"></div>
+          </figure>
+        </div>
+        <p class="sync muted small" id="syncNote"></p>
       </div>
     </section>
 
-    <section class="grid" id="themes">
-      <div class="card">
-        <h2 data-i18n="themes_title">Research themes</h2>
-        <div class="themes">
-          <div class="theme">
-            <h3 data-i18n="t1">1) Architecture</h3>
-            <ul>
-              <li data-i18n="t1a">Mosque architecture (UAE, Ottoman world)</li>
-              <li data-i18n="t1b">Urban/commercial buildings (bedestens) & built heritage</li>
-              <li data-i18n="t1c">Comparative architectural history and typologies</li>
-            </ul>
-          </div>
-          <div class="theme">
-            <h3 data-i18n="t2">2) Epigraphy & inscriptions</h3>
-            <ul>
-              <li data-i18n="t2a">Ottoman inscriptions in Greece/Balkans</li>
-              <li data-i18n="t2b">Color, visibility, and the visual identity of inscriptions</li>
-              <li data-i18n="t2c">Multilingual inscriptions and public communication</li>
-            </ul>
-          </div>
-          <div class="theme">
-            <h3 data-i18n="t3">3) Waqf & madrasas</h3>
-            <ul>
-              <li data-i18n="t3a">Independent madrasas in Cairo (Ayyubid period)</li>
-              <li data-i18n="t3b">Institutional/urban history and educational geography</li>
-              <li data-i18n="t3c">Foundations, patronage, and documentary/inscriptional evidence</li>
-            </ul>
-          </div>
-          <div class="theme">
-            <h3 data-i18n="t4">4) Heritage science (manuscripts)</h3>
-            <ul>
-              <li data-i18n="t4a">Material and multi-analytical study of paper manuscripts</li>
-              <li data-i18n="t4b">Conservation science and evidence-based preservation</li>
-              <li data-i18n="t4c">Museum collections and Islamic–African manuscript heritage</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="card" id="publications">
-        <div class="pubsHeader" style="margin-bottom:10px">
-          <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
-            <h2 style="margin:0" data-i18n="pubs_title">Publications (DOI + Cite this work)</h2>
-            <div class="toggle" role="group" aria-label="Index filter" style="margin-left:6px">
-              <button class="seg active" id="ixSc" type="button" data-i18n="idx_sc">Scopus</button>
-              <button class="seg" id="ixNon" type="button" data-i18n="idx_non">Other publications</button>
-              <button class="seg" id="ixAll" type="button" data-i18n="idx_all">All</button>
-            </div>
-            <div class="toggle" role="group" aria-label="Theme filter">
-              <button class="seg active" id="thAll" type="button">All</button>
-              <button class="seg" id="thArch" type="button">Architecture</button>
-              <button class="seg" id="thEpi" type="button">Epigraphy</button>
-              <button class="seg" id="thWaqf" type="button">Waqf</button>
-              <button class="seg" id="thHS" type="button">Heritage Science</button>
-              <button class="seg" id="thHist" type="button">History &amp; Sources</button>
-            </div>
-          </div>
-          <div class="search">
-            <input id="q" type="search" placeholder="Search title / keywords / venue…" aria-label="Search publications" />
-          </div>
-        </div>
-        <div class="facets" id="facets" style="display:flex;gap:10px;flex-wrap:wrap;margin:0 0 12px">
-          <select id="fRegion" aria-label="Region"></select>
-          <select id="fEvidence" aria-label="Evidence type"></select>
-          <select id="fType" aria-label="Document type"></select>
-        </div>
-        <div id="pubList"></div>
-
-        <footer data-i18n="footer_tip">
-          Tip: “Cite this work” copies a ready-to-paste citation (APA). Use “BibTeX” for LaTeX users and “RIS” for EndNote/Zotero.
-        </footer>
+    <section class="section" id="themes">
+      <div class="wrap">
+        <h2 class="h2" data-i18n="themes_title">Research themes</h2>
+        <div class="themes" id="themeCards"></div>
       </div>
     </section>
-  </div>
 
-  <div class="toast" id="toast"></div>
+    <section class="section section--tint" id="why">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 class="h2" data-i18n="why_title">Why cite this work?</h2>
+          <p class="muted" data-i18n="why_intro"></p>
+        </div>
+        <div class="why" id="whyCards"></div>
+      </div>
+    </section>
 
-  <script>
-    const NL = String.fromCharCode(10);
-
-    // ====== 1) EDIT THESE FIELDS (optional) ======
-    const PROFILE = {
-      email: "",
-      orcid: "0000-0002-1898-2781",
-      scopus: "https://www.scopus.com/authid/detail.uri?authorId=57217019960",
-      webOfScience: "https://www.webofscience.com/wos/author/record/IVH-3451-2023",
-      googleScholar: "https://scholar.google.com/citations?user=X2QH7VoAAAAJ&hl=en",
-      researchGate: "https://www.researchgate.net/profile/Ahmed-Ameen-3",
-      linkedin: "https://www.linkedin.com/in/ahmed-ameen-a0366345/",
-      youtube: "https://www.youtube.com/@AhmadAmeenDr",
-      academia: "",
-      website: "https://ahmed.ameen.qalampk.nl/",
-    };
-
-    // ====== 2) TRANSLATIONS ======
-    const I18N = {
-      en: {
-        subtitle: "Research profile focused on Islamic/Ottoman architecture, epigraphy (inscriptions), waqf & educational institutions, and heritage science (manuscript conservation).",
-        pill_arch: "Islamic Architecture",
-        pill_ottoman: "Ottoman Studies",
-        pill_epi: "Epigraphy & Calligraphy",
-        pill_waqf: "Waqf & Madrasas",
-        pill_hs: "Heritage Science",
-        nav_about: "About",
-        nav_why: "Why Cite",
-        nav_themes: "Research Themes",
-        nav_pubs: "Publications",
-        btn_bib_all: "Download BibTeX (.bib)",
-        btn_ris_all: "Download RIS (.ris)",
-        about_title: "About",
-        about_sub: "Short bio",
-        about_text: "I work at the intersection of Islamic/Ottoman architectural history, epigraphy, and evidence-based heritage studies. My recent work also engages heritage science through multi-analytical study of manuscript materials.",
-        role: "Professor, Islamic Archaeology, Fayoum University (Egypt); History and Islamic Civilization, University of Sharjah (UAE)",
-        about_text2: "My research documents and interprets Ottoman monuments and their inscriptions in Greece and the Balkans, and extends to Ayyubid madrasas in Cairo, Qur’anic epigraphy in Quanzhou, the UAE’s Islamic heritage, and the material analysis of Islamic–African manuscripts. I hold a PhD in Islamic Archaeology (University of Athens, 2010) and have served as Editor-in-Chief of SHEDET, a Scopus-indexed journal. My book Islamic Architecture in Greece: Mosques (Bibliotheca Alexandrina, 2017) catalogues the mosque heritage of a country with roughly 300 Islamic antiquities.",
-        why_title: "Why cite this work?",
-        why_intro: "If your own research touches any of the situations below, one of these papers offers a ready evidence base, method or open question you can build on. Publications with a “Why cite this?” note are marked below.",
-        q1: "Are you describing Ottoman mosques, markets or madrasas in Greece or the Balkans? Start from the documented corpus, typologies and patronage studies here.",
-        q2: "Are you reading a foundation or dedicatory inscription? See how inscriptions were used to re-date, re-attribute and reinterpret monuments.",
-        q3: "Does colour affect how an inscription is seen and read? The Didymóteichon study offers a case and a framework for visual impact.",
-        q4: "Are you mapping waqf institutions or madrasas in Ayyubid Cairo? Use the site-based analytical approach and the documentary evidence.",
-        q5: "Are you studying amulets, talismans or paper manuscripts? See a multi-technique workflow (imaging, FTIR, Raman, LIBS, LIF) applied to Islamic–African collections.",
-        q6: "Do you need a precedent for linking text, patron and architecture? Several papers show how epigraphy, waqf and building evidence reinforce one another.",
-        q8: "Are you working with Islamic coins, chronicles or manuscript certificates as historical sources? See the source-critical approaches applied to them.",
-        why_btn: "Why cite this?", lbl_cite: "Cite for", lbl_method: "Reusable method", lbl_q: "Open question it raises",
-        st_pubs: "Scopus-indexed papers", st_other: "other publications (books, chapters, articles…)", st_sc: "Scopus citations", st_gs: "Google Scholar citations", st_note: "Citation totals as supplied by the author (Oct 2026); see the live profiles for current counts.", idx_sc: "Scopus", idx_non: "Other publications", idx_all: "All",
-        about_links: "Profiles",
-        about_hint: "Tip: keep your author identifiers consistent (name + affiliation + ORCID) to reduce citation splitting.",
-        themes_title: "Research themes",
-        t1: "1) Architecture",
-        t1a: "Mosque architecture (UAE, Ottoman world)",
-        t1b: "Urban/commercial buildings (bedestens) & built heritage",
-        t1c: "Comparative architectural history and typologies",
-        t2: "2) Epigraphy & inscriptions",
-        t2a: "Ottoman inscriptions in Greece/Balkans",
-        t2b: "Color, visibility, and the visual identity of inscriptions",
-        t2c: "Multilingual inscriptions and public communication",
-        t3: "3) Waqf & madrasas",
-        t3a: "Independent madrasas in Cairo (Ayyubid period)",
-        t3b: "Institutional/urban history and educational geography",
-        t3c: "Foundations, patronage, and documentary/inscriptional evidence",
-        t4: "4) Heritage science (manuscripts)",
-        t4a: "Material and multi-analytical study of paper manuscripts",
-        t4b: "Conservation science and evidence-based preservation",
-        t4c: "Museum collections and Islamic–African manuscript heritage",
-        pubs_title: "Publications (DOI + Cite this work)",
-        footer_tip: "Tip: “Cite this work” copies a ready-to-paste citation (APA). Use “BibTeX” for LaTeX users and “RIS” for EndNote/Zotero.",
-        cite_btn: "Cite this work (APA)",
-        bib_btn: "BibTeX",
-        ris_btn: "RIS (EndNote)",
-        open_doi: "Open DOI",
-        tags: "Tags",
-        copied: "Copied to clipboard",
-        done: "done",
-      },
-      ar: {
-        subtitle: "صفحة بحثية تتناول العمارة الإسلامية/العثمانية، علم النقوش والكتابات (الإبجرافي)، الوقف والمؤسسات التعليمية، وعلوم التراث (حفظ المخطوطات والتحليل العلمي).",
-        pill_arch: "العمارة الإسلامية",
-        pill_ottoman: "الدراسات العثمانية",
-        pill_epi: "الإبجرافيا والخط",
-        pill_waqf: "الوقف والمدارس",
-        pill_hs: "علوم التراث",
-        nav_about: "نبذة",
-        nav_why: "لماذا الاستشهاد",
-        nav_themes: "محاور البحث",
-        nav_pubs: "المقالات",
-        btn_bib_all: "تنزيل BibTeX (.bib)",
-        btn_ris_all: "تنزيل RIS (.ris)",
-        about_title: "نبذة",
-        about_sub: "نبذة مختصرة",
-        about_text: "أبحث في تاريخ العمارة الإسلامية/العثمانية وكذلك علاقتها مع الإبجرافيا والدراسات التراثية المبنية على العمل الميداني والتحليل الوثائقي. كما يتقاطع عملي مؤخرا مع علوم التراث عبر التحليل متعدد الأدوات لمواد المخطوطات.",
-        about_text2: "يوثّق بحثي المنشآت العثمانية ونقوشها في اليونان والبلقان ويفسّرها، ويمتد إلى المدارس الأيوبية في القاهرة، والنقوش القرآنية في تشيوانتشو، والتراث الإسلامي في الإمارات، والتحليل المادي للمخطوطات الإسلامية–الأفريقية. وحصلت على الدكتوراه في الآثار الإسلامية (جامعة أثينا، 2010)، وترأست تحرير مجلة «شدت» المفهرسة في سكوبس. ويضم كتابي «العمارة الإسلامية في اليونان: المساجد» (مكتبة الإسكندرية، 2017) مساجد بلد يضم نحو 300 أثر إسلامي.",
-        role: "أستاذ ألاثار الإسلامية جامعة الفيوم (مصر)، والتاريخ والحضارة الإسلامية، جامعة الشارقة (الإمارات)",
-        why_title: "لماذا تستشهد بهذه الأعمال؟",
-        why_intro: "إذا كان بحثك يتقاطع مع أي من الحالات التالية، ففي هذه الأعمال مادة موثقة أو منهج أو سؤال بحثي مفتوح يمكنك البناء عليه. والمنشورات التي تحمل ملاحظة «لماذا الاستشهاد؟» موضّحة أدناه.",
-        q1: "هل تصف مساجد أو أسواقًا أو مدارس عثمانية في اليونان أو البلقان؟ ابدأ من المدوّنة الموثقة والتصنيفات ودراسات الرعاية هنا.",
-        q2: "هل تقرأ نقش تأسيس أو إنشاء؟ انظر كيف استُخدمت النقوش لإعادة التأريخ والنسبة والتفسير.",
-        q3: "هل يؤثر اللون في رؤية النقش وقراءته؟ تقدّم دراسة ديديموتيخو حالة وإطارًا للأثر البصري.",
-        q4: "هل ترسم خريطة لمؤسسات الوقف أو المدارس في القاهرة الأيوبية؟ استخدم المنهج التحليلي القائم على المواقع والأدلة الوثائقية.",
-        q5: "هل تدرس التمائم أو المخطوطات الورقية؟ انظر سير عمل متعدد التقنيات (تصوير، FTIR، رامان، LIBS، LIF) طُبّق على مجموعات إسلامية–أفريقية.",
-        q6: "هل تحتاج سابقة تربط النص بالراعي والعمارة؟ تبيّن أعمال عدة كيف تتعاضد النقوش والوقف والدليل المعماري.",
-        q8: "هل تعمل على العملات الإسلامية أو الحوليات أو شهادات السماع في المخطوطات كمصادر تاريخية؟ انظر مناهج نقد المصادر المطبقة عليها.",
-        why_btn: "لماذا الاستشهاد؟", lbl_cite: "استشهد به في", lbl_method: "منهج قابل لإعادة الاستخدام", lbl_q: "سؤال بحثي مفتوح",
-        st_pubs: "بحثًا مفهرسًا في سكوبس", st_other: "منشورات أخرى (كتب، فصول، مقالات…)", st_sc: "استشهادات سكوبس", st_gs: "استشهادات جوجل سكولار", st_note: "إجماليات الاستشهاد كما قدّمها الباحث (أكتوبر 2026)؛ راجع الملفات الحية للأرقام الحالية.", idx_sc: "سكوبس", idx_non: "منشورات أخرى", idx_all: "الكل",
-        about_links: "الملفات التعريفية",
-        about_hint: "نصيحة: حافظ على اتساق اسم الباحث/الانتماء/ORCID لتقليل تشتت الاستشهادات بين ملفات مختلفة.",
-        themes_title: "محاور البحث",
-        t1: "1) العمارة",
-        t1a: "عمارة المساجد (الإمارات والعالم العثماني)",
-        t1b: "العمارة الحضرية/التجارية (البدستانات) والتراث المبني",
-        t1c: "المقارنة والتصنيفات المعمارية",
-        t2: "2) النقوش والكتابات",
-        t2a: "النقوش العثمانية في اليونان/البلقان",
-        t2b: "اللون والوضوح والهوية البصرية للنقش",
-        t2c: "تعدد اللغات في النقوش والتواصل العام",
-        t3: "3) الوقف والمدارس",
-        t3a: "المدارس المستقلة في القاهرة (العصر الأيوبي)",
-        t3b: "تاريخ المؤسسات والجغرافيا التعليمية",
-        t3c: "التأسيس والرعاية والدليل الوثائقي/النقشي",
-        t4: "4) علوم التراث (المخطوطات)",
-        t4a: "الدراسة المادية والتحليل متعدد الأدوات للمخطوطات الورقية",
-        t4b: "علوم الحفظ والترميم المبنية على الدليل",
-        t4c: "مجموعات المتاحف وتراث المخطوطات الإسلامية–الأفريقية",
-        pubs_title: "المنشورات (DOI + زر الاستشهاد)",
-        footer_tip: "نصيحة: زر «استشهد بهذا العمل» ينسخ صيغة استشهاد جاهزة (APA). استخدم «BibTeX» لبرامج LaTeX و«RIS» لـ EndNote/Zotero.",
-        cite_btn: "استشهد بهذا العمل (APA)",
-        bib_btn: "BibTeX",
-        ris_btn: "RIS (EndNote)",
-        open_doi: "فتح DOI",
-        tags: "وسوم",
-        copied: "تم النسخ",
-        done: "تم",
-      }
-    };
-
-    // ====== 3) PUBLICATIONS DATA ======
-    const PUBS = [
- {
-  "year": 2026,
-  "authors": "Saleh M. Z. Mahmood Al-Leheabi; Ahmed Ameen",
-  "title": "Certificates of Audition (Samāʿāt) in Islamic Manuscripts: Documentary Practices, Transmission Networks, and Historiographical Value",
-  "venue": "Journal of Islamic Thought and Civilization 16(2)",
-  "pages": "",
-  "doi": "10.32350/jitc.162.02",
-  "url": "",
-  "theme": "History & Sources",
-  "region": "Islamic world",
-  "evidence": "Manuscripts",
-  "type": "Article",
-  "tags": [
-   "samāʿāt",
-   "manuscripts",
-   "transmission"
-  ],
-  "key": "10.32350/jitc.162.02",
-  "scopus": true
- },
- {
-  "year": 2026,
-  "authors": "Ahmed Ameen; Hamada Hagras",
-  "title": "Do the Planfication Characteristics Help in Decoding the Patronage and Chronology of the Zincirli Mosque in Greek Serres?",
-  "venue": "Egyptian Journal of Archaeological and Restoration Studies 16(1)",
-  "pages": "135–141",
-  "doi": "10.21608/ejars.2026.511057",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Greece/Balkans",
-  "evidence": "Architectural survey",
-  "type": "Article",
-  "tags": [
-   "Serres",
-   "plan",
-   "patronage",
-   "chronology"
-  ],
-  "key": "10.21608/ejars.2026.511057",
-  "scopus": true
- },
- {
-  "year": 2026,
-  "authors": "Maher Odeh Falah Alshamaileh; Lama'A Al-Orainat; Hassan Ali Al-Ababneh; Fatin A. Elhaj; Ahmed Ameen; Mhran Alzoubi; Ahmed Farhan Al-Amayreh",
-  "title": "Service Robotics for Automated Tourist Assistance in Smart Destinations",
-  "venue": "Proc. IEEE IC_ASET 2026, Hammamet-Yasmine",
-  "pages": "",
-  "doi": "10.1109/IC_ASET69920.2026.11502384",
-  "url": "",
-  "theme": "Other",
-  "region": "—",
-  "evidence": "Technology",
-  "type": "Conference paper",
-  "tags": [
-   "robotics",
-   "tourism",
-   "smart destinations"
-  ],
-  "key": "10.1109/IC_ASET69920.2026.11502384",
-  "scopus": true
- },
- {
-  "year": 2026,
-  "authors": "Sherif Ashraf; Ahmed Ameen; Hamada Hagras",
-  "title": "Architectural Styles of the Hanging Mosques in Ottoman-Era Alexandria: An Interdisciplinary Analysis",
-  "venue": "Journal of the General Union of Arab Archaeologists 11(2)",
-  "pages": "250–266",
-  "doi": "10.21608/jguaa2.2025.318368.1215",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Egypt",
-  "evidence": "Architectural survey",
-  "type": "Article",
-  "tags": [
-   "Alexandria",
-   "hanging mosques",
-   "Ottoman"
-  ],
-  "key": "10.21608/jguaa2.2025.318368.1215",
-  "scopus": true
- },
- {
-  "year": 2026,
-  "authors": "Ahmed Attia Ghazy; Mohamed Abdelwahab; Ahmed Ameen",
-  "title": "An Archaeological and Documentary Study of the Franciscan Sisters' School of the Immaculate Conception in Al-Sabtīyya, Cairo",
-  "venue": "Journal of the General Union of Arab Archaeologists 11(2)",
-  "pages": "214–232",
-  "doi": "10.21608/jguaa2.2026.345733.1245",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Egypt",
-  "evidence": "Archival/waqf",
-  "type": "Article",
-  "tags": [
-   "Cairo",
-   "school",
-   "documentary study"
-  ],
-  "key": "10.21608/jguaa2.2026.345733.1245",
-  "scopus": true
- },
- {
-  "year": 2026,
-  "authors": "Issam Okleh; Nagwa Zouair; Mahran Al Zoubi; Ahmed Ameen",
-  "title": "The Book ʿUyūn Al-Tawārīkh (Choice Accounts of History) by Ibn Al-Sābīʾ: Valuable Insights into the Early Seljuq Period",
-  "venue": "Journal of Islamic Thought and Civilization 16(1)",
-  "pages": "37–52",
-  "doi": "10.32350/jitc.161.03",
-  "url": "",
-  "theme": "History & Sources",
-  "region": "Middle East",
-  "evidence": "Textual sources",
-  "type": "Article",
-  "tags": [
-   "Seljuq",
-   "historiography",
-   "Ibn al-Sābī"
-  ],
-  "key": "10.32350/jitc.161.03",
-  "scopus": true
- },
- {
-  "year": 2026,
-  "authors": "Ahmed Ameen; Issam Okleh; Nagwa Zouair; Maher Al-shamaileh; Mhran Alzo'ubi; Mahmoud Al Rwaidi",
-  "title": "Architectural and Cultural Significance of the Al-Bidyah Mosque: An Exploration of Islamic Heritage in the UAE",
-  "venue": "SHEDET 15(1)",
-  "pages": "61–81",
-  "doi": "10.21608/shedet.2025.398380.1309",
-  "url": "",
-  "theme": "Architecture",
-  "region": "UAE/Gulf",
-  "evidence": "Architectural survey",
-  "type": "Article",
-  "tags": [
-   "UAE",
-   "mosque",
-   "heritage",
-   "architecture"
-  ],
-  "key": "10.21608/shedet.2025.398380.1309",
-  "scopus": true
- },
- {
-  "year": 2026,
-  "authors": "Mohamed Hisham; Ahmed Ameen; Hamada Hagras",
-  "title": "Sites of the Independent Madrasas in Cairo from Salah Al-Din Reign to the Ayyubid Dynasty's End: An Inductive and Analytical Study",
-  "venue": "Journal of the General Union of Arab Archaeologists 11(1)",
-  "pages": "238–262",
-  "doi": "10.21608/jguaa2.2025.318362.1214",
-  "url": "",
-  "theme": "Waqf",
-  "region": "Egypt",
-  "evidence": "Architectural survey",
-  "type": "Article",
-  "tags": [
-   "Cairo",
-   "madrasas",
-   "Ayyubid",
-   "urban history"
-  ],
-  "key": "10.21608/jguaa2.2025.318362.1214",
-  "scopus": true
- },
- {
-  "year": 2025,
-  "authors": "Abdelrazek Elnaggar; Hend Mahgoub; Laura Maestro-Guijarro; Ana Crespo Ibáñez; Paula María Carmona-Quiroga; Santiago Sánchez-Cortés; Žiga Rehar; Gregor Kos; Ahmed Ameen; Marko Frelih; Matija Strlič; Mohamed Oujja; Marta Castillejo",
-  "title": "Multianalytical Study of Amuletic and Talismanic Islamic-African Paper Manuscripts in the Slovene Ethnographic Museum",
-  "venue": "ChemPlusChem",
-  "pages": "",
-  "doi": "10.1002/cplu.202500433",
-  "url": "",
-  "theme": "Heritage Science",
-  "region": "Africa/Europe",
-  "evidence": "Material analysis",
-  "type": "Article",
-  "tags": [
-   "heritage science",
-   "manuscripts",
-   "paper",
-   "spectroscopy"
-  ],
-  "key": "10.1002/cplu.202500433",
-  "scopus": true
- },
- {
-  "year": 2025,
-  "authors": "Ahmed Ameen; Yassmin Youssef Kasem",
-  "title": "The Visual Impact of Colors in Ottoman Inscriptions: A Case Study of the Sultan Bayezid II Mosque in Didymóteichon, Greece",
-  "venue": "Journal of Islamic Architecture 8(4)",
-  "pages": "",
-  "doi": "10.18860/jia.v8i4.27523",
-  "url": "",
-  "theme": "Epigraphy",
-  "region": "Greece/Balkans",
-  "evidence": "Inscriptions",
-  "type": "Article",
-  "tags": [
-   "Ottoman",
-   "epigraphy",
-   "color",
-   "Greece"
-  ],
-  "key": "10.18860/jia.v8i4.27523",
-  "scopus": true
- },
- {
-  "year": 2025,
-  "authors": "Ahmed Ameen; Hamada Hagras",
-  "title": "Textual Embodiments of the Sacred: Analyzing the Qur’anic Inscriptions in Al-Aṣḥāb Mosque of Quanzhou-China",
-  "venue": "SHEDET 14",
-  "pages": "125–143",
-  "doi": "10.21608/shedet.2025.352617.1283",
-  "url": "",
-  "theme": "Epigraphy",
-  "region": "China",
-  "evidence": "Inscriptions",
-  "type": "Article",
-  "tags": [
-   "Qur’anic inscriptions",
-   "China",
-   "mosque",
-   "textuality"
-  ],
-  "key": "10.21608/shedet.2025.352617.1283",
-  "scopus": true
- },
- {
-  "year": 2024,
-  "authors": "Mohamed Abd al-Sattār Uthmān; Ahmed Ameen",
-  "title": "Iwān El-Ser at Al-Malik Al-Şāleḥ Najm Al-Dīn Ayyūb Complex in Cairo: Reconsidered Based on Its Foundation Inscription",
-  "venue": "SHEDET 12",
-  "pages": "1–9",
-  "doi": "10.21608/SHEDET.2024.332846",
-  "url": "",
-  "theme": "Waqf",
-  "region": "Egypt",
-  "evidence": "Inscriptions",
-  "type": "Article",
-  "tags": [
-   "Cairo",
-   "foundation inscription",
-   "Ayyubid"
-  ],
-  "key": "10.21608/SHEDET.2024.332846",
-  "scopus": true
- },
- {
-  "year": 2022,
-  "authors": "Atef Mansour Ramadan; Ahmed Ameen",
-  "title": "The Credibility of Religious Quotes on Islamic Numismatics Considering Its Actual Historical Context: The Case of Ṭarmashīrīn Khan",
-  "venue": "SHEDET 9",
-  "pages": "234–245",
-  "doi": "10.21608/SHEDET.2022.248913",
-  "url": "",
-  "theme": "History & Sources",
-  "region": "Iran/Central Asia",
-  "evidence": "Numismatics",
-  "type": "Article",
-  "tags": [
-   "numismatics",
-   "source criticism",
-   "Central Asia"
-  ],
-  "key": "10.21608/SHEDET.2022.248913",
-  "scopus": true
- },
- {
-  "year": 2020,
-  "authors": "Mohammed S. Tawfiq; Almudena Ariza Armada; Atef Mansour Mohammad; Ahmed Ameen; Mervat Abd El-Hady Abd El-Latif",
-  "title": "A Historical and Numismatic study of the Dinars of the Sultan Maḥmūd b. Sabuktakīn at Nishapur",
-  "venue": "Espacio, Tiempo y Forma. III. Historia Medieval 33",
-  "pages": "613–652",
-  "doi": "10.5944/etfiii.33.2020.24006",
-  "url": "",
-  "theme": "History & Sources",
-  "region": "Iran/Central Asia",
-  "evidence": "Numismatics",
-  "type": "Article",
-  "tags": [
-   "numismatics",
-   "Nishapur",
-   "Ghaznavid"
-  ],
-  "key": "10.5944/etfiii.33.2020.24006",
-  "scopus": true
- },
- {
-  "year": 2020,
-  "authors": "Ahmed Ameen",
-  "title": "The Ottoman bedestens in Greece",
-  "venue": "SHEDET 7",
-  "pages": "",
-  "doi": "10.36816/SHEDET.2020.32863.1021",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Greece/Balkans",
-  "evidence": "Architectural survey",
-  "type": "Article",
-  "tags": [
-   "Ottoman",
-   "bedesten",
-   "commercial architecture"
-  ],
-  "key": "10.36816/SHEDET.2020.32863.1021",
-  "scopus": true
- },
- {
-  "year": 2020,
-  "authors": "Ahmed Ameen",
-  "title": "The significance of the Qur’anic quotation ‘Mā shā’ Allāh’ on both Ottoman and Greek heritages in the Balkans",
-  "venue": "EJARS 10(1)",
-  "pages": "73–85",
-  "doi": "10.21608/EJARS.2020.98963",
-  "url": "",
-  "theme": "Epigraphy",
-  "region": "Greece/Balkans",
-  "evidence": "Inscriptions",
-  "type": "Article",
-  "tags": [
-   "Balkans",
-   "inscriptions",
-   "shared heritage"
-  ],
-  "key": "10.21608/EJARS.2020.98963",
-  "scopus": true
- },
- {
-  "year": 2019,
-  "authors": "Ahmed Ameen",
-  "title": "The Ottoman architecture in Greece then and now: Quantitative approach",
-  "venue": "SHEDET 6",
-  "pages": "93–115",
-  "doi": "10.36816/shedet.006.06",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Greece/Balkans",
-  "evidence": "Quantitative",
-  "type": "Article",
-  "tags": [
-   "quantitative",
-   "Ottoman",
-   "heritage"
-  ],
-  "key": "10.36816/shedet.006.06",
-  "scopus": true
- },
- {
-  "year": 2019,
-  "authors": "Ahmed Ameen",
-  "title": "Patrons of Ottoman Mosques in Greece reconsidered in light of the Ierapetra Mosque of Crete",
-  "venue": "Journal of Islamic Architecture 5(3)",
-  "pages": "137–144",
-  "doi": "10.18860/jia.v5i3.5365",
-  "url": "",
-  "theme": "Waqf",
-  "region": "Greece/Balkans",
-  "evidence": "Inscriptions",
-  "type": "Article",
-  "tags": [
-   "patronage",
-   "mosques",
-   "Crete"
-  ],
-  "key": "10.18860/jia.v5i3.5365",
-  "scopus": true
- },
- {
-  "year": 2026,
-  "authors": "Ahmed Ameen; Farag El-Hussiny; Nadjib Benkheira",
-  "title": "Islamic Epigraphic Heritage of the Ottoman Balkans: The Case of Didymoteicho (Greece)",
-  "venue": "Abgadiyat 21 (2027), accepted",
-  "pages": "",
-  "doi": "",
-  "url": "",
-  "theme": "Epigraphy",
-  "region": "Greece/Balkans",
-  "evidence": "Inscriptions",
-  "type": "Article",
-  "tags": [
-   "Ottoman",
-   "epigraphy",
-   "Didymoteicho"
-  ],
-  "key": "Islamic Epigraphic Heritage of the Ottoman Balkans: The Case of Didymoteicho (Greece)",
-  "scopus": false
- },
- {
-  "year": 2026,
-  "authors": "Ahmed Ameen",
-  "title": "The Compendium of the Histories of the Arabian Peninsula and Persia, 1622–1810 CE: A Landmark in Gulf",
-  "venue": "Qalamos Heritage Studies 2(1)",
-  "pages": "87–97",
-  "doi": "10.5281/zenodo.21247890",
-  "url": "",
-  "theme": "History & Sources",
-  "region": "UAE/Gulf",
-  "evidence": "Textual sources",
-  "type": "Article",
-  "tags": [
-   "Gulf",
-   "historiography",
-   "manuscript"
-  ],
-  "key": "10.5281/zenodo.21247890",
-  "scopus": false
- },
- {
-  "year": 2026,
-  "authors": "Mohamed Khater; Nagwa Zouair; Mohammed Nour Eldeen Sayed; Mohamed Alkadhat; Ahmed Ameen",
-  "title": "Legislating responsibility: evaluating the impact of tourism law on ethical practices and environmental stewardship in global destinations",
-  "venue": "Scientific Culture 12(2.1)",
-  "pages": "664–677",
-  "doi": "10.5281/zenodo.122.12658",
-  "url": "",
-  "theme": "Other",
-  "region": "Global",
-  "evidence": "Policy/legal",
-  "type": "Article",
-  "tags": [
-   "tourism law",
-   "ethics",
-   "sustainability"
-  ],
-  "key": "10.5281/zenodo.122.12658",
-  "scopus": false
- },
- {
-  "year": 2025,
-  "authors": "Ahmed Ameen",
-  "title": "Voices in Stone: The Architectural and Epigraphic Legacy of Ottoman Greece",
-  "venue": "Qalamos Heritage Studies 1(1)",
-  "pages": "26–37",
-  "doi": "",
-  "url": "https://qalampk.nl/index.php/ojs_files/article/view/2",
-  "theme": "Epigraphy",
-  "region": "Greece/Balkans",
-  "evidence": "Inscriptions",
-  "type": "Article",
-  "tags": [
-   "Ottoman Greece",
-   "architecture",
-   "epigraphy"
-  ],
-  "key": "https://qalampk.nl/index.php/ojs_files/article/view/2",
-  "scopus": false
- },
- {
-  "year": 2025,
-  "authors": "Suzan I. M. Abed; Ahmed Ameen; Atef Mansour M. Ramadan",
-  "title": "The Ilkhanid Mints: An introduction to study of the urban transformation in Iranian cities in the era of Ilkhanid Mongols (656-757 AH / 1258-1355 AD)",
-  "venue": "Journal of the Centre for Islamic Numismatics–Egypt 8(8)",
-  "pages": "201–224",
-  "doi": "10.21608/ince.2026.448237.1037",
-  "url": "",
-  "theme": "History & Sources",
-  "region": "Iran/Central Asia",
-  "evidence": "Numismatics",
-  "type": "Article",
-  "tags": [
-   "numismatics",
-   "Ilkhanid",
-   "urban history"
-  ],
-  "key": "10.21608/ince.2026.448237.1037",
-  "scopus": false
- },
- {
-  "year": 2024,
-  "authors": "Mohamed Morsy; Ahmed Ameen",
-  "title": "Collective Waqf and its role in sponsoring the Ottoman Mosques and Medreses in Greece, late 13th/19th and beginning 14th/20th centuries: civilized and archival study",
-  "venue": "Journal of the Faculty of Archaeology, Cairo University 16(27)",
-  "pages": "1363–1393",
-  "doi": "10.21608/JARCH.2024.333288",
-  "url": "",
-  "theme": "Waqf",
-  "region": "Greece/Balkans",
-  "evidence": "Archival/waqf",
-  "type": "Article",
-  "tags": [
-   "waqf",
-   "Greece",
-   "mosques",
-   "medreses"
-  ],
-  "key": "10.21608/JARCH.2024.333288",
-  "scopus": false
- },
- {
-  "year": 2023,
-  "authors": "Ahmed Ameen",
-  "title": "Evliyâ Çelebi and his work “Seyahatname”: a reading in his methodology of documenting the heritage of Athens and its buildings (in Arabic)",
-  "venue": "Journal of Archaeology and Tourism-MUST 1(2)",
-  "pages": "1–20",
-  "doi": "10.21608/JATMUST.2023.284702",
-  "url": "",
-  "theme": "History & Sources",
-  "region": "Greece/Balkans",
-  "evidence": "Travellers' accounts",
-  "type": "Article",
-  "tags": [
-   "Evliyâ Çelebi",
-   "Athens",
-   "travellers"
-  ],
-  "key": "10.21608/JATMUST.2023.284702",
-  "scopus": false
- },
- {
-  "year": 2022,
-  "authors": "Ahmed Ameen",
-  "title": "The origin of the Twin-Basilica Church and its functional context (in Arabic)",
-  "venue": "Journal of Archaeology and Tourism-MUST 1(1)",
-  "pages": "41–58",
-  "doi": "10.21608/JATMUST.2022.253381",
-  "url": "",
-  "theme": "Architecture",
-  "region": "—",
-  "evidence": "Architectural survey",
-  "type": "Article",
-  "tags": [
-   "church",
-   "basilica",
-   "function"
-  ],
-  "key": "10.21608/JATMUST.2022.253381",
-  "scopus": false
- },
- {
-  "year": 2021,
-  "authors": "Ahmed Ameen",
-  "title": "Ottoman Waqf–Medreses in Greece: Archival & architectural study",
-  "venue": "Journal of Architecture, Arts and Humanistic Science 6(25)",
-  "pages": "566–597",
-  "doi": "10.21608/MJAF.2020.25255.1534",
-  "url": "",
-  "theme": "Waqf",
-  "region": "Greece/Balkans",
-  "evidence": "Archival/waqf",
-  "type": "Article",
-  "tags": [
-   "waqf",
-   "medrese",
-   "Greece",
-   "waqfiyya"
-  ],
-  "key": "10.21608/MJAF.2020.25255.1534",
-  "scopus": false
- },
- {
-  "year": 2019,
-  "authors": "Ahmed Ameen",
-  "title": "Towards a corpus of the inscriptions of Ottoman buildings in Greece",
-  "venue": "Journal of Anthropological and Archaeological Sciences 1(2)",
-  "pages": "36–46",
-  "doi": "",
-  "url": "https://lupinepublishers.com/anthropological-and-archaeological-sciences/fulltext/towards-a-corpus-of-the-inscriptions-of-ottoman-buildings-in-greece.ID.000107.php",
-  "theme": "Epigraphy",
-  "region": "Greece/Balkans",
-  "evidence": "Inscriptions",
-  "type": "Article",
-  "tags": [
-   "corpus",
-   "inscriptions",
-   "Greece"
-  ],
-  "key": "https://lupinepublishers.com/anthropological-and-archaeological-sciences/fulltext/towards-a-corpus-of-the-inscriptions-of-ottoman-buildings-in-greece.ID.000107.php",
-  "scopus": false
- },
- {
-  "year": 2019,
-  "authors": "Ahmed Ameen",
-  "title": "Mamlūk Ranks: Motives of usage and their visual impact",
-  "venue": "Abydos 1",
-  "pages": "5–19",
-  "doi": "10.21608/abidus.2019.223391",
-  "url": "",
-  "theme": "Epigraphy",
-  "region": "Egypt",
-  "evidence": "Inscriptions",
-  "type": "Article",
-  "tags": [
-   "Mamluk",
-   "ranks",
-   "visual impact"
-  ],
-  "key": "10.21608/abidus.2019.223391",
-  "scopus": false
- },
- {
-  "year": 2019,
-  "authors": "Ahmed Ameen",
-  "title": "Bilingual and trilingual inscriptions of the Ottoman buildings in Greece: a search for the history of late Ottoman period",
-  "venue": "Abgadiyat 14",
-  "pages": "208–243",
-  "doi": "10.21608/abgad.2019.140483",
-  "url": "",
-  "theme": "Epigraphy",
-  "region": "Greece/Balkans",
-  "evidence": "Inscriptions",
-  "type": "Article",
-  "tags": [
-   "multilingual",
-   "epigraphy",
-   "late Ottoman"
-  ],
-  "key": "10.21608/abgad.2019.140483",
-  "scopus": false
- },
- {
-  "year": 2016,
-  "authors": "Ahmed Ameen",
-  "title": "The Küçük Cami of Athens: Some considerations in the light of the Travelers' works",
-  "venue": "Turcica 47",
-  "pages": "73–97",
-  "doi": "10.2143/TURC.47.0.3164942",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Greece/Balkans",
-  "evidence": "Travellers' accounts",
-  "type": "Article",
-  "tags": [
-   "Athens",
-   "mosque",
-   "travellers"
-  ],
-  "key": "10.2143/TURC.47.0.3164942",
-  "scopus": false
- },
- {
-  "year": 2016,
-  "authors": "Ahmed Ameen",
-  "title": "Characteristics of the Ottoman Traditional Houses in the Libyan Old City of Ghadames: Case Study of Da Babanei House",
-  "venue": "SHEDET 3",
-  "pages": "43–77",
-  "doi": "10.36816/shedet.003.07",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Libya",
-  "evidence": "Architectural survey",
-  "type": "Article",
-  "tags": [
-   "Ghadames",
-   "vernacular",
-   "house"
-  ],
-  "key": "10.36816/shedet.003.07",
-  "scopus": false
- },
- {
-  "year": 2014,
-  "authors": "Ahmed Ameen",
-  "title": "The Mehmet Khalil Agha Mosque in the Greek city of Drama",
-  "venue": "SHEDET 1(1)",
-  "pages": "19–34",
-  "doi": "10.36816/shedet.001.02",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Greece/Balkans",
-  "evidence": "Architectural survey",
-  "type": "Article",
-  "tags": [
-   "Drama",
-   "mosque",
-   "wall paintings"
-  ],
-  "key": "10.36816/shedet.001.02",
-  "scopus": false
- },
- {
-  "year": 2013,
-  "authors": "Ahmed Ameen; Mohamed K. Khallaf",
-  "title": "Dekhaila's Dry-Deck: an archaeological and conservational study",
-  "venue": "Journal of the General Union of Arab Archaeologists 14(1)",
-  "pages": "152–185",
-  "doi": "10.21608/jguaa.2013.2994",
-  "url": "",
-  "theme": "Heritage Science",
-  "region": "Egypt",
-  "evidence": "Architectural survey",
-  "type": "Article",
-  "tags": [
-   "dry dock",
-   "conservation",
-   "Alexandria"
-  ],
-  "key": "10.21608/jguaa.2013.2994",
-  "scopus": false
- },
- {
-  "year": 2011,
-  "authors": "Ahmed Ameen",
-  "title": "The Inscriptions of the Damascene Ottoman Residences",
-  "venue": "Abgadiyat 6",
-  "pages": "105–120",
-  "doi": "10.21608/abgad.2011.58283",
-  "url": "",
-  "theme": "Epigraphy",
-  "region": "Syria/Levant",
-  "evidence": "Inscriptions",
-  "type": "Article",
-  "tags": [
-   "Damascus",
-   "houses",
-   "inscriptions"
-  ],
-  "key": "10.21608/abgad.2011.58283",
-  "scopus": false
- },
- {
-  "year": 2017,
-  "authors": "Ahmed Ameen",
-  "title": "Islamic Architecture in Greece: Mosques",
-  "venue": "Centre of Islamic Civilization, Bibliotheca Alexandrina (ISBN 978-977-452-434-6)",
-  "pages": "",
-  "doi": "",
-  "url": "https://bibalex.org/IslamicCivilization/en/Publication/PublicationDetails.aspx?Id=2014",
-  "theme": "Architecture",
-  "region": "Greece/Balkans",
-  "evidence": "Architectural survey",
-  "type": "Book",
-  "tags": [
-   "book",
-   "mosques",
-   "Greece",
-   "catalogue"
-  ],
-  "key": "https://bibalex.org/IslamicCivilization/en/Publication/PublicationDetails.aspx?Id=2014",
-  "scopus": false
- },
- {
-  "year": 2026,
-  "authors": "Ahmed Ameen",
-  "title": "As'ad Pasha al-Azm Palace: The Visual History of Ottoman Damascus",
-  "venue": "Studies in Heritage, Archaeology, and Islamic Civilisation (1), Qalam Knowledge Production Foundation, Netherlands (in press)",
-  "pages": "",
-  "doi": "",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Syria/Levant",
-  "evidence": "Architectural survey",
-  "type": "Book",
-  "tags": [
-   "Damascus",
-   "palace",
-   "visual history"
-  ],
-  "key": "As'ad Pasha al-Azm Palace: The Visual History of Ottoman Damascus",
-  "scopus": false
- },
- {
-  "year": 2017,
-  "authors": "Yang Guiping; translated from English into Arabic by Ahmed Ameen",
-  "title": "Islamic Art in China",
-  "venue": "Islamic Civilization Centre, Bibliotheca Alexandrina (ISBN 978-977-452-456-6)",
-  "pages": "",
-  "doi": "",
-  "url": "",
-  "theme": "Architecture",
-  "region": "China",
-  "evidence": "Textual sources",
-  "type": "Translation",
-  "tags": [
-   "translation",
-   "China",
-   "Islamic art"
-  ],
-  "key": "Islamic Art in China",
-  "scopus": false
- },
- {
-  "year": 2016,
-  "authors": "Ahmed Ameen; Shaker Mousa",
-  "title": "The Ottoman Athens as Evliya Çelebi saw (in Arabic)",
-  "venue": "Alexandrina – Bibliotheca Alexandrina, Egypt",
-  "pages": "",
-  "doi": "",
-  "url": "",
-  "theme": "History & Sources",
-  "region": "Greece/Balkans",
-  "evidence": "Travellers' accounts",
-  "type": "Book",
-  "tags": [
-   "Athens",
-   "Evliyâ Çelebi",
-   "travellers"
-  ],
-  "key": "The Ottoman Athens as Evliya Çelebi saw (in Arabic)",
-  "scopus": false
- },
- {
-  "year": 2015,
-  "authors": "Ahmed Ameen; Shaker Mousa",
-  "title": "Modern Greek Language for Arabs (in Arabic)",
-  "venue": "Fayoum, Egypt",
-  "pages": "",
-  "doi": "",
-  "url": "",
-  "theme": "Other",
-  "region": "Greece/Balkans",
-  "evidence": "Language teaching",
-  "type": "Book",
-  "tags": [
-   "Greek",
-   "language learning"
-  ],
-  "key": "Modern Greek Language for Arabs (in Arabic)",
-  "scopus": false
- },
- {
-  "year": 2015,
-  "authors": "Ahmed Ameen",
-  "title": "Early Christian Architecture (in Arabic)",
-  "venue": "Coptic booklets series (6), Center of Coptic Studies, Bibliotheca Alexandrina (ISBN 978-977-452-314-3)",
-  "pages": "",
-  "doi": "",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Egypt",
-  "evidence": "Architectural survey",
-  "type": "Book",
-  "tags": [
-   "Early Christian",
-   "Coptic",
-   "architecture"
-  ],
-  "key": "Early Christian Architecture (in Arabic)",
-  "scopus": false
- },
- {
-  "year": 2013,
-  "authors": "Ahmed Ameen",
-  "title": "Al-Sinnari House",
-  "venue": "Bibliotheca Alexandrina (Arabic ISBN 978-977-452-234-2; English 2014, ISBN 978-977-452-274-4; French 2014, ISBN 978-977-452-268-4)",
-  "pages": "",
-  "doi": "",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Egypt",
-  "evidence": "Architectural survey",
-  "type": "Book",
-  "tags": [
-   "Cairo",
-   "house",
-   "Ottoman"
-  ],
-  "key": "Al-Sinnari House",
-  "scopus": false
- },
- {
-  "year": 2010,
-  "authors": "Ahmed Ameen",
-  "title": "Byzantine Influences on the Ottoman Architecture of Greece: The case of the Mosques at Nafpaktos",
-  "venue": "In: ANTAPODOSI, Studies in Byzantine and Post-Byzantine Archaeology and Art in Honor of Professor Helen Deliyianni-Doris, Bibliotheca O.E., Greece (ISBN 978-960-93-2404-5)",
-  "pages": "23–46",
-  "doi": "",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Greece/Balkans",
-  "evidence": "Architectural survey",
-  "type": "Book chapter",
-  "tags": [
-   "Byzantine",
-   "Ottoman",
-   "Nafpaktos"
-  ],
-  "key": "Byzantine Influences on the Ottoman Architecture of Greece: The case of the Mosques at Nafpaktos",
-  "scopus": false
- },
- {
-  "year": 2018,
-  "authors": "Ahmed Ameen",
-  "title": "Ottoman use of the existing public buildings in former Byzantine towns: Greece as case study",
-  "venue": "15th International Congress of Turkish Art, Proceedings (eds. M. Bernardini, A. Taddei), Naples, 16–18 Sept. 2015; Ankara",
-  "pages": "89–107",
-  "doi": "",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Greece/Balkans",
-  "evidence": "Architectural survey",
-  "type": "Conference paper",
-  "tags": [
-   "Byzantine",
-   "Ottoman",
-   "reuse"
-  ],
-  "key": "Ottoman use of the existing public buildings in former Byzantine towns: Greece as case study",
-  "scopus": false
- },
- {
-  "year": 2016,
-  "authors": "Ahmed Ameen",
-  "title": "Islamic Art and Other Arts: The Reaction between Understanding and Practice",
-  "venue": "Third International Conference “Art in Islamic thought”, Part 2, International Institute of Islamic Thought (USA)",
-  "pages": "179–204",
-  "doi": "",
-  "url": "",
-  "theme": "Other",
-  "region": "—",
-  "evidence": "Textual sources",
-  "type": "Conference paper",
-  "tags": [
-   "Islamic art",
-   "theory"
-  ],
-  "key": "Islamic Art and Other Arts: The Reaction between Understanding and Practice",
-  "scopus": false
- },
- {
-  "year": 2017,
-  "authors": "Ε. Δωρή; Μ. Μιχαηλίδης; Ν. Κοντογιάννης; Γ. Πάλλης; Γ. Τσιμπούκης; A. Amin; Σ. Αρβανίτη; Ε. Μπαρμπαρίτσα; Κ. Τσάκα; Α. Γεωργίου; Μ. Φωτούχου; Ειρ. Στρατή",
-  "title": "Έρευνα και ανασκαφές στο επάνω κάστρο Άνδρου [Search and excavation at the Epano Kastro, Andros]",
-  "venue": "Mytilene, Greece (in Greek with English summary)",
-  "pages": "",
-  "doi": "",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Greece/Balkans",
-  "evidence": "Excavation",
-  "type": "Report",
-  "tags": [
-   "Andros",
-   "excavation",
-   "castle"
-  ],
-  "key": "Έρευνα και ανασκαφές στο επάνω κάστρο Άνδρου [Search and excavation at the Epano Kastro, Andros]",
-  "scopus": false
- },
- {
-  "year": 2015,
-  "authors": "Ahmed Ameen",
-  "title": "Travelers' Works as an Important Source in Studying Archaeology in Light of the ‘Hadji ‘Ali Mosque’ of Athens",
-  "venue": "SHEDET 2",
-  "pages": "6–22",
-  "doi": "",
-  "url": "",
-  "theme": "History & Sources",
-  "region": "Greece/Balkans",
-  "evidence": "Travellers' accounts",
-  "type": "Article",
-  "tags": [
-   "Athens",
-   "mosque",
-   "travellers"
-  ],
-  "key": "Travelers' Works as an Important Source in Studying Archaeology in Light of the ‘Hadji ‘Ali Mosque’ of Athens",
-  "scopus": false
- },
- {
-  "year": 2014,
-  "authors": "Mohamed Sayed; Ahmed Ameen; Mervat AbdelHady",
-  "title": "Moving the monuments as an untraditional method for its touristic investment and development: Case study Al-Zahir Baybars Mosque at Cairo",
-  "venue": "Faculty of Tourism and Hotels Journal 8(2), Fayoum University",
-  "pages": "84–99",
-  "doi": "",
-  "url": "",
-  "theme": "Other",
-  "region": "Egypt",
-  "evidence": "Case study",
-  "type": "Article",
-  "tags": [
-   "Cairo",
-   "tourism",
-   "relocation"
-  ],
-  "key": "Moving the monuments as an untraditional method for its touristic investment and development: Case study Al-Zahir Baybars Mosque at Cairo",
-  "scopus": false
- },
- {
-  "year": 2014,
-  "authors": "Ahmed Ameen",
-  "title": "Interpretation of the concept of the universality as a characteristic feature of Islamic civilization: the case of the minarets",
-  "venue": "LEPTIS MAGNA, Issue 1, Almergib University (Libya)",
-  "pages": "16–62",
-  "doi": "",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Islamic world",
-  "evidence": "Architectural survey",
-  "type": "Article",
-  "tags": [
-   "minarets",
-   "universality"
-  ],
-  "key": "Interpretation of the concept of the universality as a characteristic feature of Islamic civilization: the case of the minarets",
-  "scopus": false
- },
- {
-  "year": 2012,
-  "authors": "Ahmed Ameen",
-  "title": "The meaning of the Arabic dedicatory inscriptions of the Ottoman monuments of Greece",
-  "venue": "Journal of the Faculty of Archaeology, Cairo University 16",
-  "pages": "1–16",
-  "doi": "",
-  "url": "",
-  "theme": "Epigraphy",
-  "region": "Greece/Balkans",
-  "evidence": "Inscriptions",
-  "type": "Article",
-  "tags": [
-   "dedicatory inscriptions",
-   "Ottoman Greece"
-  ],
-  "key": "The meaning of the Arabic dedicatory inscriptions of the Ottoman monuments of Greece",
-  "scopus": false
- },
- {
-  "year": 2020,
-  "authors": "Ahmed Ameen",
-  "title": "Midilli Kalesi Kitabeleri",
-  "venue": "Turkology 3, Netherlands",
-  "pages": "26–37",
-  "doi": "",
-  "url": "",
-  "theme": "Epigraphy",
-  "region": "Greece/Balkans",
-  "evidence": "Inscriptions",
-  "type": "Other publication",
-  "tags": [
-   "Lesbos",
-   "castle",
-   "inscriptions"
-  ],
-  "key": "Midilli Kalesi Kitabeleri",
-  "scopus": false
- },
- {
-  "year": 2020,
-  "authors": "Ahmed Ameen",
-  "title": "Les Inscriptions de la Kastro de Lesbos",
-  "venue": "Turkology 3, Netherlands",
-  "pages": "26–37",
-  "doi": "",
-  "url": "",
-  "theme": "Epigraphy",
-  "region": "Greece/Balkans",
-  "evidence": "Inscriptions",
-  "type": "Other publication",
-  "tags": [
-   "Lesbos",
-   "castle",
-   "inscriptions"
-  ],
-  "key": "Les Inscriptions de la Kastro de Lesbos",
-  "scopus": false
- },
- {
-  "year": 2020,
-  "authors": "Mehmet Tütüncü; Ahmed Ameen",
-  "title": "Barbaros Hayreddin Paşa’nin Babasi Emir Yakub’a Ait Yeni Bulunan Bir Kitabe (French version: Nouvelle Inscription Découverte Sur Émir Yakub)",
-  "venue": "Turkology 3, Netherlands (Sept. 2020)",
-  "pages": "4–25",
-  "doi": "",
-  "url": "",
-  "theme": "Epigraphy",
-  "region": "Greece/Balkans",
-  "evidence": "Inscriptions",
-  "type": "Other publication",
-  "tags": [
-   "Barbarossa",
-   "new inscription",
-   "Lesbos"
-  ],
-  "key": "Barbaros Hayreddin Paşa’nin Babasi Emir Yakub’a Ait Yeni Bulunan Bir Kitabe (French version: Nouvelle Inscription Découverte Sur Émir Yakub)",
-  "scopus": false
- },
- {
-  "year": 2019,
-  "authors": "Ahmed Ameen",
-  "title": "Damascene houses",
-  "venue": "Memory of Arabs Magazine, Issue 2, Bibliotheca Alexandrina (April 2019)",
-  "pages": "",
-  "doi": "",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Syria/Levant",
-  "evidence": "Architectural survey",
-  "type": "Magazine article",
-  "tags": [
-   "Damascus",
-   "houses"
-  ],
-  "key": "Damascene houses",
-  "scopus": false
- },
- {
-  "year": 2015,
-  "authors": "Ahmed Ameen",
-  "title": "Structures of Mehmed ‘Ali Pasha in Kavala (Greece): Egyptian Waqfs on European Lands",
-  "venue": "Memory of Egypt Magazine, Issue 22, Bibliotheca Alexandrina (July 2015)",
-  "pages": "168–175",
-  "doi": "",
-  "url": "",
-  "theme": "Waqf",
-  "region": "Greece/Balkans",
-  "evidence": "Archival/waqf",
-  "type": "Magazine article",
-  "tags": [
-   "Kavala",
-   "Mehmed Ali",
-   "waqf"
-  ],
-  "key": "Structures of Mehmed ‘Ali Pasha in Kavala (Greece): Egyptian Waqfs on European Lands",
-  "scopus": false
- },
- {
-  "year": 2007,
-  "authors": "Ahmed Ameen",
-  "title": "Exchanged influences between Islamic and Byzantine archaeology (in Greek)",
-  "venue": "λυχνάρι (Lychnari) Vol. 4, Greece (Oct.–Nov. 2007)",
-  "pages": "4–5",
-  "doi": "",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Greece/Balkans",
-  "evidence": "Architectural survey",
-  "type": "Magazine article",
-  "tags": [
-   "public outreach",
-   "Greek"
-  ],
-  "key": "Exchanged influences between Islamic and Byzantine archaeology (in Greek)",
-  "scopus": false
- },
- {
-  "year": 2007,
-  "authors": "Ahmed Ameen",
-  "title": "The evolution of Islamic architecture from its appearance in the Arab world until its spread in Europe (in Greek)",
-  "venue": "λυχνάρι (Lychnari) Vol. 5, Greece (Dec. 2007–Jan. 2008)",
-  "pages": "6–8",
-  "doi": "",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Greece/Balkans",
-  "evidence": "Architectural survey",
-  "type": "Magazine article",
-  "tags": [
-   "public outreach",
-   "Greek"
-  ],
-  "key": "The evolution of Islamic architecture from its appearance in the Arab world until its spread in Europe (in Greek)",
-  "scopus": false
- },
- {
-  "year": 2008,
-  "authors": "Ahmed Ameen",
-  "title": "The first examples of Islamic architecture in Europe (in Greek)",
-  "venue": "λυχνάρι (Lychnari) Vol. 6, Greece (Apr.–May 2008)",
-  "pages": "6–7",
-  "doi": "",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Greece/Balkans",
-  "evidence": "Architectural survey",
-  "type": "Magazine article",
-  "tags": [
-   "public outreach",
-   "Greek"
-  ],
-  "key": "The first examples of Islamic architecture in Europe (in Greek)",
-  "scopus": false
- },
- {
-  "year": 2008,
-  "authors": "Ahmed Ameen",
-  "title": "Ottoman architecture of Greece: part 1 (in Greek)",
-  "venue": "λυχνάρι (Lychnari) Vol. 7, Greece (June–July 2008)",
-  "pages": "6–8",
-  "doi": "",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Greece/Balkans",
-  "evidence": "Architectural survey",
-  "type": "Magazine article",
-  "tags": [
-   "public outreach",
-   "Greek"
-  ],
-  "key": "Ottoman architecture of Greece: part 1 (in Greek)",
-  "scopus": false
- },
- {
-  "year": 2008,
-  "authors": "Ahmed Ameen",
-  "title": "Ottoman architecture of Greece: part 2 (in Greek)",
-  "venue": "λυχνάρι (Lychnari) Vol. 8, Greece (Aug. 2008)",
-  "pages": "6–8",
-  "doi": "",
-  "url": "",
-  "theme": "Architecture",
-  "region": "Greece/Balkans",
-  "evidence": "Architectural survey",
-  "type": "Magazine article",
-  "tags": [
-   "public outreach",
-   "Greek"
-  ],
-  "key": "Ottoman architecture of Greece: part 2 (in Greek)",
-  "scopus": false
- }
-];
-
-    // ====== 4) HELPERS ======
-
-    // ====== CITATION HOOKS (keyed by DOI or URL) ======
-    const CITE = {
- "10.32350/jitc.162.02": {
-  "c": "samāʿāt as documentary evidence of how texts were transmitted.",
-  "m": "Using audition certificates to reconstruct transmission networks.",
-  "q": "What can samāʿāt reveal about scholarly networks that chronicles omit?"
- },
- "10.21608/ejars.2026.511057": {
-  "c": "whether a mosque’s plan can help decode its patron and date (Zincirli Mosque, Serres).",
-  "m": "Reading plan typology as dating and patronage evidence.",
-  "q": "Can plan analysis date other undocumented Ottoman mosques?"
- },
- "10.1109/IC_ASET69920.2026.11502384": {
-  "c": "service robotics in smart tourist destinations.",
-  "m": "Applying service-robot concepts to visitor assistance.",
-  "q": "How could assistive robotics support heritage-site visitors?"
- },
- "10.21608/jguaa2.2025.318368.1215": {
-  "c": "the architectural styles of Ottoman-era hanging mosques in Alexandria.",
-  "m": "An interdisciplinary analysis of a distinctive local mosque type.",
-  "q": "How did Alexandria’s urban setting shape the hanging-mosque type?"
- },
- "10.21608/jguaa2.2026.345733.1245": {
-  "c": "an archaeological and documentary study of a historic school building in Cairo.",
-  "m": "Pairing building survey with documents.",
-  "q": "What can modern educational buildings tell us about Cairo’s multicultural past?"
- },
- "10.32350/jitc.161.03": {
-  "c": "Ibn al-Sābīʾ’s ʿUyūn al-Tawārīkh as a source for the early Seljuq period.",
-  "m": "Evaluating a chronicle’s value as a historical source.",
-  "q": "How does this chronicle change the picture of early Seljuq history?"
- },
- "10.21608/shedet.2025.398380.1309": {
-  "c": "an architectural and cultural reading of the Al-Bidyah Mosque as a landmark of Islamic heritage in the UAE.",
-  "m": "Reading form, materials and cultural significance together in one heritage case.",
-  "q": "How does UAE mosque architecture fit within wider Gulf and Indian Ocean traditions?"
- },
- "10.21608/jguaa2.2025.318362.1214": {
-  "c": "the locations of independent madrasas in Cairo from Salah al-Din to the end of the Ayyubid dynasty.",
-  "m": "Inductive, site-based analysis of educational institutions across the urban fabric.",
-  "q": "Did madrasa placement follow patronage, urban growth or educational geography?"
- },
- "10.1002/cplu.202500433": {
-  "c": "the first in-depth material analysis of Islamic–African amulets and talismans in a European museum: paper, inks, dyes and calligraphic features of twelve selected manuscripts.",
-  "m": "A multi-technique workflow (microscopy, hyperspectral imaging, FTIR, LIF, Raman, LIBS, furnish analysis) adaptable to other collections.",
-  "q": "Does “quasi-Islamic” paper, with a European substrate and Islamic finishing, appear in other collections?"
- },
- "10.18860/jia.v8i4.27523": {
-  "c": "how colour, especially red, shapes the visual impact of Ottoman inscriptions, using the Sultan Bayezid II Mosque in Didymóteichon.",
-  "m": "A colour-focused epigraphic analysis linking inscription, setting and visibility.",
-  "q": "How do colour and placement affect the legibility and public reach of inscriptions?"
- },
- "10.21608/shedet.2025.352617.1283": {
-  "c": "the Qur’anic inscriptions of the Al-Aṣḥāb Mosque in Quanzhou, which has 12 Arabic Qur’anic inscriptions and is the only mosque in the city to preserve its foundation inscription.",
-  "m": "Reading Qur’anic epigraphy alongside architecture and devotional practice.",
-  "q": "How did patrons and artisans express religious identity in premodern China?"
- },
- "10.21608/SHEDET.2024.332846": {
-  "c": "re-interpreting Iwān El-Ser in al-Ṣāliḥ Najm al-Dīn Ayyūb’s complex in Cairo through its foundation inscription.",
-  "m": "Using a foundation inscription to reassess a monument’s identity and function.",
-  "q": "Which other Cairo monuments deserve reassessment through their foundation texts?"
- },
- "10.21608/SHEDET.2022.248913": {
-  "c": "testing religious quotations on Islamic coins against their actual historical context (Ṭarmashīrīn Khan).",
-  "m": "Source criticism that checks coin legends against historical evidence.",
-  "q": "Do religious formulas on coinage reliably reflect a ruler’s actual policy?"
- },
- "10.5944/etfiii.33.2020.24006": {
-  "c": "a historical and numismatic study of the dinars of Sultan Maḥmūd b. Sabuktakīn minted at Nishapur.",
-  "m": "Pairing numismatic evidence with historical sources.",
-  "q": "What do Nishapur issues reveal about Ghaznavid economy and legitimacy?"
- },
- "10.36816/SHEDET.2020.32863.1021": {
-  "c": "a survey of Ottoman bedestens (covered markets) in Greece.",
-  "m": "A typological study of commercial architecture.",
-  "q": "How do Greek bedestens compare with those of Anatolia and the wider Balkans?"
- },
- "10.21608/EJARS.2020.98963": {
-  "c": "the phrase “Mā shā’ Allāh” as a shared symbol in Ottoman and Greek heritage across the Balkans.",
-  "m": "Tracing one Qur’anic formula across religious and cultural boundaries.",
-  "q": "Which other formulas travelled across communities in the Balkans?"
- },
- "10.36816/shedet.006.06": {
-  "c": "a quantitative baseline of how much Ottoman architecture in Greece survives today compared with the past.",
-  "m": "A quantitative inventory approach to built heritage.",
-  "q": "How do survival patterns compare in other former Ottoman territories?"
- },
- "10.18860/jia.v5i3.5365": {
-  "c": "reconsidering who built Ottoman mosques in Greece, via the Ierapetra Mosque on Crete.",
-  "m": "Reading patronage through inscriptions and buildings together.",
-  "q": "How did patronage differ between Crete and the mainland?"
- },
- "Islamic Epigraphic Heritage of the Ottoman Balkans: The Case of Didymoteicho (Greece)": {
-  "c": "the Islamic epigraphic heritage of Didymoteicho, a key Ottoman Balkan town (accepted, Abgadiyat; Scopus-indexed per CV).",
-  "m": "Site-based epigraphic recording within an Ottoman Balkan setting.",
-  "q": "How does Didymoteicho’s epigraphy compare with other Balkan towns?"
- },
- "10.5281/zenodo.21247890": {
-  "c": "a historical source on the Arabian Peninsula and Persia between 1622 and 1810.",
-  "m": "Source-critical reading of a Gulf historical compendium.",
-  "q": "What does this compendium add to Gulf history before the modern state?"
- },
- "10.5281/zenodo.122.12658": {
-  "c": "how tourism law shapes ethical and environmental practice.",
-  "m": "Evaluating legislation against destination outcomes.",
-  "q": "Which legal mechanisms most improve environmental stewardship?"
- },
- "https://qalampk.nl/index.php/ojs_files/article/view/2": {
-  "c": "a synthesis of the architectural and epigraphic legacy of Ottoman Greece.",
-  "m": "Combining buildings and inscriptions in one overview.",
-  "q": "Which inscription-and-building pairs best represent Ottoman Greece?"
- },
- "10.21608/ince.2026.448237.1037": {
-  "c": "using Ilkhanid mints to study urban transformation in Iranian cities.",
-  "m": "Reading mint data as evidence for urban change.",
-  "q": "Do mint distributions track urban growth or decline under the Ilkhanids?"
- },
- "10.21608/JARCH.2024.333288": {
-  "c": "how collective waqf funded Ottoman mosques and medreses in Greece in the 19th and early 20th centuries.",
-  "m": "An archival and civilizational study of waqf finance.",
-  "q": "How did collective waqf sustain religious institutions as Ottoman rule ended?"
- },
- "10.21608/JATMUST.2023.284702": {
-  "c": "Evliyâ Çelebi’s method of documenting Athens and its buildings.",
-  "m": "Evaluating a traveller’s account against surviving monuments.",
-  "q": "How reliable is Evliyâ Çelebi as a source for Ottoman Athens?"
- },
- "10.21608/JATMUST.2022.253381": {
-  "c": "the origin and functional context of the twin-basilica church type.",
-  "m": "Tracing a building type to its origin and use.",
-  "q": "What function explains the twin-basilica plan?"
- },
- "10.21608/MJAF.2020.25255.1534": {
-  "c": "Ottoman waqf–medreses in Greece, read through archival documents and architecture, including the foundation inscriptions of Osman Efendi (Athens) and Haci Mehmed Bey (Mytilene).",
-  "m": "Cross-reading waqf documents, inscriptions and buildings.",
-  "q": "What do waqfiyyas reveal about staff, salaries and daily scholastic life?"
- },
- "https://lupinepublishers.com/anthropological-and-archaeological-sciences/fulltext/towards-a-corpus-of-the-inscriptions-of-ottoman-buildings-in-greece.ID.000107.php": {
-  "c": "the starting point for a corpus of inscriptions on Ottoman buildings in Greece.",
-  "m": "Building an inscription corpus as a research infrastructure.",
-  "q": "How can the corpus be extended into a searchable open dataset?"
- },
- "10.21608/abidus.2019.223391": {
-  "c": "why Mamlūk ranks were displayed and how they affected the visual field.",
-  "m": "Linking titles and ranks to their visual effect.",
-  "q": "How did rank display change across Mamlūk monuments?"
- },
- "10.21608/abgad.2019.140483": {
-  "c": "bilingual and trilingual inscriptions as evidence for the late Ottoman period in Greece.",
-  "m": "Using multilingual inscriptions as historical sources.",
-  "q": "What does language choice reveal about audience and identity?"
- },
- "10.2143/TURC.47.0.3164942": {
-  "c": "the Küçük Cami of Athens re-read in light of travellers’ accounts.",
-  "m": "Triangulating a lost or altered monument through travellers’ works.",
-  "q": "How can travellers’ accounts recover other altered Ottoman buildings?"
- },
- "10.36816/shedet.003.07": {
-  "c": "Ottoman-period domestic architecture in Ghadames (Da Babanei House).",
-  "m": "A house-level case study of vernacular architecture.",
-  "q": "What shaped Ghadames houses: climate, society or Ottoman influence?"
- },
- "10.36816/shedet.001.02": {
-  "c": "documentation of the Mehmet Khalil Agha Mosque in the Greek city of Drama.",
-  "m": "Documenting a monument in its current state.",
-  "q": "What conservation steps would best protect Ottoman monuments in Drama?"
- },
- "10.21608/jguaa.2013.2994": {
-  "c": "an archaeological and conservation study of Dekhaila’s dry-deck.",
-  "m": "Combining archaeological recording with conservation assessment.",
-  "q": "How should industrial-maritime heritage be conserved?"
- },
- "10.21608/abgad.2011.58283": {
-  "c": "inscriptions in Ottoman residential architecture of Damascus.",
-  "m": "Epigraphy applied to domestic buildings.",
-  "q": "What do house inscriptions reveal about owners and aesthetics?"
- },
- "https://bibalex.org/IslamicCivilization/en/Publication/PublicationDetails.aspx?Id=2014": {
-  "c": "a catalogue of the mosque heritage of Greece, a country with roughly 300 Islamic antiquities.",
-  "m": "A catalogue-based approach to a national mosque corpus.",
-  "q": "Which mosque types in Greece are most at risk?"
- }
-};
-
-    function doiUrl(doi){ return "https://doi.org/" + encodeURIComponent(doi); }
-    function lnk(p){ return p.doi ? doiUrl(p.doi) : (p.url||""); }
-
-    function toAPA(p){
-      const year = p.year ? "(" + p.year + ")." : "";
-      const pages = p.pages ? ", " + p.pages : "";
-      const venue = p.venue ? " " + p.venue : "";
-      return (p.authors + ". " + year + " " + p.title + "." + venue + pages + (lnk(p)?". "+lnk(p):"")).replaceAll("  "," ").trim();
-    }
-
-    function toMLA(p){
-      // Practical MLA-ish: Author(s). "Title." Journal, year, pages. DOI.
-      const authors = (p.authors||"").replaceAll(";", ",");
-      const pages = p.pages ? ", pp. " + p.pages : "";
-      const venue = p.venue ? p.venue : "";
-      const year = p.year ? p.year : "";
-      return `${authors}. "${p.title}." ${venue}, ${year}${pages}. ${lnk(p)}.`.replaceAll("  "," ").trim();
-    }
-
-    function toChicago(p){
-      // Practical Chicago (Notes/Bib style-ish): Author(s). year. "Title." Journal. DOI.
-      const authors = (p.authors||"").replaceAll(";", ",");
-      const venue = p.venue ? p.venue : "";
-      const year = p.year ? p.year : "";
-      const pages = p.pages ? ", " + p.pages : "";
-      return `${authors}. ${year}. "${p.title}." ${venue}${pages}. ${lnk(p)}.`.replaceAll("  "," ").trim();
-    }
-
-    function toBibTeX(p){
-      const authors = p.authors.split(";").map(s=>s.trim()).filter(Boolean).join(" and ");
-      const key = ("ameen" + (p.year||"") + "_" + (p.title||"paper").slice(0,18)).replaceAll(" ","").replaceAll(":","").replaceAll(",","").toLowerCase();
-      const venue = p.venue || "";
-      const pages = p.pages || "";
-      return `@article{${key}
-  ,title={${p.title}}
-  ,author={${authors}}
-  ,journal={${venue}}
-  ,year={${p.year||""}}
-  ,pages={${pages}}
-  ,doi={${p.doi||""}}
-  ,url={${lnk(p)}}
-}`;
-    }
-
-    function toRIS(p){
-      const authors = p.authors.split(";").map(s=>s.trim()).filter(Boolean);
-      const lines = [];
-      lines.push("TY  - JOUR");
-      lines.push("TI  - " + p.title);
-      authors.forEach(a=>lines.push("AU  - " + a));
-      if(p.venue) lines.push("JO  - " + p.venue);
-      if(p.year) lines.push("PY  - " + p.year);
-      if(p.pages){
-        const parts = p.pages.split("–");
-        if(parts[0]) lines.push("SP  - " + parts[0].trim());
-        if(parts[1]) lines.push("EP  - " + parts[1].trim());
-      }
-      if(p.doi) lines.push("DO  - " + p.doi);
-      if(lnk(p)) lines.push("UR  - " + lnk(p));
-      lines.push("ER  -");
-      return lines.join(NL);
-    }
-
-    async function copyText(text){
-      const lang = window.__lang || "en";
-      const t = I18N[lang];
-      try{
-        await navigator.clipboard.writeText(text);
-        showToast(t.copied + ": <strong>" + t.done + "</strong>.");
-      }catch(e){
-        const ta = document.createElement("textarea");
-        ta.value = text;
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand("copy");
-        document.body.removeChild(ta);
-        showToast(t.copied + ": <strong>" + t.done + "</strong>.");
-      }
-    }
-
-    function showToast(html){
-      const t = document.getElementById("toast");
-      t.innerHTML = html;
-      t.style.display = "block";
-      clearTimeout(window.__toastTimer);
-      window.__toastTimer = setTimeout(()=>{t.style.display="none";}, 2600);
-    }
-
-    function buildProfileLinks(){
-      const root = document.getElementById("profileLinks");
-      root.innerHTML = "";
-      const items = [];
-
-      if(PROFILE.website) items.push({label:"Website", url: PROFILE.website});
-      if(PROFILE.scopus) items.push({label:"Scopus", url: PROFILE.scopus});
-      if(PROFILE.webOfScience) items.push({label:"Web of Science", url: PROFILE.webOfScience});
-      if(PROFILE.orcid) items.push({label:"ORCID", url: "https://orcid.org/" + PROFILE.orcid});
-      if(PROFILE.googleScholar) items.push({label:"Google Scholar", url: PROFILE.googleScholar});
-      if(PROFILE.researchGate) items.push({label:"ResearchGate", url: PROFILE.researchGate});
-      if(PROFILE.linkedin) items.push({label:"LinkedIn", url: PROFILE.linkedin});
-      if(PROFILE.youtube) items.push({label:"YouTube", url: PROFILE.youtube});
-      if(PROFILE.academia) items.push({label:"Academia", url: PROFILE.academia});
-      if(PROFILE.email) items.push({label:"Email", url: "mailto:" + PROFILE.email});
-
-      items.forEach(it=>{
-        const a = document.createElement("a");
-        a.className = "chip";
-        a.href = it.url;
-        a.target = it.url.startsWith("mailto:") ? "_self" : "_blank";
-        a.rel = "noopener";
-        a.textContent = it.label;
-        root.appendChild(a);
-      });
-
-      if(items.length === 0){
-        const p = document.createElement("p");
-        p.className = "pubMeta";
-        p.textContent = "Add links in the PROFILE object (Scopus/ORCID/etc.).";
-        root.appendChild(p);
-      }
-    }
-
-    function render(list){
-      const root = document.getElementById("pubList");
-      root.innerHTML = "";
-      const lang = window.__lang || "en";
-      const t = I18N[lang];
-
-      list.slice().sort((a,b)=> (b.year||0)-(a.year||0)).forEach((p)=>{
-        const apa = toAPA(p);
-        const bib = toBibTeX(p);
-        const ris = toRIS(p);
-
-        const el = document.createElement("div");
-        el.className = "pub"; el.dataset.theme = p.theme||"";
-        el.innerHTML = `
-          <div class="pubTop">
-            <div>
-              <p class="pubTitle"><strong>${p.title}</strong></p>
-              <p class="pubMeta">${p.authors}<br><span>${p.venue}${p.pages?` — ${p.pages}`:""}</span> • <span>${p.year||""}</span><br>
-                ${p.doi?`DOI: <a href="${lnk(p)}" target="_blank" rel="noopener">${p.doi}</a>`:(p.url?`<a href="${lnk(p)}" target="_blank" rel="noopener">Link</a>`:"")}
-              </p>
-              <p class="pubMeta"><span class="pill ${p.scopus?"tagSc":"tagNon"}">${p.scopus?"Scopus":"Non-Scopus"}</span> ${[p.type,p.region,p.evidence].filter(v=>v&&v!=="—").map(v=>`<span class="pill sm">${v}</span>`).join(" ")}</p>
-              <p class="pubMeta">${t.tags}: ${(p.tags||[]).map(tag=>`<span class="pill" style="padding:4px 8px;font-size:12px">${tag}</span>`).join(" ")}</p>
-              ${CITE[p.key]?`<details class="why"><summary>${t.why_btn}</summary>
-                <p><b>${t.lbl_cite}:</b> ${CITE[p.key].c}</p>
-                <p><b>${t.lbl_method}:</b> ${CITE[p.key].m}</p>
-                <p><b>${t.lbl_q}:</b> ${CITE[p.key].q}</p></details>`:""}
-            </div>
-            <div class="pubActions">
-              <button class="btn mini" data-act="cite">${t.cite_btn}</button>
-              <button class="btn mini" data-act="mla">MLA</button>
-              <button class="btn mini" data-act="chi">Chicago</button>
-              <button class="btn mini" data-act="bib">${t.bib_btn}</button>
-              <button class="btn mini" data-act="ris">${t.ris_btn}</button>
-              ${lnk(p)?`<a class="btn mini" href="${lnk(p)}" target="_blank" rel="noopener">${t.open_doi}</a>`:""}
-            </div>
+    <section class="section" id="publications">
+      <div class="wrap">
+        <div class="section__head section__head--row">
+          <h2 class="h2" data-i18n="pubs_title">Publications</h2>
+          <div class="exports">
+            <button class="btn btn--sm" id="dlBib" type="button" data-i18n="btn_bib_all">Download BibTeX (.bib)</button>
+            <button class="btn btn--sm" id="dlRis" type="button" data-i18n="btn_ris_all">Download RIS (.ris)</button>
           </div>
-        `;
+        </div>
 
-        el.querySelector('[data-act="cite"]').addEventListener('click', ()=>copyText(apa));
-        el.querySelector('[data-act="mla"]').addEventListener('click', ()=>copyText(toMLA(p)));
-        el.querySelector('[data-act="chi"]').addEventListener('click', ()=>copyText(toChicago(p)));
-        el.querySelector('[data-act="bib"]').addEventListener('click', ()=>copyText(bib));
-        el.querySelector('[data-act="ris"]').addEventListener('click', ()=>copyText(ris));
-        root.appendChild(el);
-      });
-    }
+        <div class="toolbar card">
+          <div class="toolbar__search">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M10 4a6 6 0 1 0 3.87 10.59l4.27 4.27 1.41-1.41-4.27-4.27A6 6 0 0 0 10 4Zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg>
+            <input id="q" type="search" autocomplete="off" />
+          </div>
+          <div class="seg" id="indexSeg" role="tablist"></div>
+          <div class="toolbar__filters">
+            <select id="fTheme"></select>
+            <select id="fRegion"></select>
+            <select id="fEvidence"></select>
+            <select id="fType"></select>
+            <select id="sort"></select>
+          </div>
+          <div class="toolbar__status">
+            <span id="count" aria-live="polite"></span>
+            <button class="linkbtn" id="reset" type="button" data-i18n="reset">Reset filters</button>
+          </div>
+        </div>
 
-    function downloadFile(filename, mime, content){
-      const blob = new Blob([content], {type:mime});
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = filename;
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      setTimeout(()=>URL.revokeObjectURL(url), 1500);
-    }
+        <ol class="pubs" id="pubs"></ol>
+        <p class="muted small" data-i18n="footer_tip"></p>
+      </div>
+    </section>
 
-    function buildBibFile(){
-      const content = PUBS.map(p=>toBibTeX(p)).join(NL+NL) + NL;
-      downloadFile("AhmedAmeen_Publications.bib", "text/plain", content);
-    }
+    <section class="section section--tint" id="videos">
+      <div class="wrap">
+        <div class="section__head section__head--row">
+          <div>
+            <h2 class="h2" data-i18n="videos_title">Latest videos</h2>
+            <p class="muted" data-i18n="videos_sub"></p>
+          </div>
+          <a class="btn btn--sm" id="ytAll" target="_blank" rel="noopener" data-i18n="all_videos">All videos on YouTube</a>
+        </div>
+        <div class="videos" id="videoGrid"></div>
+      </div>
+    </section>
+  </main>
 
-    function buildRISFile(){
-      const content = PUBS.map(p=>toRIS(p)).join(NL+NL) + NL;
-      downloadFile("AhmedAmeen_Publications.ris", "application/x-research-info-systems", content);
-    }
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div>
+        <strong data-i18n="name">Ahmed Ameen</strong>
+        <p class="muted small" data-i18n="footer_auto"></p>
+      </div>
+      <div class="footer__sources" id="sourceStatus"></div>
+      <a class="linkbtn" href="#top" data-i18n="top">Back to top</a>
+    </div>
+  </footer>
 
-    function setLang(lang){
-      window.__lang = lang;
-      const isAR = lang === "ar";
-      document.documentElement.lang = isAR ? "ar" : "en";
-      document.documentElement.dir = isAR ? "rtl" : "ltr";
+  <dialog class="modal" id="citeModal">
+    <form method="dialog" class="modal__box">
+      <header class="modal__head">
+        <h3 data-i18n="cite_title">Cite this work</h3>
+        <button class="iconbtn" value="close" aria-label="Close">✕</button>
+      </header>
+      <p class="modal__title" id="citeWork"></p>
+      <div class="seg" id="citeTabs"></div>
+      <pre class="citebox" id="citeText" tabindex="0"></pre>
+      <footer class="modal__foot">
+        <a class="btn btn--sm" id="citeDoi" target="_blank" rel="noopener" data-i18n="open_doi">Open DOI</a>
+        <button class="btn btn--primary btn--sm" id="citeCopy" type="button" data-i18n="copy">Copy</button>
+      </footer>
+    </form>
+  </dialog>
 
-      document.querySelectorAll("[data-i18n]").forEach(el=>{
-        const key = el.getAttribute("data-i18n");
-        if(I18N[lang] && I18N[lang][key]) el.textContent = I18N[lang][key];
-      });
+  <div class="toast" id="toast" role="status"></div>
 
-      buildStats();
-      document.getElementById("langEN").classList.toggle("active", lang === "en");
-      document.getElementById("langAR").classList.toggle("active", lang === "ar");
-
-      document.getElementById("q").placeholder = isAR ? "ابحث في العنوان/الوسوم/المجلة…" : "Search title / keywords / venue…";
-
-      if(document.getElementById("fRegion")) applyFilters(); else render(PUBS);
-    }
-
-    function setTheme(theme){
-      window.__theme = theme;
-      const btns = [
-        ["thAll","All"],
-        ["thArch","Architecture"],
-        ["thEpi","Epigraphy"],
-        ["thWaqf","Waqf"],
-        ["thHS","Heritage Science"],
-        ["thHist","History & Sources"],
-      ];
-      btns.forEach(([id,val])=>{
-        const el = document.getElementById(id);
-        if(el) el.classList.toggle('active', theme === val);
-      });
-
-      // Apply filters with current query
-      applyFilters();
-    }
-
-    function applyFilters(){
-      const q = (document.getElementById("q").value || "").trim().toLowerCase();
-      const theme = window.__theme || "All";
-
-      let list = PUBS;
-      const ix = window.__idx || "Scopus";
-      if(ix === "Scopus") list = list.filter(p => p.scopus);
-      else if(ix === "Other") list = list.filter(p => !p.scopus);
-      if(theme !== "All") list = list.filter(p => (p.theme||"") === theme);
-      const fr=document.getElementById("fRegion").value, fe=document.getElementById("fEvidence").value, ft=document.getElementById("fType").value;
-      if(fr) list = list.filter(p => p.region===fr);
-      if(fe) list = list.filter(p => p.evidence===fe);
-      if(ft) list = list.filter(p => p.type===ft);
-      if(q) list = list.filter(p => (p.title + " " + p.venue + " " + (p.tags||[]).join(" ") + " " + (p.doi||"") + " " + (p.region||"") + " " + (p.evidence||"") + " " + (p.type||"")).toLowerCase().includes(q));
-      render(list);
-    }
-
-    function buildStats(){
-      const t = I18N[window.__lang || "en"];
-      const chip=(n,l,c)=>`<div class="stat ${c}"><b>${n}</b>${l}</div>`;
-      const nSc=PUBS.filter(p=>p.scopus).length;
-      document.getElementById("stats").innerHTML =
-        chip(nSc,t.st_pubs,"c1")+chip(PUBS.length-nSc,t.st_other,"c2")+chip(36,t.st_sc,"c3")+chip(82,t.st_gs,"c4")+`<div class="stat note">${t.st_note}</div>`;
-    }
-
-    function buildFacets(){
-      const opts=(id,label,key)=>{
-        const vals=[...new Set(PUBS.map(p=>p[key]).filter(v=>v&&v!=="—"))].sort();
-        document.getElementById(id).style.display = vals.length<2 ? "none" : "";
-        document.getElementById(id).innerHTML=`<option value="">${label}</option>`+vals.map(v=>`<option>${v}</option>`).join("");
-        document.getElementById(id).addEventListener("change",applyFilters);
-      };
-      opts("fRegion","All regions","region"); opts("fEvidence","All evidence types","evidence"); opts("fType","All document types","type");
-    }
-
-    // ====== INIT ======
-    buildProfileLinks();
-    buildFacets();
-    setLang("en");
-    setTheme("All");
-
-    document.getElementById("q").addEventListener("input", ()=>applyFilters());
-
-    document.getElementById("downloadBib").addEventListener("click", buildBibFile);
-    
-
-    // Theme filter buttons
-    [["ixSc","Scopus"],["ixNon","Other"],["ixAll","All"]].forEach(([id,v])=>document.getElementById(id).addEventListener("click",()=>{
-      window.__idx=v; [["ixSc","Scopus"],["ixNon","Other"],["ixAll","All"]].forEach(([i,x])=>document.getElementById(i).classList.toggle("active",x===v)); applyFilters();
-    }));
-    document.getElementById("thAll").addEventListener("click", ()=>setTheme("All"));
-    document.getElementById("thArch").addEventListener("click", ()=>setTheme("Architecture"));
-    document.getElementById("thEpi").addEventListener("click", ()=>setTheme("Epigraphy"));
-    document.getElementById("thWaqf").addEventListener("click", ()=>setTheme("Waqf"));
-    document.getElementById("thHS").addEventListener("click", ()=>setTheme("Heritage Science"));
-    document.getElementById("thHist").addEventListener("click", ()=>setTheme("History & Sources"));
-    document.getElementById("downloadRIS").addEventListener("click", buildRISFile);
-    document.getElementById("langEN").addEventListener("click", ()=>setLang("en"));
-    document.getElementById("langAR").addEventListener("click", ()=>setLang("ar"));
-  </script>
+  <noscript><p class="wrap">This page needs JavaScript to list publications. Profiles: <a href="https://orcid.org/0000-0002-1898-2781">ORCID</a> · <a href="https://scholar.google.com/citations?user=X2QH7VoAAAAJ">Google Scholar</a> · <a href="https://www.scopus.com/authid/detail.uri?authorId=57217019960">Scopus</a></p></noscript>
+  <script src="assets/app.js" defer></script>
 </body>
 </html>

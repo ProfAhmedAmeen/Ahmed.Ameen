@@ -1,0 +1,86 @@
+name: Sync research profiles
+
+# Runs the profile-sync agent (scripts/sync.py) every Monday and on demand.
+# It refreshes data/live.json; GitHub Pages then republishes the site automatically.
+on:
+  schedule:
+    - cron: "17 4 * * 1"        # Mondays 04:17 UTC
+  workflow_dispatch: {}          # "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-profiles
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      new_works: ${{ steps.count.outputs.new_works }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pull data from ORCID, OpenAlex, Crossref, Scholar, YouTube, Scopus, WoS
+        env:
+          # All optional. Without them the free sources still work.
+          SCOPUS_API_KEY: ${{ secrets.SCOPUS_API_KEY }}
+          SCOPUS_INSTTOKEN: ${{ secrets.SCOPUS_INSTTOKEN }}
+          WOS_API_KEY: ${{ secrets.WOS_API_KEY }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          SYNC_CONTACT_EMAIL: ${{ secrets.SYNC_CONTACT_EMAIL }}
+        run: python scripts/sync.py
+
+      - id: count
+        run: echo "new_works=$(python -c "import json;print(len(json.load(open('data/live.json'))['discovered']))")" >> "$GITHUB_OUTPUT"
+
+      - name: Commit updated data
+        run: |
+          if git diff --quiet -- data/live.json; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name  "profile-sync-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/live.json
+          git commit -m "chore: weekly profile sync ($(date -u +%Y-%m-%d))"
+          git push
+
+  # Optional AI curator: when new works were discovered, Claude drafts curated entries
+  # (theme, region, evidence, tags, EN "why cite" notes) and opens a pull request for review.
+  # Enable by adding an ANTHROPIC_API_KEY repository secret. Nothing is published until you merge.
+  curate:
+    needs: sync
+    if: needs.sync.outputs.new_works != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - id: gate
+        env:
+          KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: echo "enabled=$([ -n "$KEY" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.enabled == 'true'
+        with:
+          ref: ${{ github.ref_name }}   # includes the commit the sync job just pushed
+
+      - uses: anthropics/claude-code-action@v1
+        if: steps.gate.outputs.enabled == 'true'
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            Follow the instructions in .claude/agents/site-curator.md.
+            Work on a new branch named curate/${{ github.run_id }}, commit your changes to
+            data/curated.json, push, and open a pull request titled
+            "Curate newly discovered publications" listing each work you added or ignored and why.
+          claude_args: --allowedTools "Read,Edit,Write,Bash(git:*),Bash(gh pr create:*),Bash(python:*)"
