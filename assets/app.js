@@ -190,7 +190,7 @@
     const sc = M.scopus || fb.scopus;
     card("scopus", Lk.scopus, [[sc?.documents, "m_docs"], [sc?.citations, "m_citations"], ...(sc?.hIndex != null ? [[sc.hIndex, "m_hindex"]] : [])],
       M.scopus ? statusLine("scopus") : fb.scopus
-        ? `<span class="status status--fallback">${esc(t("src_fallback"))} · ${esc(fb.asOf || "")}${fb.scopus.hIndexAsOf ? ` (${esc(t("m_hindex"))}: ${esc(fb.scopus.hIndexAsOf)})` : ""}</span>`
+        ? `<span class="status status--fallback">${esc(t("src_fallback"))} · ${esc(fb.scopus.asOf || fb.asOf || "")}</span>`
         : statusLine("scopus"));
     const gs = M.scholar || fb.googleScholar;
     card("scholar", Lk.googleScholar, [[gs?.citations, "m_citations"], ...(M.scholar ? [[M.scholar.hIndex, "m_hindex"], [M.scholar.i10, "m_i10"]] : [])],

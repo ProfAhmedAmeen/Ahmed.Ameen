@@ -41,10 +41,11 @@
     "_readme": "Shown only when a live source cannot be reached and no earlier live value exists.",
     "asOf": "2026-10",
     "scopus": {
-      "documents": 18,
-      "citations": 36,
-      "hIndex": 4,
-      "hIndexAsOf": "2026-12"
+      "asOf": "2026-12",
+      "documents": 19,
+      "citations": 38,
+      "citedByDocuments": 21,
+      "hIndex": 4
     },
     "webOfScience": {
       "asOf": "2026-12",
