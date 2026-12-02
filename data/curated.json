@@ -186,7 +186,7 @@
       "copy": "Copy",
       "close": "Close",
       "cite_title": "Cite this work",
-      "footer_auto": "This site updates itself weekly from ORCID, OpenAlex, Crossref, Scopus, Web of Science, Google Scholar and YouTube.",
+      "footer_auto": "This site updates itself at the start of every month from ORCID, OpenAlex, Crossref, Scopus, Web of Science, Google Scholar and YouTube.",
       "top": "Back to top"
     },
     "ar": {
@@ -302,7 +302,7 @@
       "copy": "نسخ",
       "close": "إغلاق",
       "cite_title": "استشهد بهذا العمل",
-      "footer_auto": "يُحدَّث هذا الموقع تلقائيًا كل أسبوع من ORCID وOpenAlex وCrossref وScopus وWeb of Science وGoogle Scholar ويوتيوب.",
+      "footer_auto": "يُحدَّث هذا الموقع تلقائيًا في بداية كل شهر من ORCID وOpenAlex وCrossref وScopus وWeb of Science وGoogle Scholar ويوتيوب.",
       "top": "إلى الأعلى"
     },
     "el": {
@@ -418,7 +418,7 @@
       "copy": "Αντιγραφή",
       "close": "Κλείσιμο",
       "cite_title": "Παραθέστε αυτή την εργασία",
-      "footer_auto": "Ο ιστότοπος ενημερώνεται αυτόματα κάθε εβδομάδα από ORCID, OpenAlex, Crossref, Scopus, Web of Science, Google Scholar και YouTube.",
+      "footer_auto": "Ο ιστότοπος ενημερώνεται αυτόματα στην αρχή κάθε μήνα από ORCID, OpenAlex, Crossref, Scopus, Web of Science, Google Scholar και YouTube.",
       "top": "Επιστροφή στην κορυφή"
     }
   },

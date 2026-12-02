@@ -1,10 +1,10 @@
 name: Sync research profiles
 
-# Runs the profile-sync agent (scripts/sync.py) every Monday and on demand.
+# Runs the profile-sync agent (scripts/sync.py) on the 1st of every month and on demand.
 # It refreshes data/live.json; GitHub Pages then republishes the site automatically.
 on:
   schedule:
-    - cron: "17 4 * * 1"        # Mondays 04:17 UTC
+    - cron: "17 4 1 * *"        # 1st of each month, 04:17 UTC
   workflow_dispatch: {}          # "Run workflow" button in the Actions tab
 
 permissions:
@@ -51,7 +51,7 @@ jobs:
           git config user.name  "profile-sync-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/live.json
-          git commit -m "chore: weekly profile sync ($(date -u +%Y-%m-%d))"
+          git commit -m "chore: monthly profile sync ($(date -u +%Y-%m-%d))"
           git push
 
   # Optional AI curator: when new works were discovered, Claude drafts curated entries

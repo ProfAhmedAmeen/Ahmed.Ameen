@@ -1,6 +1,6 @@
 # ahmed.ameen.qalampk.nl: self-updating research site
 
-A static site (GitHub Pages, no build step) that refreshes itself every week from your research profiles.
+A static site (GitHub Pages, no build step) that refreshes itself on the 1st of every month from your research profiles.
 
 ```
 index.html            page layout (EN/AR, light/dark)
@@ -9,7 +9,7 @@ assets/style.css      design (Iznik palette, RTL-aware)
 data/curated.json     ← YOU edit this: bio text, publications, "why cite" notes, profile links
 data/live.json        ← the BOT writes this: metrics, citations per paper, new works, videos
 scripts/sync.py       the sync agent (Python standard library only)
-.github/workflows/sync-profiles.yml   runs the agent every Monday + on demand
+.github/workflows/sync-profiles.yml   runs the agent on the 1st of each month + on demand
 .claude/agents/site-curator.md        AI curator agent: files new papers with theme + "why cite"
 ```
 
@@ -26,7 +26,7 @@ scripts/sync.py       the sync agent (Python standard library only)
 | Web of Science | Clarivate WoS Starter API | `WOS_API_KEY` | documents, times cited, h-index |
 | ResearchGate, Academia.edu, LinkedIn | **no public API, and their terms forbid scraping** | n/a | link + numbers you type into `manualMetrics` in `curated.json` |
 
-If a source fails on a given week (Google sometimes blocks GitHub's servers), the site keeps the last good
+If a source fails in a given month (Google sometimes blocks GitHub's servers), the site keeps the last good
 value and labels it "last known value". It never shows blanks.
 
 Works found on your profiles that aren't on the site yet are added automatically with a
@@ -53,7 +53,7 @@ Works found on your profiles that aren't on the site yet are added automatically
 - puts it on the `ignore` list (duplicates, Arabic/English double listings, theses already covered by a book).
 
 It runs two ways:
-- **Automatically**: if `ANTHROPIC_API_KEY` is set, the weekly workflow runs it whenever new works appear and
+- **Automatically**: if `ANTHROPIC_API_KEY` is set, the monthly workflow runs it whenever new works appear and
   opens a **pull request**. Nothing is published until you review and merge.
 - **Locally in Claude Code**: open this folder and ask *"use the site-curator agent to file the new publications"*.
 

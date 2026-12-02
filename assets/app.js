@@ -1,5 +1,5 @@
 /* Ahmed Ameen — research site.
-   Content: data/curated.json (hand-edited) + data/live.json (written weekly by scripts/sync.py). */
+   Content: data/curated.json (hand-edited) + data/live.json (written monthly by scripts/sync.py). */
 (() => {
   "use strict";
 
