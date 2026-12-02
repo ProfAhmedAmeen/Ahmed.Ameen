@@ -153,7 +153,7 @@
       ["scholar", Lk.googleScholar, M.scholar ? `${fmtN(M.scholar.citations)} ${t("m_citations")} · ${t("m_hindex")} ${M.scholar.hIndex}` : ""],
       ["orcid", Lk.orcid, C.ids.orcid],
       ["researchGate", Lk.researchGate, man.researchGate?.reads ? `${fmtN(man.researchGate.reads)} ${t("m_reads")}` : ""],
-      ["academia", Lk.academia, ""],
+      ["academia", Lk.academia, (Lk.academia || "").replace(/^https?:\/\//, "").replace(/\/$/, "")],
       ["linkedin", Lk.linkedin, man.linkedin?.followers ? `${fmtN(man.linkedin.followers)} ${t("m_followers")}` : ""],
       ["youtube", Lk.youtube, "@AhmadAmeenDr"]
     ];
