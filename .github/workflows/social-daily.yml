@@ -1,0 +1,82 @@
+name: Daily research post (Facebook + Instagram)
+
+# Posts one "research worth citing" card a day, rotating through the Scopus-indexed works
+# (scripts/social.py). Until the Meta secrets are added it runs as a dry run and only
+# prints the post it would have published.
+#
+# Secrets: META_PAGE_ID, META_PAGE_TOKEN, IG_USER_ID  (see social/README.md)
+# Pause posting: Actions tab -> this workflow -> "..." -> Disable workflow.
+on:
+  schedule:
+    - cron: "5 6 * * *"          # every day, 06:05 UTC (10:05 Gulf time)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (print the post, publish nothing)"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths:
+      - data/curated.json
+      - scripts/social.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: social-daily
+  cancel-in-progress: false
+
+jobs:
+  # Re-render the cards and queue whenever the publication list or the generator changes.
+  build:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -q && sudo apt-get install -y -q fonts-noto-core
+      - run: pip install pillow
+      - run: python scripts/social.py build
+      - name: Commit cards
+        run: |
+          git add -A social
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git config user.name  "social-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: rebuild social post cards"
+          git push
+
+  post:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publish today's post
+        env:
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+            python scripts/social.py post --dry-run
+          else
+            python scripts/social.py post
+          fi
+      - name: Record what was posted
+        run: |
+          [ -f social/log.json ] || exit 0
+          git add social/log.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name  "social-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: daily post log ($(date -u +%Y-%m-%d))"
+          git pull --rebase -q && git push

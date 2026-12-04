@@ -80,7 +80,9 @@
     researchGate: { name: "ResearchGate", c: "#00ccbb", ab: "RG" },
     academia: { name: "Academia.edu", c: "#41454a", ab: "Ac" },
     linkedin: { name: "LinkedIn", c: "#0a66c2", ab: "in" },
-    youtube: { name: "YouTube", c: "#e62117", ab: "▶" }
+    youtube: { name: "YouTube", c: "#e62117", ab: "▶" },
+    facebook: { name: "Facebook", c: "#1877f2", ab: "f" },
+    instagram: { name: "Instagram", c: "#d62976", ab: "IG" }
   };
   const THEME_COLORS = { "Architecture": "var(--turq)", "Epigraphy": "var(--coral)", "Waqf": "var(--gold)", "Heritage Science": "var(--lapis)" };
 
@@ -155,8 +157,10 @@
       ["researchGate", Lk.researchGate, man.researchGate?.reads ? `${fmtN(man.researchGate.reads)} ${t("m_reads")}` : ""],
       ["academia", Lk.academia, (Lk.academia || "").replace(/^https?:\/\//, "").replace(/\/$/, "")],
       ["linkedin", Lk.linkedin, man.linkedin?.followers ? `${fmtN(man.linkedin.followers)} ${t("m_followers")}` : ""],
-      ["youtube", Lk.youtube, "@AhmadAmeenDr"]
-    ];
+      ["youtube", Lk.youtube, "@AhmadAmeenDr"],
+      ["facebook", Lk.facebook, (Lk.facebook || "").replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")],
+      ["instagram", Lk.instagram, (Lk.instagram || "").replace(/^https?:\/\/(www\.)?instagram\.com\//, "@").replace(/\/$/, "")]
+    ].filter(([k, href]) => href || !["facebook", "instagram"].includes(k));
     $("#profiles").innerHTML = rows.map(([k, href, meta]) => {
       const P = PLATFORMS[k];
       return `<li><a href="${esc(href || "#")}" ${href ? 'target="_blank" rel="noopener"' : 'class="is-empty" aria-disabled="true"'}>
