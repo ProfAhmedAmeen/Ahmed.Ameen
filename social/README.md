@@ -13,6 +13,20 @@ publishes one image card and caption to the Facebook Page and the Instagram acco
   automatically whenever `data/curated.json` changes, so a newly added Scopus work joins the queue.
 - **Log:** `social/log.json` records each real post (date, card, Facebook and Instagram post IDs).
 
+## Current setup: Meta Business Suite (manual monthly top-up)
+
+The Meta developer account could not be verified, so the API workflow below stays a dry run.
+Posts are scheduled by hand in Meta Business Suite instead (Page "Prof. Ahmed Ameen" +
+Instagram @ahmedameenf, 10:05 Gulf time, both platforms in one post). Business Suite only
+schedules up to 29 days ahead, so once a month export the next batch and schedule it:
+
+```
+python scripts/social.py export --from 2027-01-03 --days 29 --to ../social-schedule
+```
+
+Each day gets `YYYY-MM-DD.jpg` and `YYYY-MM-DD.txt` (one caption for both platforms).
+Scheduled so far: 5 Dec 2026 – 2 Jan 2027.
+
 ## Preview
 
 ```
