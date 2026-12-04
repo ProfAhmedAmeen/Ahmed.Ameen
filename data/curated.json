@@ -61,6 +61,12 @@
       "citations": 82
     }
   },
+  "nameForms": {
+    "_readme": "Family/given split for names the automatic rule gets wrong (used by the Cite dialog and the social posts).",
+    "Ana Crespo Ibáñez": { "family": "Crespo Ibáñez", "given": "Ana" },
+    "Almudena Ariza Armada": { "family": "Ariza Armada", "given": "Almudena" },
+    "Yang Guiping": { "family": "Yang", "given": "Guiping" }
+  },
   "ignore": [
     "مدن ضرب النقود الإيلخانية: مدخل لدراسة التغيرات الحَضَّرية في المدن الإيرانية في عهد دولة المغول الإيلخانيين (656-756هـ/1258-1355م) The Ilkhanid Mints: An introduction to study …",
     "الوقف الأهلي الجماعي ودوره في رعاية المساجد والمدارس العثمانية باليونان أواخر القرن 13هـ/19م وأوائل القرن 14هـ/20م",

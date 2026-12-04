@@ -67,23 +67,43 @@ COMMON_TAGS = ["#Archaeology", "#CulturalHeritage", "#AcademicResearch", "#Scopu
 ARABIC = re.compile(r"[\u0600-\u06FF]")
 
 
+PARTICLES = re.compile(r"^(al|el|abd|abdel|abu|ibn|bin|bint|de|del|da|di|van|von|le)$", re.I)
+NAME_FORMS = json.loads(CURATED.read_text(encoding="utf-8")).get("nameForms", {})
+
+
+def name_parts(n: str) -> tuple[str, str]:
+    """Same rule as nameParts() in assets/app.js."""
+    o = NAME_FORMS.get(n)
+    if isinstance(o, dict) and o.get("family"):
+        return o["family"], o.get("given", "")
+    if "," in n:
+        fam, giv = [x.strip() for x in n.split(",", 1)]
+        return fam, giv
+    w = n.split()
+    fam = w.pop()
+    while len(w) > 1 and PARTICLES.match(w[-1]):
+        fam = w.pop() + " " + fam
+    return fam, " ".join(w)
+
+
+def initials(given: str) -> str:
+    return " ".join("-".join(s[0].upper() + "." for s in tok.split("-") if s)
+                    for tok in given.split() if tok[:1].isupper())
+
+
 def apa(p: dict) -> str:
     """Same APA style as the site's 'Cite' dialog (assets/app.js)."""
     def fmt(n: str) -> str:
         if ARABIC.search(n):
             return n
-        if "," in n:
-            fam, giv = [x.strip() for x in n.split(",", 1)]
-        else:
-            w = n.split()
-            fam, giv = w[-1], " ".join(w[:-1])
-        ini = " ".join(x[0].upper() + "." for x in re.split(r"[\s-]+", giv) if x)
-        return f"{fam}, {ini}".rstrip(", ")
+        fam, giv = name_parts(n)
+        return f"{fam}, {initials(giv)}".rstrip(", ")
     a = [fmt(x.strip()) for x in (p.get("authors") or "").split(";") if x.strip()]
     au = (", ".join(a[:-1]) + ", & " + a[-1]) if len(a) > 1 else (a[0] if a else "")
+    title = p["title"] if p["title"][-1:] in ".?!" else p["title"] + "."
     pages = f", {p['pages']}" if p.get("pages") else ""
     doi = f" https://doi.org/{p['doi']}" if p.get("doi") else ""
-    return f"{au} ({p.get('year') or 'n.d.'}). {p['title']}. {p.get('venue', '')}{pages}.{doi}"
+    return f"{au} ({p.get('year') or 'n.d.'}). {title} {p.get('venue', '')}{pages}.{doi}"
 
 
 def short_authors(p: dict) -> str:
@@ -351,6 +371,24 @@ def post(dry: bool, force: bool) -> None:
         LOG.write_text(json.dumps(log[-400:], indent=1), encoding="utf-8")
 
 
+def export(first: dt.date, days: int, dest: Path) -> None:
+    """Dated copies for manual scheduling (Meta Business Suite): YYYY-MM-DD.jpg + .txt.
+
+    One caption works on both Facebook and Instagram: it names the site as plain text.
+    """
+    import shutil
+    dest.mkdir(parents=True, exist_ok=True)
+    for n in range(days):
+        day = first + dt.timedelta(days=n)
+        it = due(day)
+        text = it["instagram"].replace(
+            "Full list of works and ready-to-paste references: link in bio.",
+            f"Full list of works and ready-to-paste references: {SITE_HOST} (link in bio)")
+        shutil.copy(CARDS / f"{it['key']}.jpg", dest / f"{day}.jpg")
+        (dest / f"{day}.txt").write_text(text, encoding="utf-8")
+    print(f"Exported {days} posts from {first} to {dest}")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -358,6 +396,10 @@ def main() -> None:
     b.add_argument("--no-images", action="store_true", help="only rebuild queue.json")
     t = sub.add_parser("today")
     t.add_argument("--date", help="YYYY-MM-DD")
+    e = sub.add_parser("export")
+    e.add_argument("--from", dest="first", required=True, help="YYYY-MM-DD")
+    e.add_argument("--days", type=int, default=30)
+    e.add_argument("--to", dest="dest", required=True)
     p = sub.add_parser("post")
     p.add_argument("--dry-run", action="store_true")
     p.add_argument("--force", action="store_true", help="post even if today was already posted")
@@ -369,6 +411,8 @@ def main() -> None:
         day = dt.date.fromisoformat(a.date) if a.date else dt.datetime.now(dt.timezone.utc).date()
         it = due(day)
         print(f"{day}: {it['key']}\n{it['image']}\n\n{it['facebook']}\n\n---\n\n{it['instagram']}")
+    elif a.cmd == "export":
+        export(dt.date.fromisoformat(a.first), a.days, Path(a.dest))
     else:
         post(a.dry_run, a.force)
 

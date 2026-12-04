@@ -361,11 +361,17 @@
 
   // ---------------------------------------------------------------- citations
   const splitAuthors = (s) => (s || "").split(/;\s*/).map((a) => a.trim()).filter(Boolean);
+  const PARTICLES = /^(al|el|abd|abdel|abu|ibn|bin|bint|de|del|da|di|van|von|le)$/i;
   const nameParts = (n) => {
+    const o = C?.nameForms?.[n]; if (o && o.family) return { family: o.family, given: o.given || "" };
     if (n.includes(",")) { const [f, g] = n.split(",").map((x) => x.trim()); return { family: f, given: g || "" }; }
-    const w = n.split(/\s+/); return { family: w.pop(), given: w.join(" ") };
+    const w = n.split(/\s+/); let family = w.pop();
+    while (w.length > 1 && PARTICLES.test(w[w.length - 1])) family = w.pop() + " " + family;   // "Al Zoubi", "Abd El-Latif"
+    return { family, given: w.join(" ") };
   };
-  const initials = (g) => g.split(/[\s-]+/).filter(Boolean).map((x) => x[0].toUpperCase() + ".").join(" ");
+  // initials of capitalised given names only ("Abd al-Sattār" -> "A."); hyphenated names keep the hyphen ("J.-P.")
+  const initials = (g) => g.split(/\s+/).filter((x) => /^\p{Lu}/u.test(x)).map((x) => x.split("-").filter(Boolean).map((s) => s[0].toUpperCase() + ".").join("-")).join(" ");
+  const endP = (s) => (/[.?!]$/.test(s) ? s : s + ".");
   const doiUrl = (p) => (p.doi ? `https://doi.org/${p.doi}` : p.url || "");
   const pagesClean = (p) => (p.pages || "").replace(/[–—]/g, "-");
 
@@ -373,19 +379,19 @@
     APA: (p) => {
       const a = splitAuthors(p.authors).map((n) => { if (isArabic(n)) return n; const { family, given } = nameParts(n); return `${family}, ${initials(given)}`.trim().replace(/,\s*$/, ""); });
       const au = a.length > 1 ? a.slice(0, -1).join(", ") + ", & " + a.at(-1) : a[0] || "";
-      return `${au} (${p.year || "n.d."}). ${p.title}. ${p.venue ? `${p.venue}` : ""}${p.pages ? `, ${p.pages}` : ""}.${doiUrl(p) ? " " + doiUrl(p) : ""}`;
+      return `${au} (${p.year || "n.d."}). ${endP(p.title)} ${p.venue ? `${p.venue}` : ""}${p.pages ? `, ${p.pages}` : ""}.${doiUrl(p) ? " " + doiUrl(p) : ""}`;
     },
     MLA: (p) => {
       const a = splitAuthors(p.authors);
       const first = a[0] ? (() => { const { family, given } = nameParts(a[0]); return isArabic(a[0]) ? a[0] : `${family}, ${given}`; })() : "";
       const au = a.length > 2 ? `${first}, et al.` : a.length === 2 ? `${first}, and ${a[1]}` : first;
-      return `${au}. “${p.title}.” ${p.venue ? `${p.venue}, ` : ""}${p.year || ""}${p.pages ? `, pp. ${p.pages}` : ""}.${doiUrl(p) ? " " + doiUrl(p).replace(/^https?:\/\//, "") + "." : ""}`;
+      return `${au}. “${endP(p.title)}” ${p.venue ? `${p.venue}, ` : ""}${p.year || ""}${p.pages ? `, pp. ${p.pages}` : ""}.${doiUrl(p) ? " " + doiUrl(p).replace(/^https?:\/\//, "") + "." : ""}`;
     },
     Chicago: (p) => {
       const a = splitAuthors(p.authors);
       const fmt = a.map((n, i) => (i === 0 && !isArabic(n) ? (() => { const { family, given } = nameParts(n); return `${family}, ${given}`; })() : n));
       const au = fmt.length > 1 ? fmt.slice(0, -1).join(", ") + ", and " + fmt.at(-1) : fmt[0] || "";
-      return `${au}. “${p.title}.” ${p.venue || ""} (${p.year || "n.d."})${p.pages ? `: ${p.pages}` : ""}.${doiUrl(p) ? " " + doiUrl(p) + "." : ""}`;
+      return `${au}. “${endP(p.title)}” ${p.venue || ""} (${p.year || "n.d."})${p.pages ? `: ${p.pages}` : ""}.${doiUrl(p) ? " " + doiUrl(p) + "." : ""}`;
     },
     BibTeX: (p) => {
       const first = nameParts(splitAuthors(p.authors)[0] || "anon").family.replace(/[^\p{L}]/gu, "").toLowerCase();
