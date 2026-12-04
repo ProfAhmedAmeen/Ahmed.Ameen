@@ -158,7 +158,7 @@
       ["academia", Lk.academia, (Lk.academia || "").replace(/^https?:\/\//, "").replace(/\/$/, "")],
       ["linkedin", Lk.linkedin, man.linkedin?.followers ? `${fmtN(man.linkedin.followers)} ${t("m_followers")}` : ""],
       ["youtube", Lk.youtube, "@AhmadAmeenDr"],
-      ["facebook", Lk.facebook, (Lk.facebook || "").replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")],
+      ["facebook", Lk.facebook, "Prof. Ahmed Ameen · Research Page"],
       ["instagram", Lk.instagram, (Lk.instagram || "").replace(/^https?:\/\/(www\.)?instagram\.com\//, "@").replace(/\/$/, "")]
     ].filter(([k, href]) => href || !["facebook", "instagram"].includes(k));
     $("#profiles").innerHTML = rows.map(([k, href, meta]) => {
