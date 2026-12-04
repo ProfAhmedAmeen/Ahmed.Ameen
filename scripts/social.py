@@ -123,7 +123,9 @@ def slug(p: dict) -> str:
 def scopus_works() -> list[dict]:
     data = json.loads(CURATED.read_text(encoding="utf-8"))
     works = [p for p in data["publications"] if p.get("scopus") and p.get("why") and p.get("doi")]
-    works.sort(key=lambda p: (-(p.get("year") or 0), p["title"]))
+    # single-author works open the rotation, then the rest; newest first within each group
+    works.sort(key=lambda p: (len([a for a in p["authors"].split(";") if a.strip()]) > 1,
+                              -(p.get("year") or 0), p["title"]))
     return works
 
 
