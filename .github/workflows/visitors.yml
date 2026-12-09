@@ -1,0 +1,39 @@
+name: Update visitor counter
+
+# Refreshes data/visitors.json (visits, countries, institutions) from GoatCounter every 6 hours.
+# Secret: GOATCOUNTER_TOKEN (GoatCounter API key with "Read statistics"). Until it is added, this does nothing.
+on:
+  schedule:
+    - cron: "40 */6 * * *"      # every 6 hours
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visitors
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Read GoatCounter statistics
+        env:
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+          GOATCOUNTER_CODE: ${{ vars.GOATCOUNTER_CODE }}
+        run: python scripts/visitors.py
+      - name: Commit
+        run: |
+          [ -f data/visitors.json ] || exit 0
+          git add data/visitors.json
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          git config user.name  "visitors-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update visitor counter"
+          git pull --rebase -q && git push
