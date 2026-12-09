@@ -70,6 +70,7 @@
         <span class="brand__name" data-i18n="name">Ahmed Ameen</span>
       </a>
       <div class="nav__links" id="navLinks">
+        <a href="#finder" class="nav__hook" data-i18n="nav_finder">Cite Finder</a>
         <a href="#about" data-i18n="nav_about">About</a>
         <a href="#impact" data-i18n="nav_metrics">Impact</a>
         <a href="#themes" data-i18n="nav_themes">Research Themes</a>
@@ -102,8 +103,8 @@
         <p class="hero__role" data-i18n="role">Department of History and Islamic Civilization, College of Arts, Humanities and Social Sciences, University of Sharjah, UAE</p>
         <p class="hero__lead" data-i18n="subtitle">Research profile focused on Islamic/Ottoman architecture, epigraphy (inscriptions), waqf &amp; educational institutions, and heritage science (manuscript conservation).</p>
         <div class="hero__cta">
-          <a class="btn btn--primary" href="#publications" data-i18n="nav_pubs">Publications</a>
-          <a class="btn" href="#why" data-i18n="nav_why">Why Cite</a>
+          <a class="btn btn--primary btn--hook" href="#finder" data-i18n="cf_cta">Find what to cite in your paper</a>
+          <a class="btn" href="#publications" data-i18n="nav_pubs">Publications</a>
         </div>
         <div class="hero__ids" id="heroIds"></div>
       </div>
@@ -146,6 +147,52 @@
   </header>
 
   <main>
+    <section class="section section--tint finder" id="finder" aria-labelledby="cfTitleH">
+      <div class="wrap">
+        <div class="finder__head">
+          <p class="kicker" data-i18n="cf_kicker">For researchers · free tool</p>
+          <h2 class="h2" id="cfTitleH" data-i18n="cf_title">Writing a paper? Find what to cite, and exactly where</h2>
+          <p class="lead" data-i18n="cf_lead"></p>
+          <ol class="finder__steps" aria-hidden="true">
+            <li><span>1</span><b data-i18n="cf_step1">Your topic</b></li>
+            <li><span>2</span><b data-i18n="cf_step2">Your draft</b></li>
+            <li><span>3</span><b data-i18n="cf_step3">Cite with confidence</b></li>
+          </ol>
+        </div>
+
+        <form class="card finder__form" id="cfForm" novalidate>
+          <label class="cf-field"><span data-i18n="cf_l_title">Working title</span>
+            <input id="cfTitle" type="text" dir="auto" autocomplete="off" maxlength="400" /></label>
+          <label class="cf-field"><span data-i18n="cf_l_abs">Topic or abstract</span>
+            <textarea id="cfAbs" rows="5" dir="auto"></textarea></label>
+          <label class="cf-field"><span data-i18n="cf_l_kw">Keywords (optional)</span>
+            <input id="cfKw" type="text" dir="auto" autocomplete="off" maxlength="300" /></label>
+          <p class="cf-msg" id="cfMsg" role="alert" hidden></p>
+          <div class="finder__actions">
+            <button class="btn btn--primary" type="submit" data-i18n="cf_go">Suggest studies to cite</button>
+            <button class="btn" type="button" id="cfExample" data-i18n="cf_example">Try an example</button>
+            <button class="linkbtn" type="button" id="cfSkip" data-i18n="cf_skip">Already have a full draft? Go straight to step 2</button>
+          </div>
+          <p class="finder__privacy small"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5Zm-3 8V7a3 3 0 1 1 6 0v3H9Z"/></svg><span data-i18n="cf_privacy"></span></p>
+        </form>
+
+        <div id="cfResults" class="cf-results" aria-live="polite"></div>
+
+        <div class="card finder__draft" id="cfDraftBox" hidden>
+          <h3 data-i18n="cf_d_title">Step 2 · Paste your complete draft</h3>
+          <p class="muted" data-i18n="cf_d_lead"></p>
+          <textarea id="cfDraft" rows="12" dir="auto"></textarea>
+          <p class="cf-msg" id="cfDMsg" role="alert" hidden></p>
+          <div class="finder__actions">
+            <button class="btn btn--primary" type="button" id="cfAnalyse" data-i18n="cf_analyse">Show me where to cite</button>
+            <label class="btn"><input type="file" id="cfFile" accept=".docx,.txt,.md,text/plain" hidden /><span data-i18n="cf_upload">Upload .docx / .txt</span></label>
+          </div>
+        </div>
+
+        <div id="cfDraftResults" class="cf-results" aria-live="polite"></div>
+      </div>
+    </section>
+
     <section class="section" id="about">
       <div class="wrap about">
         <div>
@@ -279,5 +326,6 @@
 
   <noscript><p class="wrap">This page needs JavaScript to list publications. Profiles: <a href="https://orcid.org/0000-0002-1898-2781">ORCID</a> · <a href="https://scholar.google.com/citations?user=X2QH7VoAAAAJ">Google Scholar</a> · <a href="https://www.scopus.com/authid/detail.uri?authorId=57217019960">Scopus</a></p></noscript>
   <script src="assets/app.js" defer></script>
+  <script src="assets/finder.js" defer></script>
 </body>
 </html>

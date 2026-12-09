@@ -1,0 +1,970 @@
+{
+ "_readme": "Citation Finder data: extra keywords (EN/AR) and citable statements per work. Matched to curated.json by DOI, else by title. s = section: bg (introduction/literature review), method, disc (discussion).",
+ "works": [
+  {
+   "doi": "10.32350/jitc.162.02",
+   "title": "Certificates of Audition (Samāʿāt) in Islamic Manuscripts: Documentary Practices, Transmission Networks, and Historiographical Value",
+   "kw": "audition certificates ijaza hadith transmission scholars networks colophon",
+   "kw_ar": "سماعات السماع إجازات الإجازة المخطوطات نقل النصوص شبكات العلماء الحديث قيود المخطوطات",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Audition certificates (samāʿāt) recorded in manuscripts are a primary documentary source for how texts were read, heard and transmitted",
+     "ar": "تُعدّ السماعات المقيدة على المخطوطات مصدرًا وثائقيًا أوليًا لمعرفة كيفية قراءة النصوص وسماعها ونقلها"
+    },
+    {
+     "s": "method",
+     "en": "Samāʿāt can be used systematically to reconstruct networks of teachers, students and places of learning",
+     "ar": "يمكن توظيف السماعات منهجيًا لإعادة بناء شبكات الشيوخ والطلاب وأماكن التعليم"
+    },
+    {
+     "s": "disc",
+     "en": "Manuscript notes such as samāʿāt reveal scholarly activity that narrative chronicles often omit",
+     "ar": "تكشف قيود المخطوطات كالسماعات عن نشاط علمي كثيرًا ما تغفله كتب الحوليات"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/ejars.2026.511057",
+   "title": "Do the Planfication Characteristics Help in Decoding the Patronage and Chronology of the Zincirli Mosque in Greek Serres?",
+   "kw": "Serres Siroz Zincirli mosque plan layout typology dating patron Macedonia",
+   "kw_ar": "سيرس سرز جامع زنجيرلي تخطيط المسقط الأفقي التأريخ المنشئ مقدونيا",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The Zincirli Mosque in Serres is a key Ottoman monument in northern Greece whose patronage and date have been debated",
+     "ar": "يُعدّ جامع زنجيرلي في سيرس من أهم المعالم العثمانية في شمال اليونان، وقد اختُلف في منشئه وتاريخه"
+    },
+    {
+     "s": "method",
+     "en": "The planning characteristics of a mosque can be used as evidence to decode its patronage and chronology",
+     "ar": "يمكن الاستدلال بخصائص تخطيط المسجد على هوية منشئه وتاريخ إنشائه"
+    },
+    {
+     "s": "disc",
+     "en": "Plan typology offers a dating criterion for Ottoman mosques when inscriptions or documents are missing",
+     "ar": "يوفر طراز التخطيط معيارًا لتأريخ المساجد العثمانية عند غياب النقوش أو الوثائق"
+    }
+   ]
+  },
+  {
+   "doi": "10.1109/ic_aset69920.2026.11502384",
+   "title": "Service Robotics for Automated Tourist Assistance in Smart Destinations",
+   "kw": "service robots robotics artificial intelligence smart tourism destination visitor assistance automation",
+   "kw_ar": "الروبوتات الخدمية الذكاء الاصطناعي السياحة الذكية الوجهات السياحية مساعدة السائحين الأتمتة",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Service robotics is increasingly used to automate tourist assistance in smart destinations",
+     "ar": "تُستخدم الروبوتات الخدمية بصورة متزايدة لأتمتة مساعدة السائحين في الوجهات السياحية الذكية"
+    },
+    {
+     "s": "disc",
+     "en": "Automated assistance can support visitors at heritage and tourism sites within smart-destination strategies",
+     "ar": "يمكن للمساعدة المؤتمتة أن تدعم الزوار في المواقع التراثية والسياحية ضمن استراتيجيات الوجهات الذكية"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/jguaa2.2025.318368.1215",
+   "title": "Architectural Styles of the Hanging Mosques in Ottoman-Era Alexandria: An Interdisciplinary Analysis",
+   "kw": "hanging mosque elevated mosque Alexandria Ottoman style facade shops",
+   "kw_ar": "المساجد المعلقة الجامع المعلق الإسكندرية العصر العثماني الطرز المعمارية الواجهات الحوانيت",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Ottoman-era Alexandria developed a distinctive type of 'hanging' (elevated) mosque",
+     "ar": "شهدت الإسكندرية في العصر العثماني نمطًا مميزًا من المساجد المعلقة"
+    },
+    {
+     "s": "method",
+     "en": "An interdisciplinary analysis combining architecture, history and urban context clarifies the styles of these mosques",
+     "ar": "يوضح التحليل متعدد التخصصات، الذي يجمع بين العمارة والتاريخ والسياق العمراني، طرز هذه المساجد"
+    },
+    {
+     "s": "disc",
+     "en": "The hanging mosques of Alexandria illustrate how Ottoman provincial architecture adapted to local urban conditions",
+     "ar": "تُبرز المساجد المعلقة بالإسكندرية تكيّف العمارة العثمانية الإقليمية مع الظروف العمرانية المحلية"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/jguaa2.2026.345733.1245",
+   "title": "An Archaeological and Documentary Study of the Franciscan Sisters' School of the Immaculate Conception in Al-Sabtīyya, Cairo",
+   "kw": "Franciscan school convent missionary Sabtiyya Bulaq Cairo nineteenth century documents archive",
+   "kw_ar": "مدرسة الراهبات الفرنسيسكان الإرساليات السبتية بولاق القاهرة القرن التاسع عشر الوثائق الأرشيف",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Missionary school buildings in Cairo are part of the city's modern architectural heritage",
+     "ar": "تمثل مباني مدارس الإرساليات في القاهرة جزءًا من التراث المعماري الحديث للمدينة"
+    },
+    {
+     "s": "method",
+     "en": "Combining field documentation with archival records allows a historic school building to be dated and interpreted",
+     "ar": "يتيح الجمع بين التوثيق الميداني والسجلات الأرشيفية تأريخ مبنى مدرسي تاريخي وتفسيره"
+    }
+   ]
+  },
+  {
+   "doi": "10.32350/jitc.161.03",
+   "title": "The Book ʿUyūn Al-Tawārīkh (Choice Accounts of History) by Ibn Al-Sābīʾ: Valuable Insights into the Early Seljuq Period",
+   "kw": "Seljuq Seljuk Buyid Abbasid Baghdad historiography chronicle Hilal al-Sabi Ghars al-Nima",
+   "kw_ar": "السلاجقة البويهيون العباسيون بغداد التاريخ المؤرخون الحوليات هلال الصابئ غرس النعمة",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Ibn al-Sābīʾ's ʿUyūn al-Tawārīkh is a valuable source for the early Seljuq period",
+     "ar": "يُعدّ كتاب عيون التواريخ لابن الصابئ مصدرًا قيّمًا لتاريخ العصر السلجوقي المبكر"
+    },
+    {
+     "s": "disc",
+     "en": "Lesser-known chronicles supply details on the early Seljuq period that the major histories omit",
+     "ar": "تقدم الحوليات الأقل شهرة تفاصيل عن العصر السلجوقي المبكر تغفلها المصادر التاريخية الكبرى"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/shedet.2025.398380.1309",
+   "title": "Architectural and Cultural Significance of the Al-Bidyah Mosque: An Exploration of Islamic Heritage in the UAE",
+   "kw": "Al Bidyah Bidya Fujairah oldest mosque UAE Emirates Gulf mud stone domes",
+   "kw_ar": "مسجد البدية الفجيرة أقدم مسجد الإمارات الخليج العمارة الطينية القباب التراث الإسلامي",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The Al-Bidyah Mosque is a landmark of Islamic architectural heritage in the UAE",
+     "ar": "يُعدّ مسجد البدية معلمًا بارزًا من معالم التراث المعماري الإسلامي في دولة الإمارات"
+    },
+    {
+     "s": "method",
+     "en": "Architectural description combined with cultural context explains the significance of early Gulf mosques",
+     "ar": "يفسر الجمع بين الوصف المعماري والسياق الثقافي أهمية المساجد الخليجية المبكرة"
+    },
+    {
+     "s": "disc",
+     "en": "Small vernacular mosques in the Gulf preserve building traditions that shaped the region's Islamic heritage",
+     "ar": "تحفظ المساجد المحلية الصغيرة في الخليج تقاليد بنائية أسهمت في تشكيل التراث الإسلامي للمنطقة"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/jguaa2.2025.318362.1214",
+   "title": "Sites of the Independent Madrasas in Cairo from Salah Al-Din Reign to the Ayyubid Dynasty's End: An Inductive and Analytical Study",
+   "kw": "madrasa madrasas Ayyubid Saladin Cairo Fustat location topography urban Sunni revival",
+   "kw_ar": "المدارس المدارس المستقلة الأيوبيون صلاح الدين القاهرة الفسطاط المواقع الطبوغرافيا العمران",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Independent madrasas were founded across Cairo from the reign of Salah al-Din to the end of the Ayyubid dynasty",
+     "ar": "أُنشئت المدارس المستقلة في أنحاء القاهرة منذ عهد صلاح الدين حتى نهاية الدولة الأيوبية"
+    },
+    {
+     "s": "method",
+     "en": "An inductive analysis of madrasa sites reveals the logic behind their distribution in the city",
+     "ar": "يكشف التحليل الاستقرائي لمواقع المدارس عن منطق توزيعها في المدينة"
+    },
+    {
+     "s": "disc",
+     "en": "The siting of Ayyubid madrasas reflects the political and religious priorities of their founders",
+     "ar": "يعكس اختيار مواقع المدارس الأيوبية الأولويات السياسية والدينية لمنشئيها"
+    }
+   ]
+  },
+  {
+   "doi": "10.1002/cplu.202500433",
+   "title": "Multianalytical Study of Amuletic and Talismanic Islamic-African Paper Manuscripts in the Slovene Ethnographic Museum",
+   "kw": "amulet talisman magic paper ink pigment dye FTIR Raman XRF spectroscopy West Africa Slovenia museum conservation",
+   "kw_ar": "التمائم الطلاسم الحجب الورق الأحبار الأصباغ التحليل الطيفي غرب أفريقيا سلوفينيا المتحف الترميم علوم التراث",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Islamic–African amuletic and talismanic manuscripts are preserved in European museum collections",
+     "ar": "تحتفظ المتاحف الأوروبية بمخطوطات إسلامية أفريقية من التمائم والطلاسم"
+    },
+    {
+     "s": "method",
+     "en": "A multi-analytical workflow characterises the paper, inks and dyes of Islamic manuscripts",
+     "ar": "يتيح منهج التحليل المتعدد توصيف الورق والأحبار والأصباغ في المخطوطات الإسلامية"
+    },
+    {
+     "s": "disc",
+     "en": "Material analysis of amulets complements textual and calligraphic study and informs their conservation",
+     "ar": "يكمل التحليل المادي للتمائم دراستها النصية والخطية ويدعم ترميمها"
+    }
+   ]
+  },
+  {
+   "doi": "10.18860/jia.v8i4.27523",
+   "title": "The Visual Impact of Colors in Ottoman Inscriptions: A Case Study of the Sultan Bayezid II Mosque in Didymóteichon, Greece",
+   "kw": "colour color red polychrome visual perception Bayezid Didymoteicho Dimetoka Thrace calligraphy",
+   "kw_ar": "الألوان اللون الأحمر الأثر البصري الإدراك بايزيد الثاني ديموتيكا تراقيا الخط",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Colour was an integral part of how Ottoman inscriptions were designed and seen",
+     "ar": "كان اللون جزءًا أساسيًا من تصميم النقوش العثمانية وطريقة رؤيتها"
+    },
+    {
+     "s": "method",
+     "en": "The Sultan Bayezid II Mosque in Didymóteichon offers a case study for measuring the visual impact of coloured inscriptions",
+     "ar": "يقدم جامع السلطان بايزيد الثاني في ديموتيكا دراسة حالة لقياس الأثر البصري للنقوش الملونة"
+    },
+    {
+     "s": "disc",
+     "en": "Red and other colours increased the legibility and visual prominence of inscriptions",
+     "ar": "أسهم اللون الأحمر وغيره من الألوان في زيادة وضوح النقوش وبروزها البصري"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/shedet.2025.352617.1283",
+   "title": "Textual Embodiments of the Sacred: Analyzing the Qur’anic Inscriptions in Al-Aṣḥāb Mosque of Quanzhou-China",
+   "kw": "Quanzhou Zayton China Ashab mosque Qingjing Quran inscriptions sacred text Chinese Muslims",
+   "kw_ar": "تشوانتشو الصين مسجد الأصحاب النقوش القرآنية المسلمون الصينيون الآيات",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The Al-Aṣḥāb Mosque in Quanzhou preserves an important group of Arabic Qur'anic inscriptions",
+     "ar": "يحتفظ مسجد الأصحاب في تشوانتشو بمجموعة مهمة من النقوش القرآنية العربية"
+    },
+    {
+     "s": "method",
+     "en": "Analysing the selection and placement of Qur'anic verses shows how sacred text was embodied in mosque architecture",
+     "ar": "يبين تحليل اختيار الآيات القرآنية ومواضعها كيف جُسّد النص المقدس في عمارة المسجد"
+    },
+    {
+     "s": "disc",
+     "en": "Qur'anic inscriptions in China attest to the spread of Islamic epigraphic traditions far beyond the central Islamic lands",
+     "ar": "تشهد النقوش القرآنية في الصين على انتشار تقاليد الكتابة الإسلامية بعيدًا عن قلب العالم الإسلامي"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/shedet.2024.332846",
+   "title": "Iwān El-Ser at Al-Malik Al-Şāleḥ Najm Al-Dīn Ayyūb Complex in Cairo: Reconsidered Based on Its Foundation Inscription",
+   "kw": "Salih Najm al-Din Ayyub madrasa complex Cairo iwan foundation inscription Bayn al-Qasrayn",
+   "kw_ar": "الصالح نجم الدين أيوب مجموعة الصالح المدرسة الصالحية إيوان النقش التأسيسي بين القصرين القاهرة",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The complex of al-Ṣāliḥ Najm al-Dīn Ayyūb is a major Ayyubid foundation in Cairo",
+     "ar": "تُعدّ مجموعة الصالح نجم الدين أيوب من أهم المنشآت الأيوبية في القاهرة"
+    },
+    {
+     "s": "method",
+     "en": "Foundation inscriptions can be used to reconsider the function and identification of parts of a building",
+     "ar": "يمكن توظيف النقوش التأسيسية لإعادة النظر في وظيفة أجزاء المبنى وتحديدها"
+    },
+    {
+     "s": "disc",
+     "en": "A re-reading of the foundation inscription changes the interpretation of Iwān El-Ser",
+     "ar": "تغير إعادة قراءة النقش التأسيسي تفسير إيوان السر"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/shedet.2022.248913",
+   "title": "The Credibility of Religious Quotes on Islamic Numismatics Considering Its Actual Historical Context: The Case of Ṭarmashīrīn Khan",
+   "kw": "coins coinage numismatics Chagatai Tarmashirin Khan Mongols religious legends source criticism",
+   "kw_ar": "المسكوكات النقود العملة الجغتائية ترمشيرين خان المغول العبارات الدينية نقد المصادر",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Religious quotations on Islamic coins must be read in their actual historical context",
+     "ar": "يجب قراءة العبارات الدينية على المسكوكات الإسلامية في سياقها التاريخي الفعلي"
+    },
+    {
+     "s": "method",
+     "en": "Comparing coin legends with the historical record tests the credibility of numismatic evidence, as in the case of Ṭarmashīrīn Khan",
+     "ar": "تختبر مقارنة كتابات النقود بالروايات التاريخية مصداقية الدليل النقدي، كما في حالة ترمشيرين خان"
+    }
+   ]
+  },
+  {
+   "doi": "10.5944/etfiii.33.2020.24006",
+   "title": "A Historical and Numismatic study of the Dinars of the Sultan Maḥmūd b. Sabuktakīn at Nishapur",
+   "kw": "dinar dinars gold coins Ghaznavid Mahmud of Ghazni Nishapur Khurasan mint",
+   "kw_ar": "الدينار الدنانير الغزنويون محمود الغزنوي سبكتكين نيسابور خراسان دار الضرب",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The dinars of Sultan Maḥmūd b. Sabuktakīn minted at Nishapur are a key source for Ghaznavid history",
+     "ar": "تمثل دنانير السلطان محمود بن سبكتكين المضروبة في نيسابور مصدرًا مهمًا لتاريخ الغزنويين"
+    },
+    {
+     "s": "method",
+     "en": "Combining historical and numismatic analysis clarifies the political meaning of mint output",
+     "ar": "يوضح الجمع بين التحليل التاريخي والنقدي الدلالة السياسية لإصدارات دور الضرب"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/shedet.2020.32863.1021",
+   "title": "The Ottoman bedestens in Greece",
+   "kw": "bedesten bezistan covered market bazaar trade commercial Ottoman economy",
+   "kw_ar": "البدستان البدستانات الأسواق المسقوفة الأسواق التجارة العمارة التجارية الاقتصاد العثماني",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Ottoman bedestens (covered markets) in Greece have been surveyed as a distinct building type",
+     "ar": "دُرست البدستانات (الأسواق المسقوفة) العثمانية في اليونان بوصفها طرازًا معماريًا مستقلًا"
+    },
+    {
+     "s": "disc",
+     "en": "Bedestens reveal the economic role of Ottoman towns in the Greek lands",
+     "ar": "تكشف البدستانات عن الدور الاقتصادي للمدن العثمانية في الأراضي اليونانية"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/ejars.2020.98963",
+   "title": "The significance of the Qur’anic quotation ‘Mā shā’ Allāh’ on both Ottoman and Greek heritages in the Balkans",
+   "kw": "Masha Allah mashallah formula shared heritage Greek Christians Muslims Balkans apotropaic",
+   "kw_ar": "ما شاء الله العبارات الدعائية التراث المشترك اليونانيون المسيحيون المسلمون البلقان",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The Qur'anic phrase “Mā shā’ Allāh” appears in both Ottoman and Greek heritage in the Balkans",
+     "ar": "تظهر العبارة القرآنية «ما شاء الله» في التراثين العثماني واليوناني في البلقان"
+    },
+    {
+     "s": "disc",
+     "en": "Shared inscriptional formulas point to cultural exchange between Muslim and Christian communities",
+     "ar": "تشير العبارات الكتابية المشتركة إلى تبادل ثقافي بين المجتمعات المسلمة والمسيحية"
+    }
+   ]
+  },
+  {
+   "doi": "10.36816/shedet.006.06",
+   "title": "The Ottoman architecture in Greece then and now: Quantitative approach",
+   "kw": "statistics survival loss destruction demolition inventory number of monuments then and now",
+   "kw_ar": "الإحصاء الباقي المفقود الهدم الحصر أعداد الآثار العثمانية قديمًا وحديثًا",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Only a fraction of the Ottoman buildings that once stood in Greece survives today",
+     "ar": "لم يبق اليوم سوى جزء محدود من المباني العثمانية التي كانت قائمة في اليونان"
+    },
+    {
+     "s": "method",
+     "en": "A quantitative approach establishes a baseline for the survival of Ottoman architecture in Greece",
+     "ar": "يضع المنهج الكمي أساسًا لقياس ما بقي من العمارة العثمانية في اليونان"
+    }
+   ]
+  },
+  {
+   "doi": "10.18860/jia.v5i3.5365",
+   "title": "Patrons of Ottoman Mosques in Greece reconsidered in light of the Ierapetra Mosque of Crete",
+   "kw": "Ierapetra Crete patron founder mosque Ottoman Greece patronage",
+   "kw_ar": "إيرابيترا كريت منشئ المسجد المنشئون رعاية العمارة المساجد العثمانية اليونان",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The patrons of Ottoman mosques in Greece included sultans, officials and local notables",
+     "ar": "كان من بين منشئي المساجد العثمانية في اليونان سلاطين ومسؤولون ووجهاء محليون"
+    },
+    {
+     "s": "method",
+     "en": "The Ierapetra Mosque on Crete is a case study for reconsidering mosque patronage",
+     "ar": "يمثل جامع إيرابيترا في كريت دراسة حالة لإعادة النظر في منشئي المساجد"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Islamic Epigraphic Heritage of the Ottoman Balkans: The Case of Didymoteicho (Greece)",
+   "kw": "Didymoteicho Dimetoka Thrace Ottoman capital inscriptions corpus",
+   "kw_ar": "ديموتيكا تراقيا العاصمة العثمانية النقوش",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Didymoteicho preserves a rich Islamic epigraphic heritage from the early Ottoman Balkans",
+     "ar": "تحتفظ ديموتيكا بتراث كتابي إسلامي ثري من البلقان العثماني المبكر"
+    }
+   ]
+  },
+  {
+   "doi": "10.5281/zenodo.21247890",
+   "title": "The Compendium of the Histories of the Arabian Peninsula and Persia, 1622–1810 CE: A Landmark in Gulf",
+   "kw": "Gulf Arabian Peninsula Persia Iran Oman history manuscript chronicle 17th 18th century",
+   "kw_ar": "الخليج شبه الجزيرة العربية فارس إيران عمان تاريخ مخطوط القرن السابع عشر الثامن عشر",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The Compendium of the Histories of the Arabian Peninsula and Persia is a landmark source for Gulf history between 1622 and 1810",
+     "ar": "يُعدّ كتاب جامع تواريخ شبه الجزيرة العربية وفارس مصدرًا بارزًا لتاريخ الخليج بين عامي 1622 و1810"
+    }
+   ]
+  },
+  {
+   "doi": "10.5281/zenodo.122.12658",
+   "title": "Legislating responsibility: evaluating the impact of tourism law on ethical practices and environmental stewardship in global destinations",
+   "kw": "tourism legislation law ethics sustainability environment responsible tourism",
+   "kw_ar": "التشريعات السياحية القانون الأخلاقيات الاستدامة البيئة السياحة المسؤولة",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Tourism law shapes ethical practice and environmental stewardship in tourist destinations",
+     "ar": "تؤثر التشريعات السياحية في الممارسات الأخلاقية والحفاظ على البيئة في الوجهات السياحية"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Voices in Stone: The Architectural and Epigraphic Legacy of Ottoman Greece",
+   "kw": "Ottoman Greece synthesis architecture inscriptions legacy",
+   "kw_ar": "اليونان العثمانية العمارة النقوش الإرث",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The architectural and epigraphic legacy of Ottoman Greece has been synthesised in recent scholarship",
+     "ar": "قُدّمت في الدراسات الحديثة قراءة جامعة للإرث المعماري والكتابي لليونان العثمانية"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/ince.2026.448237.1037",
+   "title": "The Ilkhanid Mints: An introduction to study of the urban transformation in Iranian cities in the era of Ilkhanid Mongols (656-757 AH / 1258-1355 AD)",
+   "kw": "Ilkhanid Mongols mints coins cities Iran urban change Tabriz Sultaniyya",
+   "kw_ar": "الإيلخانيون المغول دور الضرب المسكوكات المدن الإيرانية التحول العمراني تبريز السلطانية",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Ilkhanid mint names document urban transformation in Iranian cities under Mongol rule",
+     "ar": "توثق أسماء دور الضرب الإيلخانية التحول العمراني في المدن الإيرانية تحت الحكم المغولي"
+    },
+    {
+     "s": "method",
+     "en": "Mint records can be used as an index of the growth and decline of cities",
+     "ar": "يمكن استخدام سجلات دور الضرب مؤشرًا على نمو المدن وتراجعها"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/jarch.2024.333288",
+   "title": "Collective Waqf and its role in sponsoring the Ottoman Mosques and Medreses in Greece, late 13th/19th and beginning 14th/20th centuries: civilized and archival study",
+   "kw": "collective waqf endowment funding mosques medreses nineteenth century archives Greece",
+   "kw_ar": "الوقف الجماعي الأوقاف تمويل المساجد المدارس القرن التاسع عشر الأرشيف اليونان",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Collective waqf funded Ottoman mosques and medreses in Greece in the late nineteenth and early twentieth centuries",
+     "ar": "موّل الوقف الجماعي المساجد والمدارس العثمانية في اليونان في أواخر القرن التاسع عشر وأوائل القرن العشرين"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/jatmust.2023.284702",
+   "title": "Evliyâ Çelebi and his work “Seyahatname”: a reading in his methodology of documenting the heritage of Athens and its buildings (in Arabic)",
+   "kw": "Evliya Celebi Seyahatname travel account Athens Acropolis Ottoman Athens documentation",
+   "kw_ar": "أوليا جلبي سياحتنامه الرحالة أثينا الأكروبول أثينا العثمانية",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Evliyâ Çelebi's Seyahatname documents the heritage and buildings of Ottoman Athens",
+     "ar": "يوثق كتاب سياحتنامه لأوليا جلبي تراث أثينا العثمانية ومبانيها"
+    },
+    {
+     "s": "method",
+     "en": "Evliyâ Çelebi's method of description must be assessed before his account is used as archaeological evidence",
+     "ar": "ينبغي تقييم منهج أوليا جلبي في الوصف قبل استخدام روايته دليلًا أثريًا"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/jatmust.2022.253381",
+   "title": "The origin of the Twin-Basilica Church and its functional context (in Arabic)",
+   "kw": "twin basilica double church early Christian liturgy function origin",
+   "kw_ar": "الكنيسة المزدوجة البازيليكا التوأم العمارة المسيحية المبكرة الطقوس الوظيفة",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The twin-basilica church type has a specific origin and functional context",
+     "ar": "لطراز الكنيسة البازيليكية المزدوجة أصل محدد وسياق وظيفي خاص"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/mjaf.2020.25255.1534",
+   "title": "Ottoman Waqf–Medreses in Greece: Archival & architectural study",
+   "kw": "medrese madrasa waqfiyya endowment deed Athens Mytilene Lesbos foundation inscription archives",
+   "kw_ar": "المدارس الوقفية الوقفيات حجة الوقف أثينا ميتيليني لسبوس النقش التأسيسي الأرشيف",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Ottoman waqf-medreses in Greece can be studied through both archival documents and their surviving architecture",
+     "ar": "يمكن دراسة المدارس الوقفية العثمانية في اليونان من خلال الوثائق الأرشيفية والعمارة الباقية معًا"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Towards a corpus of the inscriptions of Ottoman buildings in Greece",
+   "kw": "corpus catalogue inscriptions Ottoman buildings Greece epigraphic database",
+   "kw_ar": "مدونة حصر النقوش المباني العثمانية اليونان قاعدة بيانات كتابية",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "A corpus of the inscriptions of Ottoman buildings in Greece has been initiated",
+     "ar": "بدأ العمل على إعداد مدونة لنقوش المباني العثمانية في اليونان"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/abidus.2019.223391",
+   "title": "Mamlūk Ranks: Motives of usage and their visual impact",
+   "kw": "Mamluk titles ranks blazons protocol visual display inscriptions Cairo",
+   "kw_ar": "المماليك الألقاب الرتب الرنوك البروتوكول العرض البصري النقوش القاهرة",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Mamlūk ranks and titles in inscriptions served deliberate motives and had a visual impact",
+     "ar": "استُخدمت الرتب والألقاب المملوكية في النقوش لدوافع مقصودة وكان لها أثر بصري"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/abgad.2019.140483",
+   "title": "Bilingual and trilingual inscriptions of the Ottoman buildings in Greece: a search for the history of late Ottoman period",
+   "kw": "bilingual trilingual multilingual inscriptions Greek Ottoman Turkish late Ottoman",
+   "kw_ar": "النقوش ثنائية اللغة ثلاثية اللغة متعددة اللغات اليونانية التركية العثمانية أواخر العصر العثماني",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Bilingual and trilingual inscriptions on Ottoman buildings in Greece shed light on the late Ottoman period",
+     "ar": "تلقي النقوش ثنائية وثلاثية اللغة على المباني العثمانية في اليونان الضوء على أواخر العصر العثماني"
+    }
+   ]
+  },
+  {
+   "doi": "10.2143/turc.47.0.3164942",
+   "title": "The Küçük Cami of Athens: Some considerations in the light of the Travelers' works",
+   "kw": "Kucuk Cami small mosque Athens travellers accounts",
+   "kw_ar": "الجامع الصغير أثينا كتب الرحالة",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Travellers' accounts help reconstruct the Küçük Cami of Athens",
+     "ar": "تساعد روايات الرحالة على إعادة تصور الجامع الصغير في أثينا"
+    }
+   ]
+  },
+  {
+   "doi": "10.36816/shedet.003.07",
+   "title": "Characteristics of the Ottoman Traditional Houses in the Libyan Old City of Ghadames: Case Study of Da Babanei House",
+   "kw": "Ghadames Libya traditional house vernacular Ottoman domestic architecture",
+   "kw_ar": "غدامس ليبيا البيت التقليدي العمارة المحلية العمارة السكنية العثمانية",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The traditional houses of Ghadames preserve Ottoman-period domestic architecture",
+     "ar": "تحفظ البيوت التقليدية في غدامس العمارة السكنية في العصر العثماني"
+    }
+   ]
+  },
+  {
+   "doi": "10.36816/shedet.001.02",
+   "title": "The Mehmet Khalil Agha Mosque in the Greek city of Drama",
+   "kw": "Drama Macedonia Mehmet Khalil Agha mosque wall paintings",
+   "kw_ar": "دراما مقدونيا جامع محمد خليل آغا الرسوم الجدارية",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The Mehmet Khalil Agha Mosque in Drama documents Ottoman mosque architecture in eastern Macedonia",
+     "ar": "يوثق جامع محمد خليل آغا في دراما عمارة المساجد العثمانية في شرق مقدونيا"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/jguaa.2013.2994",
+   "title": "Dekhaila's Dry-Deck: an archaeological and conservational study",
+   "kw": "dry dock Dekhaila Alexandria industrial heritage conservation",
+   "kw_ar": "الحوض الجاف الدخيلة الإسكندرية التراث الصناعي الترميم الصيانة",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Dekhaila's dry dock has been studied archaeologically and from a conservation perspective",
+     "ar": "دُرس الحوض الجاف بالدخيلة دراسة أثرية وترميمية"
+    }
+   ]
+  },
+  {
+   "doi": "10.1163/22138609-90000008",
+   "title": "The Inscriptions of the Damascene Ottoman Residences",
+   "kw": "Damascus houses residences Ottoman domestic inscriptions poetry",
+   "kw_ar": "دمشق البيوت الدمشقية العمارة السكنية النقوش الشعرية العصر العثماني",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Inscriptions are a distinctive feature of Ottoman residential architecture in Damascus",
+     "ar": "تمثل النقوش سمة مميزة للعمارة السكنية العثمانية في دمشق"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Islamic Architecture in Greece: Mosques",
+   "kw": "mosques Greece catalogue inventory Islamic antiquities",
+   "kw_ar": "المساجد اليونان فهرس حصر الآثار الإسلامية",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The mosque heritage of Greece, a country with roughly 300 Islamic antiquities, has been catalogued",
+     "ar": "جرى حصر التراث المسجدي في اليونان، وهي بلد يضم نحو 300 أثر إسلامي"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "As'ad Pasha al-Azm Palace: The Visual History of Ottoman Damascus",
+   "kw": "Asad Pasha al-Azm palace Damascus visual history Ottoman Damascus",
+   "kw_ar": "قصر أسعد باشا العظم دمشق التاريخ البصري دمشق العثمانية",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "As'ad Pasha al-Azm Palace offers a visual history of Ottoman Damascus",
+     "ar": "يقدم قصر أسعد باشا العظم تاريخًا بصريًا لدمشق العثمانية"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Islamic Art in China",
+   "kw": "Islamic art China Chinese mosques translation",
+   "kw_ar": "الفن الإسلامي في الصين المساجد الصينية ترجمة",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Islamic art in China is available to Arabic readers in translation",
+     "ar": "يتاح موضوع الفن الإسلامي في الصين للقارئ العربي مترجمًا"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "The Ottoman Athens as Evliya Çelebi saw (in Arabic)",
+   "kw": "Athens Evliya Celebi Ottoman Athens",
+   "kw_ar": "أثينا أوليا جلبي أثينا العثمانية",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Ottoman Athens can be reconstructed through Evliya Çelebi's description",
+     "ar": "يمكن إعادة تصور أثينا العثمانية من خلال وصف أوليا جلبي"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Modern Greek Language for Arabs (in Arabic)",
+   "kw": "modern Greek language learning Arabs textbook",
+   "kw_ar": "اللغة اليونانية الحديثة تعليم العرب",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "A textbook of Modern Greek has been prepared for Arabic speakers",
+     "ar": "أُعدّ كتاب لتعليم اللغة اليونانية الحديثة للناطقين بالعربية"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Early Christian Architecture (in Arabic)",
+   "kw": "early Christian architecture Coptic churches basilica",
+   "kw_ar": "العمارة المسيحية المبكرة الكنائس القبطية البازيليكا",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Early Christian architecture is introduced to Arabic readers in a dedicated study",
+     "ar": "تُقدَّم العمارة المسيحية المبكرة للقارئ العربي في دراسة مستقلة"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Al-Sinnari House",
+   "kw": "Sinnari house Cairo Sayyida Zaynab Ottoman house French expedition",
+   "kw_ar": "بيت السناري القاهرة السيدة زينب البيت العثماني الحملة الفرنسية",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Al-Sinnari House is a well-documented Ottoman house in Cairo",
+     "ar": "يُعدّ بيت السناري من البيوت العثمانية الموثقة في القاهرة"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Byzantine Influences on the Ottoman Architecture of Greece: The case of the Mosques at Nafpaktos",
+   "kw": "Byzantine influence Nafpaktos Lepanto mosques Ottoman Greece",
+   "kw_ar": "التأثيرات البيزنطية نافباكتوس ليبانتو المساجد العثمانية اليونان",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The mosques of Nafpaktos show Byzantine influences on Ottoman architecture in Greece",
+     "ar": "تكشف مساجد نافباكتوس عن تأثيرات بيزنطية في العمارة العثمانية باليونان"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Ottoman use of the existing public buildings in former Byzantine towns: Greece as case study",
+   "kw": "reuse conversion churches into mosques Byzantine towns public buildings",
+   "kw_ar": "إعادة الاستخدام تحويل الكنائس إلى مساجد المدن البيزنطية المباني العامة",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The Ottomans reused existing public buildings in former Byzantine towns in Greece",
+     "ar": "أعاد العثمانيون استخدام المباني العامة القائمة في المدن البيزنطية السابقة في اليونان"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Islamic Art and Other Arts: The Reaction between Understanding and Practice",
+   "kw": "Islamic art theory practice arts relationship",
+   "kw_ar": "الفن الإسلامي النظرية والتطبيق علاقة الفنون",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The relationship between Islamic art and other arts can be read between understanding and practice",
+     "ar": "يمكن قراءة العلاقة بين الفن الإسلامي والفنون الأخرى بين الفهم والممارسة"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Έρευνα και ανασκαφές στο επάνω κάστρο Άνδρου [Search and excavation at the Epano Kastro, Andros]",
+   "kw": "Andros castle Epano Kastro excavation Cyclades medieval",
+   "kw_ar": "أندروس القلعة حفائر جزر السيكلاديز العصور الوسطى",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Excavations at the Epano Kastro of Andros have documented its medieval phases",
+     "ar": "وثقت الحفائر في القلعة العليا بأندروس مراحلها في العصور الوسطى"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Travelers' Works as an Important Source in Studying Archaeology in Light of the ‘Hadji ‘Ali Mosque’ of Athens",
+   "kw": "Hadji Ali mosque Athens travellers source archaeology",
+   "kw_ar": "جامع حاجي علي أثينا الرحالة مصدر الآثار",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Travellers' works are an important source for studying lost Ottoman monuments such as the Hadji ʿAli Mosque of Athens",
+     "ar": "تُعدّ كتب الرحالة مصدرًا مهمًا لدراسة المعالم العثمانية المفقودة مثل جامع حاجي علي في أثينا"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Moving the monuments as an untraditional method for its touristic investment and development: Case study Al-Zahir Baybars Mosque at Cairo",
+   "kw": "relocation moving monuments tourism investment Baybars mosque Cairo",
+   "kw_ar": "نقل الآثار الاستثمار السياحي جامع الظاهر بيبرس القاهرة",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Relocating monuments has been proposed as an unconventional way of developing them for tourism",
+     "ar": "طُرح نقل الآثار وسيلةً غير تقليدية لتنميتها واستثمارها سياحيًا"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Interpretation of the concept of the universality as a characteristic feature of Islamic civilization: the case of the minarets",
+   "kw": "minaret minarets universality Islamic civilization",
+   "kw_ar": "المئذنة المآذن العالمية الحضارة الإسلامية",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Minarets express the universality of Islamic civilization",
+     "ar": "تعبّر المآذن عن عالمية الحضارة الإسلامية"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "The meaning of the Arabic dedicatory inscriptions of the Ottoman monuments of Greece",
+   "kw": "dedicatory inscriptions Arabic Ottoman monuments Greece meaning",
+   "kw_ar": "النقوش الإنشائية العربية الآثار العثمانية اليونان الدلالة",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Arabic dedicatory inscriptions on Ottoman monuments in Greece carry specific meanings",
+     "ar": "تحمل النقوش الإنشائية العربية على الآثار العثمانية في اليونان دلالات محددة"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Midilli Kalesi Kitabeleri",
+   "kw": "Mytilene Lesbos castle inscriptions Ottoman Turkish",
+   "kw_ar": "ميتيليني لسبوس القلعة النقوش التركية العثمانية",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The castle of Mytilene on Lesbos preserves Ottoman inscriptions",
+     "ar": "تحتفظ قلعة ميتيليني في لسبوس بنقوش عثمانية"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Les Inscriptions de la Kastro de Lesbos",
+   "kw": "Lesbos castle inscriptions French",
+   "kw_ar": "لسبوس القلعة النقوش",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The inscriptions of the castle of Lesbos have been published",
+     "ar": "نُشرت نقوش قلعة لسبوس"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Barbaros Hayreddin Paşa’nin Babasi Emir Yakub’a Ait Yeni Bulunan Bir Kitabe (French version: Nouvelle Inscription Découverte Sur Émir Yakub)",
+   "kw": "Barbarossa Hayreddin Emir Yakub new inscription Lesbos",
+   "kw_ar": "خير الدين بربروس الأمير يعقوب نقش جديد لسبوس",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "A newly discovered inscription concerns Emir Yakub, father of Barbaros Hayreddin Pasha",
+     "ar": "يتعلق نقش مكتشف حديثًا بالأمير يعقوب والد خير الدين بربروس باشا"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Damascene houses",
+   "kw": "Damascus houses domestic architecture",
+   "kw_ar": "البيوت الدمشقية العمارة السكنية",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Damascene houses form a distinctive tradition of domestic architecture",
+     "ar": "تمثل البيوت الدمشقية تقليدًا مميزًا في العمارة السكنية"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Structures of Mehmed ‘Ali Pasha in Kavala (Greece): Egyptian Waqfs on European Lands",
+   "kw": "Muhammad Ali Pasha Kavala imaret waqf Egypt Greece",
+   "kw_ar": "محمد علي باشا قولة الإمارة العمارة الوقف مصر اليونان",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The structures of Mehmed ʿAli Pasha in Kavala are Egyptian waqfs on European soil",
+     "ar": "تمثل منشآت محمد علي باشا في قولة أوقافًا مصرية على أرض أوروبية"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "Exchanged influences between Islamic and Byzantine archaeology (in Greek)",
+   "kw": "Islamic Byzantine influences exchange",
+   "kw_ar": "التأثيرات المتبادلة الإسلامية البيزنطية",
+   "claims": []
+  },
+  {
+   "doi": "",
+   "title": "The evolution of Islamic architecture from its appearance in the Arab world until its spread in Europe (in Greek)",
+   "kw": "evolution Islamic architecture Europe",
+   "kw_ar": "تطور العمارة الإسلامية أوروبا",
+   "claims": []
+  },
+  {
+   "doi": "",
+   "title": "The first examples of Islamic architecture in Europe (in Greek)",
+   "kw": "first Islamic architecture Europe",
+   "kw_ar": "أولى نماذج العمارة الإسلامية في أوروبا",
+   "claims": []
+  },
+  {
+   "doi": "",
+   "title": "Ottoman architecture of Greece: part 1 (in Greek)",
+   "kw": "Ottoman architecture Greece",
+   "kw_ar": "العمارة العثمانية في اليونان",
+   "claims": []
+  },
+  {
+   "doi": "",
+   "title": "Ottoman architecture of Greece: part 2 (in Greek)",
+   "kw": "Ottoman architecture Greece",
+   "kw_ar": "العمارة العثمانية في اليونان",
+   "claims": []
+  },
+  {
+   "doi": "10.21608/jihtha.2021.226036",
+   "title": "أثر العامل الدينى على عمارة الكنائس في مصر من القرن الرابع إلي القرن العاشر الميلادى",
+   "kw": "churches Egypt Coptic liturgy religious factor monasteries 4th 10th century",
+   "kw_ar": "الكنائس مصر القبطية الطقوس العامل الديني الأديرة",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Religious and liturgical requirements shaped church architecture in Egypt from the fourth to the tenth century",
+     "ar": "أثّرت المتطلبات الدينية والطقسية في عمارة الكنائس في مصر من القرن الرابع إلى القرن العاشر الميلادي"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/abidus.2021.230715",
+   "title": "النقوش الإسلامية وأطر دراستها",
+   "kw": "Islamic epigraphy methodology dating classification reading inscriptions",
+   "kw_ar": "النقوش الإسلامية علم النقوش المنهج التأريخ التصنيف قراءة النقوش",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Islamic epigraphy has developed its own frameworks for classifying, dating and reading inscriptions",
+     "ar": "طوّر علم النقوش الإسلامية أطرًا خاصة لتصنيف النقوش وتأريخها وقراءتها"
+    },
+    {
+     "s": "method",
+     "en": "Established frameworks for reading and dating Islamic inscriptions guide epigraphic analysis",
+     "ar": "توجه الأطر المعتمدة لقراءة النقوش الإسلامية وتأريخها عملية التحليل الكتابي"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/jihtha.2020.140564",
+   "title": "ترميم وتجديد الكنائس بمدينة القاهرة في ضوء الوثائق العثمانية (923-1213ه/1517-1798م)",
+   "kw": "church restoration renovation Cairo Ottoman documents court records Copts",
+   "kw_ar": "ترميم الكنائس تجديد القاهرة الوثائق العثمانية سجلات المحاكم الأقباط",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "Ottoman documents record the restoration and renewal of churches in Cairo between 1517 and 1798",
+     "ar": "تسجل الوثائق العثمانية ترميم الكنائس وتجديدها في القاهرة بين عامي 1517 و1798"
+    }
+   ]
+  },
+  {
+   "doi": "10.21608/shedet.005.15",
+   "title": "Ed. Halit Eren; Prepared by Halit Eren, Mustafa Oğuz, and Zekai Mete. Balkanlar’da Osmanlı Vakıfları, Vakfiyeler Yunanistan = Ottoman Waqfs in the Balkans. Waqf Deeds Greece. İstanbul: IRCICA, 2017 (book review)",
+   "kw": "waqf deeds vakfiye Balkans Greece IRCICA edition book review",
+   "kw_ar": "الوقفيات حجج الوقف البلقان اليونان إرسيكا مراجعة كتاب",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "IRCICA's edition of Ottoman waqf deeds from Greece is a major source for waqf studies",
+     "ar": "تُعدّ نشرة إرسيكا لوقفيات اليونان العثمانية مصدرًا رئيسًا لدراسات الوقف"
+    }
+   ]
+  },
+  {
+   "doi": "",
+   "title": "العمائر السكنية الباقية في مدينة دمشق في القرن الثاني عشر الهجري/الثامن عشر الميلادي \"دراسة أثرية معمارية\"",
+   "kw": "Damascus residential buildings 18th century Ottoman houses",
+   "kw_ar": "دمشق العمائر السكنية القرن الثامن عشر البيوت العثمانية",
+   "claims": [
+    {
+     "s": "bg",
+     "en": "The surviving residential buildings of eighteenth-century Damascus have been documented archaeologically",
+     "ar": "وُثّقت العمائر السكنية الباقية في دمشق من القرن الثامن عشر توثيقًا أثريًا معماريًا"
+    }
+   ]
+  }
+ ]
+}

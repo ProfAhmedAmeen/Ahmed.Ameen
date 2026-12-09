@@ -456,6 +456,7 @@
   // ---------------------------------------------------------------- wiring
   function renderAll() {
     applyI18n(); renderHero(); renderProfiles(); renderMetrics(); renderThemes(); renderFilters(); renderPubs(); renderVideos(); renderFooter();
+    document.dispatchEvent(new CustomEvent("site:render"));
   }
 
   function wire() {
@@ -484,6 +485,13 @@
     }), { rootMargin: "-45% 0px -50% 0px" });
     $$("main section[id]").forEach((s) => io.observe(s));
   }
+
+  // shared with assets/finder.js (Citation Finder)
+  window.SITE = {
+    get C() { return C; }, get PUBS() { return PUBS; }, get lang() { return S.lang; },
+    t, esc, isArabic, nameParts, FORMATS, copy, toast, download, openCite,
+    addStrings(o) { for (const l in o) Object.assign(DEFAULTS[l] || (DEFAULTS[l] = {}), o[l]); if (C) applyI18n(); }
+  };
 
   wire();
   load();
