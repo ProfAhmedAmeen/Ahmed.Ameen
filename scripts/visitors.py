@@ -33,6 +33,11 @@ def get(path, **params):
             if e.code == 429 and attempt < 3:      # rate limited: wait and retry
                 time.sleep(5 * (attempt + 1))
                 continue
+            body = e.read().decode("utf-8", "replace")[:300]
+            if e.code == 404:                      # no statistics recorded yet
+                print(f"404 for {path}: {body}")
+                return {}
+            print(f"HTTP {e.code} for {path}: {body}")
             raise
 
 
@@ -58,7 +63,7 @@ def main():
     while True:
         page = get("/stats/hits", limit=100, exclude_paths=exclude)
         for h in page.get("hits", []):
-            exclude.append(h["path_id"])
+            exclude.append(h.get("path_id") or h.get("id"))
             p = h.get("path", "")
             if h.get("event") and p.startswith("inst/"):
                 _, cc, name = (p.split("/", 2) + ["", ""])[:3]
