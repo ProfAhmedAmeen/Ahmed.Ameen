@@ -1,11 +1,21 @@
 {
- "updated": "2026-12-09T16:33:37+00:00",
- "visits": 1,
+ "updated": "2026-12-10T07:54:56+00:00",
+ "visits": 12,
  "countries": [
+  {
+   "code": "EG",
+   "name": "Egypt",
+   "count": 8
+  },
   {
    "code": "AE",
    "name": "United Arab Emirates",
-   "count": 1
+   "count": 2
+  },
+  {
+   "code": "LY",
+   "name": "Libya",
+   "count": 2
   }
  ],
  "institutions": []
