@@ -1,15 +1,20 @@
 {
- "updated": "2026-12-12T15:05:14+00:00",
- "visits": 0,
+ "updated": "2026-12-13T07:44:52+00:00",
+ "visits": 27,
  "countries": [
   {
    "code": "EG",
    "name": "Egypt",
-   "count": 17
+   "count": 18
   },
   {
    "code": "AE",
    "name": "United Arab Emirates",
+   "count": 3
+  },
+  {
+   "code": "US",
+   "name": "United States",
    "count": 3
   },
   {
@@ -18,9 +23,9 @@
    "count": 2
   },
   {
-   "code": "US",
-   "name": "United States",
-   "count": 2
+   "code": "SA",
+   "name": "Saudi Arabia",
+   "count": 1
   }
  ],
  "institutions": []
