@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T00:36:45+00:00",
- "visits": 48,
+ "updated": "2026-12-17T06:38:34+00:00",
+ "visits": 0,
  "countries": [
   {
    "code": "EG",
@@ -15,7 +15,7 @@
   {
    "code": "US",
    "name": "United States",
-   "count": 6
+   "count": 7
   },
   {
    "code": "LY",
@@ -30,7 +30,7 @@
   {
    "code": "SE",
    "name": "Sweden",
-   "count": 1
+   "count": 2
   }
  ],
  "institutions": []
