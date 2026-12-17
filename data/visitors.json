@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T13:48:18+00:00",
- "visits": 50,
+ "updated": "2026-12-17T22:28:54+00:00",
+ "visits": 51,
  "countries": [
   {
    "code": "EG",
@@ -31,6 +31,11 @@
    "code": "SE",
    "name": "Sweden",
    "count": 2
+  },
+  {
+   "code": "SC",
+   "name": "Seychelles",
+   "count": 1
   }
  ],
  "institutions": []
