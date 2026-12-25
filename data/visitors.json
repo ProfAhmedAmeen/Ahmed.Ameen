@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-24T19:14:29+00:00",
- "visits": 63,
+ "updated": "2026-12-25T06:57:36+00:00",
+ "visits": 0,
  "countries": [
+  {
+   "code": "AE",
+   "name": "United Arab Emirates",
+   "count": 24
+  },
   {
    "code": "EG",
    "name": "Egypt",
    "count": 24
-  },
-  {
-   "code": "AE",
-   "name": "United Arab Emirates",
-   "count": 22
   },
   {
    "code": "US",
