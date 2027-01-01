@@ -1,25 +1,25 @@
 {
- "generatedAt": "2026-12-02T19:28:50+00:00",
+ "generatedAt": "2027-01-01T12:43:33+00:00",
  "sources": {
   "orcid": {
    "status": "live",
-   "at": "2026-12-02T19:28:50+00:00"
+   "at": "2027-01-01T12:43:33+00:00"
   },
   "openalex": {
    "status": "live",
-   "at": "2026-12-02T19:28:50+00:00"
+   "at": "2027-01-01T12:43:33+00:00"
   },
   "crossref": {
    "status": "live",
-   "at": "2026-12-02T19:28:50+00:00"
+   "at": "2027-01-01T12:43:33+00:00"
   },
   "scholar": {
-   "status": "stale",
-   "at": "2026-12-02T18:35:28+00:00"
+   "status": "live",
+   "at": "2027-01-01T12:43:33+00:00"
   },
   "youtube": {
    "status": "live",
-   "at": "2026-12-02T19:28:50+00:00"
+   "at": "2027-01-01T12:43:33+00:00"
   },
   "scopus": {
    "status": "not-configured"
@@ -30,15 +30,15 @@
  },
  "metrics": {
   "openalex": {
-   "works": 22,
-   "citations": 56,
+   "works": 21,
+   "citations": 65,
    "hIndex": 5,
    "i10": 0
   },
   "scholar": {
-   "citations": 93,
-   "citationsSince": 77,
-   "hIndex": 6,
+   "citations": 92,
+   "citationsSince": 75,
+   "hIndex": 5,
    "i10": 1
   },
   "youtube": {
@@ -46,24 +46,39 @@
    "recentVideos": 15
   },
   "orcid": {
-   "works": 31
+   "works": 67
   }
  },
  "citations": {
-  "10.1002/cplu.202500433": {
+  "10.32350/jitc.162.02": {
    "openalex": 2,
+   "scholar": 1,
+   "crossref": 0
+  },
+  "10.1002/cplu.202500433": {
+   "openalex": 3,
    "scholar": 3,
    "crossref": 2
   },
   "10.18860/jia.v8i4.27523": {
-   "openalex": 2,
+   "openalex": 3,
    "scholar": 4,
    "crossref": 1
   },
   "t:travelers works as an important source in studying": {
-   "openalex": 8,
+   "openalex": 9,
    "scholar": 1,
    "crossref": 0
+  },
+  "10.36816/shedet.006.06": {
+   "openalex": 8,
+   "scholar": 5,
+   "crossref": 0
+  },
+  "10.21608/ejars.2020.98963": {
+   "openalex": 7,
+   "scholar": 8,
+   "crossref": 2
   },
   "10.21608/shedet.2025.352617.1283": {
    "openalex": 1,
@@ -72,12 +87,7 @@
   },
   "10.21608/jguaa2.2025.318362.1214": {
    "openalex": 1,
-   "scholar": 1,
-   "crossref": 0
-  },
-  "10.36816/shedet.006.06": {
-   "openalex": 7,
-   "scholar": 6,
+   "scholar": 2,
    "crossref": 0
   },
   "10.18860/jia.v5i3.5365": {
@@ -85,43 +95,38 @@
    "scholar": 8,
    "crossref": 1
   },
-  "10.21608/ejars.2020.98963": {
+  "10.21608/shedet.2020.32863.1021": {
    "openalex": 6,
-   "scholar": 8,
-   "crossref": 2
+   "scholar": 6,
+   "crossref": 0
   },
   "10.5944/etfiii.33.2020.24006": {
    "openalex": 5,
    "scholar": 5,
    "crossref": 1
   },
-  "10.21608/shedet.2020.32863.1021": {
-   "openalex": 5,
-   "scholar": 6,
+  "10.36816/shedet.003.07": {
+   "openalex": 3,
+   "scholar": 0,
    "crossref": 0
   },
   "10.21608/shedet.2022.248913": {
    "openalex": 4,
-   "scholar": 5,
+   "scholar": 4,
    "crossref": 1
   },
   "10.36816/shedet.001.02": {
    "openalex": 2,
    "crossref": 0
   },
-  "10.36816/shedet.003.07": {
+  "10.21608/shedet.005.15": {
    "openalex": 2,
-   "scholar": 0,
+   "scholar": 1,
    "crossref": 0
   },
   "t:towards a corpus of the inscriptions of ottoman": {
    "openalex": 2,
    "scholar": 2,
-   "crossref": 0
-  },
-  "10.21608/shedet.005.15": {
-   "openalex": 2,
-   "scholar": 1,
    "crossref": 0
   },
   "10.21608/shedet.2024.332846": {
@@ -141,11 +146,6 @@
   "10.5281/zenodo.21247890": {
    "openalex": 0,
    "scholar": 0
-  },
-  "10.32350/jitc.162.02": {
-   "openalex": 0,
-   "scholar": 1,
-   "crossref": 0
   },
   "10.21608/jguaa2.2025.318368.1215": {
    "scholar": 0,
@@ -217,6 +217,9 @@
   "t:العماير السكنيه الباقيه في مدينه دمشق في القرن": {
    "scholar": 0
   },
+  "10.1163/22138609-90000008": {
+   "crossref": 0
+  },
   "t:byzantine influences on the ottoman architecture of greece": {
    "crossref": 0
   },
@@ -230,27 +233,147 @@
    "crossref": 0
   }
  },
- "discovered": [],
+ "discovered": [
+  {
+   "year": 2026,
+   "title": "AI-Enabled Student Heritage Events and Cultural Heritage Sustainability: Integrating University Leadership, Academic Support, and Explainable Machine Learning",
+   "authors": "Ahmed E. Abu Elnasr; Ahmed K. Elnagar; Abu Elnasr E. Sobaih; Ahmed Ameen",
+   "venue": "Algorithms 19(12)",
+   "pages": "1111",
+   "doi": "10.3390/a19121111",
+   "url": "https://doi.org/10.3390/a19121111",
+   "type": "Article",
+   "theme": "Other",
+   "region": "—",
+   "evidence": "—",
+   "tags": [],
+   "scopus": false,
+   "sources": [
+    "openalex",
+    "scholar"
+   ],
+   "citations": {
+    "openalex": 0,
+    "scholar": 0
+   },
+   "auto": true
+  },
+  {
+   "year": 2026,
+   "title": "As'ad Pasha al-Azm Palace: The Visual History of Ottoman Damascus",
+   "authors": "",
+   "venue": "",
+   "pages": "",
+   "doi": "",
+   "url": "",
+   "type": "Book",
+   "theme": "History & Sources",
+   "region": "Syria/Levant",
+   "evidence": "—",
+   "tags": [],
+   "scopus": false,
+   "sources": [
+    "orcid"
+   ],
+   "citations": {},
+   "auto": true
+  },
+  {
+   "year": 2020,
+   "title": "Nouvelle Inscription Découverte sur Émir Yakub, Père de Khayr ad-Din Barberousse Pacha",
+   "authors": "",
+   "venue": "Turkology",
+   "pages": "",
+   "doi": "",
+   "url": "",
+   "type": "Article",
+   "theme": "Epigraphy",
+   "region": "—",
+   "evidence": "—",
+   "tags": [],
+   "scopus": false,
+   "sources": [
+    "orcid"
+   ],
+   "citations": {},
+   "auto": true
+  },
+  {
+   "year": 2005,
+   "title": "Damascene Existing Residential Buildings in the 18th Century: An Archaeological and Architectural Study",
+   "authors": "",
+   "venue": "",
+   "pages": "",
+   "doi": "",
+   "url": "",
+   "type": "Article",
+   "theme": "Architecture",
+   "region": "—",
+   "evidence": "—",
+   "tags": [],
+   "scopus": false,
+   "sources": [
+    "orcid"
+   ],
+   "citations": {},
+   "auto": true
+  }
+ ],
  "videos": [
+  {
+   "id": "IghanYN1dUg",
+   "title": "كيف تختار المجلة المناسبة لبحثك؟ ٥ أسئلة من رئيس تحرير",
+   "published": "2027-01-01T12:37:38+00:00",
+   "views": 0,
+   "thumb": "https://i.ytimg.com/vi/IghanYN1dUg/hqdefault.jpg"
+  },
+  {
+   "id": "PhUbqu8iQAQ",
+   "title": "من الفكرة إلى سؤال البحث في ٤ خطوات",
+   "published": "2027-01-01T12:36:03+00:00",
+   "views": 0,
+   "thumb": "https://i.ytimg.com/vi/PhUbqu8iQAQ/hqdefault.jpg"
+  },
+  {
+   "id": "BHLDnmOOI68",
+   "title": "الذكاء الاصطناعي في البحث العلمي: المسموح والممنوع",
+   "published": "2027-01-01T12:34:33+00:00",
+   "views": 0,
+   "thumb": "https://i.ytimg.com/vi/BHLDnmOOI68/hqdefault.jpg"
+  },
+  {
+   "id": "wo2LOK-A3og",
+   "title": "٦ علامات تكشف المجلة المفترسة قبل أن ترسل بحثك",
+   "published": "2027-01-01T12:32:49+00:00",
+   "views": 0,
+   "thumb": "https://i.ytimg.com/vi/wo2LOK-A3og/hqdefault.jpg"
+  },
+  {
+   "id": "6tOBcxclFmA",
+   "title": "هل المجلة مفهرسة فعلًا في سكوبس؟ ٣ اختبارات قبل أن ترسل بحثك",
+   "published": "2027-01-01T12:30:28+00:00",
+   "views": 1,
+   "thumb": "https://i.ytimg.com/vi/6tOBcxclFmA/hqdefault.jpg"
+  },
   {
    "id": "XiRzZJ7nHm0",
    "title": "UIART101 W7L06 15 11 2023 الفن التشكيلي الإسلامي الفن الفاطمي 1 فن الرخام والحجر والجص والخشب",
    "published": "2023-11-24T21:48:06+00:00",
-   "views": 765,
+   "views": 768,
    "thumb": "https://i.ytimg.com/vi/XiRzZJ7nHm0/hqdefault.jpg"
   },
   {
    "id": "E_x8IpRlWU4",
    "title": "UIART101 Week08Lect 07 22 11 2023الفن التشكيلي الإسلامي الخزف الفاطمي",
    "published": "2023-11-23T16:32:47+00:00",
-   "views": 813,
+   "views": 820,
    "thumb": "https://i.ytimg.com/vi/E_x8IpRlWU4/hqdefault.jpg"
   },
   {
    "id": "SManp6Hcd7s",
    "title": "UIART101 Lect 04 الفن التشكييلي الإسلامي (الفن العباسي وطرز سامراء)",
    "published": "2023-11-05T22:51:20+00:00",
-   "views": 741,
+   "views": 751,
    "thumb": "https://i.ytimg.com/vi/SManp6Hcd7s/hqdefault.jpg"
   },
   {
@@ -278,51 +401,22 @@
    "id": "7VwuB24axm4",
    "title": "MUST Archaeology&Tourism Tracks كلية الآثار والإرشاد السياحي جامعة مصر للعلوم والتكنولوجيا",
    "published": "2023-10-09T22:29:29+00:00",
-   "views": 347,
+   "views": 350,
    "thumb": "https://i.ytimg.com/vi/7VwuB24axm4/hqdefault.jpg"
-  },
-  {
-   "id": "z0N8OSYTDAs",
-   "title": "UIART101 Fall 2023 24 Lec. 01 الفن الإسلامي التشكيلي - مقدمة",
-   "published": "2023-10-09T21:14:29+00:00",
-   "views": 827,
-   "thumb": "https://i.ytimg.com/vi/z0N8OSYTDAs/hqdefault.jpg"
-  },
-  {
-   "id": "pRQ2KaSj4NM",
-   "title": "من هو قانداقوزينوس (كانتاكوزينوس) تاريخياوكيف يكون Kantakozinos هو جد حفيد عثمان الغازي وابن أورخان؟",
-   "published": "2022-11-03T17:29:44+00:00",
-   "views": 758,
-   "thumb": "https://i.ytimg.com/vi/pRQ2KaSj4NM/hqdefault.jpg"
-  },
-  {
-   "id": "rC5CgH_3bwI",
-   "title": "التراث الإسلامي في أوربا: المقدمة، الوجود الإسلامي Islamic Heritage In Europe",
-   "published": "2022-10-22T15:13:36+00:00",
-   "views": 427,
-   "thumb": "https://i.ytimg.com/vi/rC5CgH_3bwI/hqdefault.jpg"
-  },
-  {
-   "id": "BRLcoP-tgNw",
-   "title": "MUST ISLM 121 History&Archaeology of Islamic Egypt 01 Islamic Conquest updated",
-   "published": "2022-10-16T15:30:21+00:00",
-   "views": 7899,
-   "thumb": "https://i.ytimg.com/vi/BRLcoP-tgNw/hqdefault.jpg"
-  },
-  {
-   "id": "_ce4eK00gRM",
-   "title": "ISLM 121 History&Archaeology of Islamic Egypt 00 Intro. تاريخ وآثار مصر الإسلامية I الجزء التقديمي",
-   "published": "2022-10-08T03:17:47+00:00",
-   "views": 641,
-   "thumb": "https://i.ytimg.com/vi/_ce4eK00gRM/hqdefault.jpg"
   }
  ],
- "errors": {
-  "scholar": "https://serpapi.com/search.json -> HTTP Error 401: Unauthorized"
- },
+ "errors": {},
  "_raw": {
   "orcid": {
    "works": [
+    {
+     "title": "Islamic Epigraphic Heritage of the Ottoman Balkans: The Case of Didymoteicho (Greece)",
+     "year": 2027,
+     "doi": "",
+     "type": "journal-article",
+     "venue": "Abgadiyat",
+     "url": ""
+    },
     {
      "title": "Certificates of Audition (Samāʿāt) in Islamic Manuscripts: Documentary Practices, Transmission Networks, and Historiographical Value",
      "year": 2026,
@@ -346,6 +440,54 @@
      "type": "conference-paper",
      "venue": "",
      "url": "https://doi.org/10.1109/IC_ASET69920.2026.11502384"
+    },
+    {
+     "title": "An Archaeological and Documentary Study of the Franciscan Sisters' School of the Immaculate Conception in Al-Sabtīyya, Cairo",
+     "year": 2026,
+     "doi": "10.21608/jguaa2.2026.345733.1245",
+     "type": "journal-article",
+     "venue": "Journal of the General Union of Arab Archaeologists",
+     "url": ""
+    },
+    {
+     "title": "Architectural Styles of the Hanging Mosques in Ottoman-Era Alexandria: An Interdisciplinary Analysis",
+     "year": 2026,
+     "doi": "10.21608/jguaa2.2025.318368.1215",
+     "type": "journal-article",
+     "venue": "Journal of the General Union of Arab Archaeologists",
+     "url": ""
+    },
+    {
+     "title": "As'ad Pasha al-Azm Palace: The Visual History of Ottoman Damascus",
+     "year": 2026,
+     "doi": "",
+     "type": "book",
+     "venue": "",
+     "url": ""
+    },
+    {
+     "title": "Do the Planfication Characteristics Help in Decoding the Patronage and Chronology of the Zincirli Mosque in Greek Serres?",
+     "year": 2026,
+     "doi": "10.21608/ejars.2026.511057",
+     "type": "journal-article",
+     "venue": "Egyptian Journal of Archaeological and Restoration Studies",
+     "url": ""
+    },
+    {
+     "title": "Legislating Responsibility: Evaluating the Impact of Tourism Law on Ethical Practices and Environmental Stewardship in Global Destinations",
+     "year": 2026,
+     "doi": "",
+     "type": "journal-article",
+     "venue": "Scientific Culture",
+     "url": ""
+    },
+    {
+     "title": "The Compendium of the Histories of the Arabian Peninsula and Persia, 1622--1810 CE: A Landmark in Gulf",
+     "year": 2026,
+     "doi": "10.5281/zenodo.21247890",
+     "type": "journal-article",
+     "venue": "Qalamos Heritage Studies",
+     "url": ""
     },
     {
      "title": "The Visual Impact of Colors in Ottoman Inscriptions: A Case Study of the Sultan Bayezid II Mosque in Didymóteichon, Greece",
@@ -396,6 +538,14 @@
      "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85219382653&partnerID=MN8TOARS"
     },
     {
+     "title": "The Ilkhanid Mints: An Introduction to Study of the Urban Transformation in Iranian Cities in the Era of Ilkhanid Mongols (656-757 A.H./1258-1355 A.D.)",
+     "year": 2025,
+     "doi": "10.21608/ince.2026.448237.1037",
+     "type": "journal-article",
+     "venue": "Journal of the Centre for Islamic Numismatics--Egypt (JINCE)",
+     "url": ""
+    },
+    {
      "title": "الوقف الأهلي الجماعي ودوره في رعاية المساجد والمدارس العثمانية باليونان أواخر القرن 13هـ/19م وأوائل القرن 14هـ/20م \"دراسة حضارية وثائقية\"",
      "year": 2024,
      "doi": "10.21608/jarch.2024.333288",
@@ -444,12 +594,60 @@
      "url": "http://dx.doi.org/10.21608/mjaf.2020.25255.1534"
     },
     {
+     "title": "أثر العامل الدينى على عمارة الكنائس في مصر من القرن الرابع إلي القرن العاشر الميلادى",
+     "year": 2021,
+     "doi": "10.21608/jihtha.2021.226036",
+     "type": "journal-article",
+     "venue": "International Journal of Heritage, Tourism and Hospitality",
+     "url": ""
+    },
+    {
+     "title": "النقوش الإسلامية وأطر دراستها",
+     "year": 2021,
+     "doi": "10.21608/abidus.2021.230715",
+     "type": "journal-article",
+     "venue": "Abydos",
+     "url": ""
+    },
+    {
      "title": "Historical and Numismatic Study for Dinars of Sultan Maḥmūd B. Sabuktakīn at Nishapur = Estudio histórico y numismático de los dinares de la ceca de Nisapur del sultán Gaznaví Maḥmūd B. Sabuktakīn",
      "year": 2020,
      "doi": "10.5944/etfiii.33.2020.24006",
      "type": "journal-article",
      "venue": "Espacio Tiempo y Forma. Serie III, Historia Medieval",
      "url": "http://dx.doi.org/10.5944/etfiii.33.2020.24006"
+    },
+    {
+     "title": "Barbaros Hayreddin Paşa'nin Babasi Emir Yakub'a Ait Yeni Bulunan Bir Kitabe",
+     "year": 2020,
+     "doi": "",
+     "type": "journal-article",
+     "venue": "Turkology",
+     "url": ""
+    },
+    {
+     "title": "Les Inscriptions de la Kastro de Lesbos",
+     "year": 2020,
+     "doi": "",
+     "type": "journal-article",
+     "venue": "Turkology",
+     "url": ""
+    },
+    {
+     "title": "Midilli Kalesi Kitabeleri",
+     "year": 2020,
+     "doi": "",
+     "type": "journal-article",
+     "venue": "Turkology",
+     "url": ""
+    },
+    {
+     "title": "Nouvelle Inscription Découverte sur Émir Yakub, Père de Khayr ad-Din Barberousse Pacha",
+     "year": 2020,
+     "doi": "",
+     "type": "journal-article",
+     "venue": "Turkology",
+     "url": ""
     },
     {
      "title": "The Ottoman bedestens in Greece",
@@ -466,6 +664,14 @@
      "type": "journal-article",
      "venue": "Egyptian Journal of Archaeological and Restoration Studies",
      "url": "https://www.scopus.com/inward/record.url?eid=2-s2.0-85091503542&partnerID=MN8TOARS"
+    },
+    {
+     "title": "ترميم وتجديد الكنائس بمدينة القاهرة في ضوء الوثائق العثمانية (923-1213ه/1517-1798م)",
+     "year": 2020,
+     "doi": "10.21608/jihtha.2020.140564",
+     "type": "journal-article",
+     "venue": "International Journal of Heritage, Tourism and Hospitality",
+     "url": ""
     },
     {
      "title": "THE OTTOMAN ARCHITECTURE IN GREECE THEN AND NOW: QUANTITATIVE APPROACH",
@@ -492,6 +698,30 @@
      "url": "http://dx.doi.org/10.18860/jia.v5i3.5365"
     },
     {
+     "title": "Bilingual and Trilingual Inscriptions of the Ottoman Buildings in Greece: A Search for the History of Late Ottoman Period",
+     "year": 2019,
+     "doi": "10.21608/abgad.2019.140483",
+     "type": "journal-article",
+     "venue": "Abgadiyat",
+     "url": ""
+    },
+    {
+     "title": "Damascene Houses",
+     "year": 2019,
+     "doi": "",
+     "type": "journal-article",
+     "venue": "Memory of Arabs Magazine (Bibliotheca Alexandrina)",
+     "url": ""
+    },
+    {
+     "title": "Towards a Corpus of the Inscriptions of Ottoman Buildings in Greece",
+     "year": 2019,
+     "doi": "",
+     "type": "journal-article",
+     "venue": "Journal of Anthropological and Archaeological Sciences",
+     "url": ""
+    },
+    {
      "title": "ED. HALIT EREN; PREPARED BY HALIT EREN, MUSTAFA OĞUZ, AND ZEKAI METE. BALKANLAR’DA OSMANLI VAKIFLARI, VAKFIYELER YUNANISTAN",
      "year": 2018,
      "doi": "10.36816/shedet.005.15",
@@ -516,6 +746,22 @@
      "url": ""
     },
     {
+     "title": "Islamic Art in China (Arabic translation)",
+     "year": 2017,
+     "doi": "",
+     "type": "book",
+     "venue": "",
+     "url": ""
+    },
+    {
+     "title": "Έρευνα και ανασκαφές στο επάνω κάστρο Άνδρου [Search and Excavation at the Epano Kastro, Andros]",
+     "year": 2017,
+     "doi": "",
+     "type": "book-chapter",
+     "venue": "",
+     "url": ""
+    },
+    {
      "title": "CHARACTERISTICS OF THE OTTOMAN TRADITIONAL HOUSES IN THE LIBYAN OLD CITY OF GHADAMES: CASE STUDY OF DA BABANEI HOUSE",
      "year": 2016,
      "doi": "10.36816/shedet.003.07",
@@ -524,11 +770,51 @@
      "url": "https://doi.org/10.36816/shedet.003.07"
     },
     {
+     "title": "Islamic Art and Other Arts: The Reaction between Understanding and Practice",
+     "year": 2016,
+     "doi": "",
+     "type": "conference-paper",
+     "venue": "Third International Conference \"Art in Islamic Thought: A Knowledgeably and Methodically Vision\", Part 2",
+     "url": ""
+    },
+    {
      "title": "The Küçük Cami of Athens",
      "year": 2016,
      "doi": "",
      "type": "journal-article",
      "venue": "Turcica (Revue d'études turques - Peuples, langues, cultures, États) 47, Peeters Publishers (France), Paris",
+     "url": ""
+    },
+    {
+     "title": "The Ottoman Athens as Evliya Çelebi Saw (in Arabic)",
+     "year": 2016,
+     "doi": "",
+     "type": "book",
+     "venue": "",
+     "url": ""
+    },
+    {
+     "title": "Early Christian Architecture (in Arabic)",
+     "year": 2015,
+     "doi": "",
+     "type": "book",
+     "venue": "",
+     "url": ""
+    },
+    {
+     "title": "Modern Greek Language for Arabs (in Arabic)",
+     "year": 2015,
+     "doi": "",
+     "type": "book",
+     "venue": "",
+     "url": ""
+    },
+    {
+     "title": "Structures of Mehmed 'Ali Pasha in Kavala (Greece): Egyptian Waqfs on European Lands",
+     "year": 2015,
+     "doi": "",
+     "type": "journal-article",
+     "venue": "Memory of Egypt Magazine (Bibliotheca Alexandrina)",
      "url": ""
     },
     {
@@ -548,11 +834,51 @@
      "url": "https://doi.org/10.36816/shedet.001.02"
     },
     {
+     "title": "Interpretation of the Concept of the Universality as a Characteristic Feature of Islamic Civilization: The Case of the Minarets",
+     "year": 2014,
+     "doi": "",
+     "type": "journal-article",
+     "venue": "Leptis Magna",
+     "url": ""
+    },
+    {
+     "title": "Moving the Monuments as an Untraditional Method for Its Touristic Investment and Development: Case Study Al-Zahir Baybars Mosque at Cairo",
+     "year": 2014,
+     "doi": "",
+     "type": "journal-article",
+     "venue": "Faculty of Tourism and Hotels Journal, Fayoum University",
+     "url": ""
+    },
+    {
+     "title": "Al-Sinnari House",
+     "year": 2013,
+     "doi": "",
+     "type": "book",
+     "venue": "",
+     "url": ""
+    },
+    {
+     "title": "Dekhaila's Dry-Deck: An Archaeological and Conservational Study",
+     "year": 2013,
+     "doi": "10.21608/jguaa.2013.2994",
+     "type": "journal-article",
+     "venue": "Journal of the General Union of Arab Archaeologists",
+     "url": ""
+    },
+    {
      "title": "The meaning of the Arabic dedicatory inscriptions of the ottoman monuments of Greece",
      "year": 2012,
      "doi": "",
      "type": "journal-article",
      "venue": "Journal of the Faculty of Archaeology-Cairo University (Egypt), pp. 1-16, 2012.",
+     "url": ""
+    },
+    {
+     "title": "The Inscriptions of the Damascene Ottoman Residences",
+     "year": 2011,
+     "doi": "10.21608/abgad.2011.58283",
+     "type": "journal-article",
+     "venue": "Abgadiyat",
      "url": ""
     },
     {
@@ -564,6 +890,54 @@
      "url": ""
     },
     {
+     "title": "Η Οθωμανική αρχιτεκτονική της Ελλάδος: μέρος 1 [Ottoman Architecture of Greece: Part 1]",
+     "year": 2008,
+     "doi": "",
+     "type": "journal-article",
+     "venue": "Lychnari",
+     "url": ""
+    },
+    {
+     "title": "Η Οθωμανική αρχιτεκτονική της Ελλάδος: μέρος 2 [Ottoman Architecture of Greece: Part 2]",
+     "year": 2008,
+     "doi": "",
+     "type": "journal-article",
+     "venue": "Lychnari",
+     "url": ""
+    },
+    {
+     "title": "Η εμφάνιση της μουσουλμανικής αρχιτεκτονικής στην Ευρώπη [The First Examples of Islamic Architecture in Europe]",
+     "year": 2008,
+     "doi": "",
+     "type": "journal-article",
+     "venue": "Lychnari",
+     "url": ""
+    },
+    {
+     "title": "Η εξέλιξη της μουσουλμανικής αρχιτεκτονικής από την εμφάνιση της στον Αραβικό κόσμο μέχρι την εξάπλωσή της στην Ευρώπη [The Evolution of Islamic Architecture from Its Appearance in the Arab World until Its Spread in Europe]",
+     "year": 2008,
+     "doi": "",
+     "type": "journal-article",
+     "venue": "Lychnari",
+     "url": ""
+    },
+    {
+     "title": "Η επιδράσεις μεταξύ της μουσουλμανικής και Βυζαντινής αρχαιολογίας [Exchanged Influences between Islamic and Byzantine Archaeology]",
+     "year": 2007,
+     "doi": "",
+     "type": "journal-article",
+     "venue": "Lychnari",
+     "url": ""
+    },
+    {
+     "title": "Damascene Existing Residential Buildings in the 18th Century: An Archaeological and Architectural Study",
+     "year": 2005,
+     "doi": "",
+     "type": "supervised-student-publication",
+     "venue": "",
+     "url": ""
+    },
+    {
      "title": "Byzantine influences on Early Ottoman Architecture of Greece",
      "year": null,
      "doi": "10.12681/eadd/20731",
@@ -572,13 +946,13 @@
      "url": ""
     }
    ],
-   "count": 31
+   "count": 67
   },
   "openalex": {
    "authorId": "A5056193406",
    "metrics": {
-    "works": 22,
-    "citations": 56,
+    "works": 21,
+    "citations": 65,
     "hIndex": 5,
     "i10": 0
    },
@@ -596,12 +970,12 @@
     {
      "year": 2016,
      "citations": 0,
-     "works": 2
+     "works": 1
     },
     {
      "year": 2017,
      "citations": 1,
-     "works": 1
+     "works": 0
     },
     {
      "year": 2018,
@@ -615,7 +989,7 @@
     },
     {
      "year": 2020,
-     "citations": 1,
+     "citations": 2,
      "works": 3
     },
     {
@@ -625,7 +999,7 @@
     },
     {
      "year": 2022,
-     "citations": 4,
+     "citations": 5,
      "works": 2
     },
     {
@@ -635,7 +1009,7 @@
     },
     {
      "year": 2024,
-     "citations": 5,
+     "citations": 6,
      "works": 1
     },
     {
@@ -645,11 +1019,22 @@
     },
     {
      "year": 2026,
-     "citations": 11,
-     "works": 2
+     "citations": 17,
+     "works": 3
     }
    ],
    "works": [
+    {
+     "title": "Certificates of Audition (Samāʿāt) in Islamic Manuscripts: Documentary Practices, Transmission Networks, and Historiographical Value",
+     "year": 2026,
+     "doi": "10.32350/jitc.162.02",
+     "type": "article",
+     "venue": "Journal of Islamic Thought and Civilization 16(2)",
+     "pages": "21–42",
+     "authors": "Saleh Muhammad Zeki Mahmood Al–Leheabi; Ahmed Ameen",
+     "citations": 2,
+     "url": "https://doi.org/10.32350/jitc.162.02"
+    },
     {
      "title": "Multianalytical Study of Amuletic and Talismanic Islamic‐African Paper Manuscripts in the Slovene Ethnographic Museum",
      "year": 2025,
@@ -657,8 +1042,8 @@
      "type": "article",
      "venue": "ChemPlusChem 90(12)",
      "pages": "e202500433–e202500433",
-     "authors": "Abdelrazek Elnaggar; Hend Mahgoub; Laura Maestro‐Guijarro; Ana Crespo Ibáñez; Paula María Carmona‐Quiroga; Santiago Sánchez‐Cortés; Žiga Rehar; Gregor Kos; Ahmed Ameen; Marko Frelih; Matija Strlič; M. Oujja; Marta Castillejo",
-     "citations": 2,
+     "authors": "Abdelrazek Elnaggar; Hend Mahgoub; Laura Maestro‐Guijarro; Ana Crespo; Paula María Carmona‐Quiroga; Santiago Sánchez‐Cortés; Žiga Rehar; Gregor Kos; Ahmed Ameen; Marko Frelih; Matija Strlič; Mohamed Oujja; Marta Castillejo",
+     "citations": 3,
      "url": "https://doi.org/10.1002/cplu.202500433"
     },
     {
@@ -669,7 +1054,7 @@
      "venue": "Journal of Islamic Architecture 8(4)",
      "pages": "1012–1021",
      "authors": "Ahmed Ameen; Yassmin Youssef Kasem",
-     "citations": 2,
+     "citations": 3,
      "url": "https://doi.org/10.18860/jia.v8i4.27523"
     },
     {
@@ -680,8 +1065,30 @@
      "venue": "SHEDET ANNUAL PEER-REVIEWED JOURNAL ISSUED BY THE FACULTY OF ARCHAEOLOGY FAYOUM UNIVERSITY 2(2)",
      "pages": "6–22",
      "authors": "Ahmed Ameen",
-     "citations": 8,
+     "citations": 9,
      "url": "https://doi.org/10.21608/shedet.002.10"
+    },
+    {
+     "title": "THE OTTOMAN ARCHITECTURE IN GREECE THEN AND NOW: QUANTITATIVE APPROACH",
+     "year": 2019,
+     "doi": "10.21608/shedet.006.06",
+     "type": "article",
+     "venue": "SHEDET ANNUAL PEER-REVIEWED JOURNAL ISSUED BY THE FACULTY OF ARCHAEOLOGY FAYOUM UNIVERSITY 6(6)",
+     "pages": "93–115",
+     "authors": "Faculty of Archaeology - Fayoum University; Ahmed Ameen",
+     "citations": 8,
+     "url": "https://doi.org/10.21608/shedet.006.06"
+    },
+    {
+     "title": "THE SIGNIFICANCE OF THE QUR’ANIC QUOTATION ‘MĀ SHĀ' ALLĀH’ ON BOTH OTTOMAN AND GREEK HERITAGES IN THE BALKANS",
+     "year": 2020,
+     "doi": "10.21608/ejars.2020.98963",
+     "type": "article",
+     "venue": "Egyptian Journal of Archaeological and Restoration Studies 10(1)",
+     "pages": "73–85",
+     "authors": "Ahmed Ameen",
+     "citations": 7,
+     "url": "https://doi.org/10.21608/ejars.2020.98963"
     },
     {
      "title": "Textual Embodiments of the Sacred: Analyzing the Qur’anic Inscriptions in Al-Aṣḥāb Mosque of Quanzhou-China",
@@ -706,17 +1113,6 @@
      "url": "https://doi.org/10.21608/jguaa2.2025.318362.1214"
     },
     {
-     "title": "THE OTTOMAN ARCHITECTURE IN GREECE THEN AND NOW: QUANTITATIVE APPROACH",
-     "year": 2019,
-     "doi": "10.21608/shedet.006.06",
-     "type": "article",
-     "venue": "SHEDET ANNUAL PEER-REVIEWED JOURNAL ISSUED BY THE FACULTY OF ARCHAEOLOGY FAYOUM UNIVERSITY 6(6)",
-     "pages": "93–115",
-     "authors": "Faculty of Archaeology - Fayoum University; Ahmed Ameen",
-     "citations": 7,
-     "url": "https://doi.org/10.21608/shedet.006.06"
-    },
-    {
      "title": "PATRONS OF OTTOMAN MOSQUES IN GREECE RECONSIDERED IN LIGHT OF THE IERAPETRA MOSQUE OF CRETE",
      "year": 2019,
      "doi": "10.18860/jia.v5i3.5365",
@@ -728,15 +1124,15 @@
      "url": "https://doi.org/10.18860/jia.v5i3.5365"
     },
     {
-     "title": "THE SIGNIFICANCE OF THE QUR’ANIC QUOTATION ‘MĀ SHĀ' ALLĀH’ ON BOTH OTTOMAN AND GREEK HERITAGES IN THE BALKANS",
+     "title": "The Ottoman bedestens in Greece",
      "year": 2020,
-     "doi": "10.21608/ejars.2020.98963",
+     "doi": "10.21608/shedet.2020.32863.1021",
      "type": "article",
-     "venue": "Egyptian Journal of Archaeological and Restoration Studies/Egyptian Journal of Archaeological and Restoration Studies  10(1)",
-     "pages": "73–85",
+     "venue": "SHEDET ANNUAL PEER-REVIEWED JOURNAL ISSUED BY THE FACULTY OF ARCHAEOLOGY FAYOUM UNIVERSITY 7(7)",
+     "pages": "115–144",
      "authors": "Ahmed Ameen",
      "citations": 6,
-     "url": "https://doi.org/10.21608/ejars.2020.98963"
+     "url": "https://doi.org/10.21608/shedet.2020.32863.1021"
     },
     {
      "title": "Historical and Numismatic Study for Dinars of Sultan Maḥmūd B. Sabuktakīn at Nishapur",
@@ -750,15 +1146,15 @@
      "url": "https://doi.org/10.5944/etfiii.33.2020.24006"
     },
     {
-     "title": "The Ottoman bedestens in Greece",
-     "year": 2020,
-     "doi": "10.21608/shedet.2020.32863.1021",
+     "title": "CHARACTERISTICS OF THE OTTOMAN TRADITIONAL HOUSES IN THE LIBYAN OLD CITY OF GHADAMES: CASE STUDY OF DA BABANEI HOUSE",
+     "year": 2016,
+     "doi": "10.21608/shedet.003.07",
      "type": "article",
-     "venue": "SHEDET ANNUAL PEER-REVIEWED JOURNAL ISSUED BY THE FACULTY OF ARCHAEOLOGY FAYOUM UNIVERSITY 7(7)",
-     "pages": "115–144",
-     "authors": "Ahmed Ameen",
-     "citations": 5,
-     "url": "https://doi.org/10.21608/shedet.2020.32863.1021"
+     "venue": "SHEDET ANNUAL PEER-REVIEWED JOURNAL ISSUED BY THE FACULTY OF ARCHAEOLOGY FAYOUM UNIVERSITY 3(3)",
+     "pages": "43–77",
+     "authors": "Faculty of Archaeology - Fayoum University; Ahmed Ameen",
+     "citations": 3,
+     "url": "https://doi.org/10.21608/shedet.003.07"
     },
     {
      "title": "THE CREDIBILITY OF RELIGIOUS QUOTES ON ISLAMIC NUMISMATICS CONSIDERING ITS ACTUAL HISTORICAL CONTEXT: THE CASE OF ṬARMASHĪRĪN KHAN",
@@ -783,15 +1179,15 @@
      "url": "https://doi.org/10.21608/shedet.001.02"
     },
     {
-     "title": "CHARACTERISTICS OF THE OTTOMAN TRADITIONAL HOUSES IN THE LIBYAN OLD CITY OF GHADAMES: CASE STUDY OF DA BABANEI HOUSE",
-     "year": 2016,
-     "doi": "10.21608/shedet.003.07",
-     "type": "article",
-     "venue": "SHEDET ANNUAL PEER-REVIEWED JOURNAL ISSUED BY THE FACULTY OF ARCHAEOLOGY FAYOUM UNIVERSITY 3(3)",
-     "pages": "43–77",
+     "title": "ED. HALIT EREN; PREPARED BY HALIT EREN, MUSTAFA OĞUZ, AND ZEKAI METE. BALKANLAR’DA OSMANLI VAKIFLARI, VAKFIYELER YUNANISTAN",
+     "year": 2018,
+     "doi": "10.21608/shedet.005.15",
+     "type": "book-review",
+     "venue": "SHEDET ANNUAL PEER-REVIEWED JOURNAL ISSUED BY THE FACULTY OF ARCHAEOLOGY FAYOUM UNIVERSITY 5(5)",
+     "pages": "224–229",
      "authors": "Faculty of Archaeology - Fayoum University; Ahmed Ameen",
      "citations": 2,
-     "url": "https://doi.org/10.21608/shedet.003.07"
+     "url": "https://doi.org/10.21608/shedet.005.15"
     },
     {
      "title": "Towards a Corpus of The Inscriptions of Ottoman Buildings in Greece",
@@ -803,17 +1199,6 @@
      "authors": "Ahmed Ameen",
      "citations": 2,
      "url": "https://doi.org/10.32474/jaas.2019.01.000107"
-    },
-    {
-     "title": "ED. HALIT EREN; PREPARED BY HALIT EREN, MUSTAFA OĞUZ, AND ZEKAI METE. BALKANLAR’DA OSMANLI VAKIFLARI, VAKFIYELER YUNANISTAN",
-     "year": 2018,
-     "doi": "10.21608/shedet.005.15",
-     "type": "book-review",
-     "venue": "SHEDET ANNUAL PEER-REVIEWED JOURNAL ISSUED BY THE FACULTY OF ARCHAEOLOGY FAYOUM UNIVERSITY 5(5)",
-     "pages": "224–229",
-     "authors": "Faculty of Archaeology - Fayoum University; Ahmed Ameen",
-     "citations": 2,
-     "url": "https://doi.org/10.21608/shedet.005.15"
     },
     {
      "title": "Iwān El-Ser at Al-Malik Al-Şāleḥ Najm Al-Dīn Ayyūb Complex in Cairo: Reconsidered Based on Its Foundation Inscription",
@@ -838,28 +1223,6 @@
      "url": "https://doi.org/10.21608/jatmust.2022.253381"
     },
     {
-     "title": "TRAVELERS' WORKS AS AN IMPORTANT SOURCE IN STUDYING ARCHAEOLOGY IN LIGHT OF THE \"HADJI 'ALI MOSQUE\" OF ATHENS a",
-     "year": 2017,
-     "doi": "10.5281/zenodo.546192",
-     "type": "article",
-     "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-     "pages": "",
-     "authors": "Ahmed Ameen",
-     "citations": 0,
-     "url": "https://doi.org/10.5281/zenodo.546192"
-    },
-    {
-     "title": "Characteristics Of The Ottoman Traditional Houses In The Libyan Old City Of Ghadames: Case Study Of The Da Babanei House",
-     "year": 2016,
-     "doi": "10.5281/zenodo.546101",
-     "type": "article",
-     "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-     "pages": "",
-     "authors": "Ahmed Ameen",
-     "citations": 0,
-     "url": "https://zenodo.org/record/546101"
-    },
-    {
      "title": "أوليا چلبي ومؤلفه ”سياحتنامه“: قراءة في منهجه في توثيق تراث مدينة أثينا وعمائرها EVLIYÂ ÇELEBI AND HIS WORK “SEYAHATNAME”: A READING IN HIS METHODOLOGY OF DOCUMENTING THE HERITAGE OF ATHENS AND ITS BUILDINGS",
      "year": 2023,
      "doi": "10.21608/jatmust.2023.284702",
@@ -882,15 +1245,15 @@
      "url": "https://doi.org/10.5281/zenodo.21247889"
     },
     {
-     "title": "Certificates of Audition (Samāʿāt) in Islamic Manuscripts: Documentary Practices, Transmission Networks, and Historiographical Value",
+     "title": "AI-Enabled Student Heritage Events and Cultural Heritage Sustainability: Integrating University Leadership, Academic Support, and Explainable Machine Learning",
      "year": 2026,
-     "doi": "10.32350/jitc.162.02",
+     "doi": "10.3390/a19121111",
      "type": "article",
-     "venue": "Journal of Islamic Thought and Civilization 16(2)",
-     "pages": "21–42",
-     "authors": "Saleh Muhammad Zeki Mahmood Al–Leheabi; Ahmed Ameen",
+     "venue": "Algorithms 19(12)",
+     "pages": "1111",
+     "authors": "Ahmed E. Abu Elnasr; Ahmed K. Elnagar; Abu Elnasr E. Sobaih; Ahmed Ameen",
      "citations": 0,
-     "url": "https://doi.org/10.32350/jitc.162.02"
+     "url": "https://doi.org/10.3390/a19121111"
     }
    ]
   },
@@ -913,6 +1276,15 @@
      "year": 2026,
      "authors": "Maher Odeh Falah Alshamaileh; Lama'a Al-Orainat; Hassan Ali Al-Ababneh; Fatin A. Elhaj; Ahmed Ameen; Mhran Alzoubi; Ahmed Farhan Al-Amayreh",
      "type": "proceedings-article"
+    },
+    "10.1163/22138609-90000008": {
+     "citations": 0,
+     "title": "‫كتابات البيوت الدمشقية في العصر العثماني‬ (The Inscriptions of the Damascene Ottoman Residences)",
+     "venue": "Abgadiyat 6(1)",
+     "pages": "105–120",
+     "year": 2011,
+     "authors": "‫أحمد محمود‬ ‫أمين‬",
+     "type": "journal-article"
     },
     "10.12681/eadd/20731": {
      "citations": 0,
@@ -1086,7 +1458,7 @@
      "type": "journal-article"
     },
     "10.21608/shedet.003.07": {
-     "citations": 0,
+     "citations": 1,
      "title": "CHARACTERISTICS OF THE OTTOMAN TRADITIONAL HOUSES IN THE LIBYAN OLD CITY OF GHADAMES: CASE STUDY OF DA BABANEI HOUSE",
      "venue": "Shedet 3(3)",
      "pages": "43–77",
@@ -1184,6 +1556,15 @@
      "authors": "Ahmed Ameen",
      "type": "journal-article"
     },
+    "10.3390/a19121111": {
+     "citations": 0,
+     "title": "AI-Enabled Student Heritage Events and Cultural Heritage Sustainability: Integrating University Leadership, Academic Support, and Explainable Machine Learning",
+     "venue": "Algorithms 19(12)",
+     "pages": "1111",
+     "year": 2026,
+     "authors": "Ahmed E. Abu Elnasr; Ahmed K. Elnagar; Abu Elnasr E. Sobaih; Ahmed Ameen",
+     "type": "journal-article"
+    },
     "10.36816/shedet.001.02": {
      "citations": 0,
      "title": "The Mehmet Khalil Agha Mosque In The Greek City Of Drama",
@@ -1242,12 +1623,18 @@
   },
   "scholar": {
    "metrics": {
-    "citations": 93,
-    "citationsSince": 77,
-    "hIndex": 6,
+    "citations": 92,
+    "citationsSince": 75,
+    "hIndex": 5,
     "i10": 1
    },
    "works": [
+    {
+     "title": "AI-Enabled Student Heritage Events and Cultural Heritage Sustainability: Integrating University Leadership, Academic Support, and Explainable Machine Learning",
+     "citations": 0,
+     "year": 2026,
+     "venue": "Algorithms 19 (12), 1111, 2026"
+    },
     {
      "title": "Certificates of Audition (Samāʿāt) in Islamic Manuscripts: Documentary Practices, Transmission Networks, and Historiographical Value",
      "citations": 1,
@@ -1328,7 +1715,7 @@
     },
     {
      "title": "SITES OF THE INDEPENDENT MADRASAS IN CAIRO FROM SALAH AL-DIN REIGN TO THE AYYUBID DYNASTY'S END: AN INDUCTIVE AND ANALYTICAL STUDY",
-     "citations": 1,
+     "citations": 2,
      "year": 2025,
      "venue": "Journal of the General Union of Arab Archaeologists, 2025"
     },
@@ -1370,7 +1757,7 @@
     },
     {
      "title": "The Credibility of Religious Quotes on Islamic Numismatics Considering Its Actual Historical Context: The Case of Ṭarmashīrīn Khan",
-     "citations": 5,
+     "citations": 4,
      "year": 2022,
      "venue": "Shedet 9 (9), 253-264, 2022"
     },
@@ -1436,7 +1823,7 @@
     },
     {
      "title": "THE OTTOMAN ARCHITECTURE IN GREECE THEN AND NOW: QUANTITATIVE APPROACH",
-     "citations": 6,
+     "citations": 5,
      "year": 2019,
      "venue": "SHEDET(Annual Peer-Reviewed Journal Issued By The Faculty Of Archaeology …, 2019"
     },
@@ -1555,24 +1942,59 @@
    "channelTitle": "Ahmed Ameen # أحمد أمين",
    "videos": [
     {
+     "id": "IghanYN1dUg",
+     "title": "كيف تختار المجلة المناسبة لبحثك؟ ٥ أسئلة من رئيس تحرير",
+     "published": "2027-01-01T12:37:38+00:00",
+     "views": 0,
+     "thumb": "https://i.ytimg.com/vi/IghanYN1dUg/hqdefault.jpg"
+    },
+    {
+     "id": "PhUbqu8iQAQ",
+     "title": "من الفكرة إلى سؤال البحث في ٤ خطوات",
+     "published": "2027-01-01T12:36:03+00:00",
+     "views": 0,
+     "thumb": "https://i.ytimg.com/vi/PhUbqu8iQAQ/hqdefault.jpg"
+    },
+    {
+     "id": "BHLDnmOOI68",
+     "title": "الذكاء الاصطناعي في البحث العلمي: المسموح والممنوع",
+     "published": "2027-01-01T12:34:33+00:00",
+     "views": 0,
+     "thumb": "https://i.ytimg.com/vi/BHLDnmOOI68/hqdefault.jpg"
+    },
+    {
+     "id": "wo2LOK-A3og",
+     "title": "٦ علامات تكشف المجلة المفترسة قبل أن ترسل بحثك",
+     "published": "2027-01-01T12:32:49+00:00",
+     "views": 0,
+     "thumb": "https://i.ytimg.com/vi/wo2LOK-A3og/hqdefault.jpg"
+    },
+    {
+     "id": "6tOBcxclFmA",
+     "title": "هل المجلة مفهرسة فعلًا في سكوبس؟ ٣ اختبارات قبل أن ترسل بحثك",
+     "published": "2027-01-01T12:30:28+00:00",
+     "views": 1,
+     "thumb": "https://i.ytimg.com/vi/6tOBcxclFmA/hqdefault.jpg"
+    },
+    {
      "id": "XiRzZJ7nHm0",
      "title": "UIART101 W7L06 15 11 2023 الفن التشكيلي الإسلامي الفن الفاطمي 1 فن الرخام والحجر والجص والخشب",
      "published": "2023-11-24T21:48:06+00:00",
-     "views": 765,
+     "views": 768,
      "thumb": "https://i.ytimg.com/vi/XiRzZJ7nHm0/hqdefault.jpg"
     },
     {
      "id": "E_x8IpRlWU4",
      "title": "UIART101 Week08Lect 07 22 11 2023الفن التشكيلي الإسلامي الخزف الفاطمي",
      "published": "2023-11-23T16:32:47+00:00",
-     "views": 813,
+     "views": 820,
      "thumb": "https://i.ytimg.com/vi/E_x8IpRlWU4/hqdefault.jpg"
     },
     {
      "id": "SManp6Hcd7s",
      "title": "UIART101 Lect 04 الفن التشكييلي الإسلامي (الفن العباسي وطرز سامراء)",
      "published": "2023-11-05T22:51:20+00:00",
-     "views": 741,
+     "views": 751,
      "thumb": "https://i.ytimg.com/vi/SManp6Hcd7s/hqdefault.jpg"
     },
     {
@@ -1600,64 +2022,29 @@
      "id": "7VwuB24axm4",
      "title": "MUST Archaeology&Tourism Tracks كلية الآثار والإرشاد السياحي جامعة مصر للعلوم والتكنولوجيا",
      "published": "2023-10-09T22:29:29+00:00",
-     "views": 347,
+     "views": 350,
      "thumb": "https://i.ytimg.com/vi/7VwuB24axm4/hqdefault.jpg"
     },
     {
      "id": "z0N8OSYTDAs",
      "title": "UIART101 Fall 2023 24 Lec. 01 الفن الإسلامي التشكيلي - مقدمة",
      "published": "2023-10-09T21:14:29+00:00",
-     "views": 827,
+     "views": 829,
      "thumb": "https://i.ytimg.com/vi/z0N8OSYTDAs/hqdefault.jpg"
     },
     {
      "id": "pRQ2KaSj4NM",
      "title": "من هو قانداقوزينوس (كانتاكوزينوس) تاريخياوكيف يكون Kantakozinos هو جد حفيد عثمان الغازي وابن أورخان؟",
      "published": "2022-11-03T17:29:44+00:00",
-     "views": 758,
+     "views": 759,
      "thumb": "https://i.ytimg.com/vi/pRQ2KaSj4NM/hqdefault.jpg"
     },
     {
      "id": "rC5CgH_3bwI",
      "title": "التراث الإسلامي في أوربا: المقدمة، الوجود الإسلامي Islamic Heritage In Europe",
      "published": "2022-10-22T15:13:36+00:00",
-     "views": 427,
+     "views": 431,
      "thumb": "https://i.ytimg.com/vi/rC5CgH_3bwI/hqdefault.jpg"
-    },
-    {
-     "id": "BRLcoP-tgNw",
-     "title": "MUST ISLM 121 History&Archaeology of Islamic Egypt 01 Islamic Conquest updated",
-     "published": "2022-10-16T15:30:21+00:00",
-     "views": 7899,
-     "thumb": "https://i.ytimg.com/vi/BRLcoP-tgNw/hqdefault.jpg"
-    },
-    {
-     "id": "_ce4eK00gRM",
-     "title": "ISLM 121 History&Archaeology of Islamic Egypt 00 Intro. تاريخ وآثار مصر الإسلامية I الجزء التقديمي",
-     "published": "2022-10-08T03:17:47+00:00",
-     "views": 641,
-     "thumb": "https://i.ytimg.com/vi/_ce4eK00gRM/hqdefault.jpg"
-    },
-    {
-     "id": "p3MZoIGay8k",
-     "title": "الآثارالإسلامية في اليونان المقدمة الجزء الأولIslamic Architectural heritage in Greece Intro Part 01",
-     "published": "2022-09-11T23:43:22+00:00",
-     "views": 388,
-     "thumb": "https://i.ytimg.com/vi/p3MZoIGay8k/hqdefault.jpg"
-    },
-    {
-     "id": "4aiwjJ-j0cw",
-     "title": "وصف نساء أثينا في القرن 17",
-     "published": "2022-08-27T01:00:08+00:00",
-     "views": 603,
-     "thumb": "https://i.ytimg.com/vi/4aiwjJ-j0cw/hqdefault.jpg"
-    },
-    {
-     "id": "k_fTZtPwf-s",
-     "title": "IslamicArtInternationalDay Prof Dr AhmedAmeen",
-     "published": "2021-01-17T15:27:59+00:00",
-     "views": 143,
-     "thumb": "https://i.ytimg.com/vi/k_fTZtPwf-s/hqdefault.jpg"
     }
    ],
    "metrics": {
@@ -1680,12 +2067,12 @@
   {
    "year": 2016,
    "citations": 0,
-   "works": 2
+   "works": 1
   },
   {
    "year": 2017,
    "citations": 1,
-   "works": 1
+   "works": 0
   },
   {
    "year": 2018,
@@ -1699,7 +2086,7 @@
   },
   {
    "year": 2020,
-   "citations": 1,
+   "citations": 2,
    "works": 3
   },
   {
@@ -1709,7 +2096,7 @@
   },
   {
    "year": 2022,
-   "citations": 4,
+   "citations": 5,
    "works": 2
   },
   {
@@ -1719,7 +2106,7 @@
   },
   {
    "year": 2024,
-   "citations": 5,
+   "citations": 6,
    "works": 1
   },
   {
@@ -1729,8 +2116,8 @@
   },
   {
    "year": 2026,
-   "citations": 11,
-   "works": 2
+   "citations": 17,
+   "works": 3
   }
  ],
  "scopusIndexed": []
